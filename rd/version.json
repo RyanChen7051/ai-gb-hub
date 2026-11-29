@@ -1,9 +1,10 @@
 {
-  "version": "1.4.13",
+  "version": "1.4.14",
   "build": "20261128j",
-  "updatedAt": "2026-11-28 12:00 (GMT+8) · 页面标题统一：H1 与 <title> 改为「AI GB-RD（技术部）」，新 build 20261128a",
+  "updatedAt": "2026-11-29 10:14 (GMT+8) · R1 补交 11-29 每日技术报告；version 与 data.js meta.version 对齐为 1.4.14；build 保持 20261128j 不变，SW 升 v25",
   "name": "AI GB-RD（技术部）",
   "changelog": [
+    "v1.4.14 R1 补交 11-29 每日技术报告：5 条可核实新信号（DNT TNC4K650R 官方承认自动热归零叠差偏移、RIX LPR L6R 测距点机械可调、KDG BOM 升高块与可换顶板平台、SIG Tango-MSR 档间关闭位与最高档反光、US12774870B2 公开授权），4 项 model 图纸储备（D-35~D-38）；D-30 官方全文复核因 Google Patents SSL 失败与 WIPO 人机验证，本轮未检得并如实标注。R1 原调度 08:00、实际 10:14，延迟 134 分钟按真实时间标注。build 保持 20261128j 不变，SW v24 升 v25。",
     "v1.4.9 页面标题统一为「AI GB-RD（技术部）」：H1 与 <title> 同步改名（原「AI GB-RD」/「AI GB-RD · 全球技术与图纸储备中心」），部门归属放进标题本体，与总部/销售/市场/财务四页一致；organize 副标题仍由 data.js 提供。因改动涉及页面标记，按版本门规则生成新的不可变快照 e-20261128a.html 并把 build 指向它。入口页 rd/index.html 的过渡标题同步为「AI GB-RD（技术部） · 正在打开最新版」。SW 升 v20。",
     "v1.4.8 R1 补交 11-28 每日技术报告：9 条可核实信号（3 新增 + 6 进展）、1 件新公开专利 US20260341187A1（Vortex 柔性旋钮刻度环，独立权项 1/9/12），并按 D-25 对 6 件专利逐件给出独立权项号、图纸重叠点与 FTO 结论；新增 Vortex Pro Cantilever 模块平台、Nocpix ACE 2 人机布局、Arken EP-8 双分划实测；4 项 model 图纸储备。build 保持 20261125a，SW 升 v18。",
     "v1.4.7 R1 补交 11-27 每日技术报告：8 条可核实技术信号（6 条新发现 + 2 条进展更新）与 3 件新专利（US20260309463A1 Trijicon 侧面紧固件腔公开申请、US 12,674,639 Sellmark 锥面快拆座授权、EP4733707A1 Light Optical Works 显示布局公开申请），4 项 model 图纸储备；新增 SIGHTRON 仰角单轴锁定、LCO Pro F2 三键两螺钉、Thermion 3 测距模块移位、Spuhr 固定座三面/QD 两面基准。build 保持 20261125a 不变，SW 升 v17。",
@@ -27,5 +28,5 @@
   ],
   "released": "2026-11-23",
   "title": "技术情报 + 使用者痛点 + 快赢图纸 + 打样闭环",
-  "dataVersion": "1.4.8"
+  "dataVersion": "1.4.14"
 }
