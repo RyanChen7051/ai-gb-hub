@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-29",
       "weekday": "周日",
-      "quotaUsed": 0,
+      "quotaUsed": 1,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -26,15 +26,15 @@ window.GB_EMAIL_LOG = {
         },
         {
           "time": "12:04",
-          "localTime": "11-29 07:04 (Asia/Riyadh) 周日",
-          "netWindow": "09:30-12:20 / 13:10-15:15（海湾·周日上班）",
+          "localTime": "11-29 09:40 (Asia/Riyadh) 周日",
+          "netWindow": "09:30-12:20（海湾·周日上班）",
           "agent": "AI-GB-Sales",
           "to": "info@sabtrd.com",
           "subject": "GunBase (China, Taiwan) – red dots and scopes for SAB Trading Est.",
           "type": "开发信（首触·A 级 score 9）",
-          "mode": "队列 Q017（send_queue.py，等当地净空窗）",
-          "status": "已入队·待当地净空窗派发",
-          "messageId": "",
+          "mode": "队列 Q017（send_queue.py tick 派发）",
+          "status": "已发送",
+          "messageId": "<179593455299.68215.9492924411817280802@gunbase-optics.com>",
           "note": "沙特利雅得狩猎射击分销（Valiant Optics 分销名录，lead WEB3-024），此前 0 触达。执行时点当地 07:04 尚未上班（send_window 判 closed），按净空窗未硬发；落点当地 09:30 = 北京 14:30，队列自动派发。闸门预检 G4_WINDOW 拦下（符合预期），正文经 email_lang 生成、无价格/无承诺性表述，合规筛查 CLEAR（清单未列）。"
         },
         {
@@ -64,8 +64,8 @@ window.GB_EMAIL_LOG = {
           "note": "同源问题：Q016 标 sent 但 IMAP Sent 仅存 2026-11-19 09:28 UTC 首触一封，sent_at 写成 11-19 17:28，D7 跟进未实发。正文沿用 11-28 已清洗版本（「Following up once more」改为「Following up」，避免重复致歉口径），无价格。当地周日休息，落点 11-30 09:30 当地（北京 16:30）。"
         }
       ],
-      "queuedToday": 3,
-      "salesNote": "截至 12:04（北京）对外实发 0 封：唯一在当地净空窗内的机会是沙特 Q017，落点北京 14:30；其余 7 条候选（欧洲 6 + 中东 1）当地为周日或未满 7 天去重窗。IMAP Sent 今日实读 0 封，与 quotaUsed=0 一致，差异 0（D-27 要求）。"
+      "queuedToday": 2,
+      "salesNote": "截至 14:47（北京）对外实发 1 封：沙特 Q017 → info@sabtrd.com，北京 14:40:18（利雅得 09:40:18 周日，窗 09:30-12:20）派发，SMTP 返回 RESULT: SENT，门禁 PASS（send_gate_log 14:40:24）。需注意：该封首次归档 Sent 失败（主题含 en dash，imaplib SEARCH 走 ascii 编码抛 UnicodeEncodeError），已修 archive_to_sent.py 并于 14:45 补写归档副本，故 messageId 为补写副本 ID、SMTP 原始 Message-ID 未落盘；SENT 后的 IMAP 实读为补写结果，非服务器投递观测。其余候选（欧洲 6 + 中东 1）当地周日休息或未满 7 天去重窗，保持入队等下一个净空窗（11-30）。"
     },
     {
       "date": "2026-11-28",
