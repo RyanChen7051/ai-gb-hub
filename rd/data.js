@@ -13,23 +13,23 @@ window.GB_RD_DATA = {
     shortName: "AI GB-RD",
     en: "AI GB Research & Development",
     org: "GunBase 火械基地 · 全球技术与图纸储备中心",
-    version: "1.4.8",
-    reportDate: "2026-11-28",
-    generatedAt: "2026-11-28 08:47 (GMT+8) · R1 补交：原调度 08:00，实际 08:47，延迟 47 分钟；本轮为定时触发（automation 68d95d11），启动已过 08:00；result_success 待运行结束判定，产物落地不等于自动化成功",
+    version: "1.4.14",
+    reportDate: "2026-11-29",
+    generatedAt: "2026-11-29 10:14 (GMT+8) · R1 补交：原调度 08:00，实际 10:14，延迟 134 分钟（超过 +120 分钟，按判定口径为缺交）；本轮为定时自动化触发但启动已过 08:00；D-30 根因：本机 audit-log 今日无该自动化触发记录，平台侧触发/启动延迟证据不足，检索环节本轮耗时不构成瓶颈；result_success 待运行结束判定，产物落地不等于自动化成功",
     scope: "全球 · 瞄准镜 / 枪械配件 / 战术装备",
     tagline: "每日全球技术扫描 → 可落图纸的设计储备",
     cadence: "每日 08:00（北京时间）自动更新",
-    desktopDir: "~/Desktop/AI-GB-Team/AI-GB-RD/",
+    desktopDir: "~/Desktop/AI-GB-RD/",
     note: "本页技术信号来自公开可核实来源（每条附 URL 与日期）；图纸设计储备是基于这些事实的工程推演方向，尚未量产、未做专利自由实施（FTO）检索，落地前须经工程评审与法务复核。IX 类军用项目只做趋势情报，不做仿制图纸。"
   },
 
   kpis: [
-    { label: "当日技术信号", value: "9", unit: "条", tone: "blue", sub: "3 新增 + 6 进展 · 附 URL 与日期", v: "verified" },
+    { label: "当日技术信号", value: "5", unit: "条", tone: "blue", sub: "5 新增 · 附 URL 与日期", v: "verified" },
     { label: "图纸储备方向", value: "4", unit: "项", tone: "green", sub: "基于已核实事实的工程推演", v: "model" },
-    { label: "可核实来源", value: "9", unit: "个", tone: "teal", sub: "专利库 / 行业媒体 / 厂商官网", v: "verified" },
-    { label: "权项级专利复核", value: "6", unit: "件", tone: "purple", sub: "1 新增 + 5 存量 · 均需 FTO", v: "verified" },
-    { label: "新增专利", value: "1", unit: "件", tone: "amber", sub: "US20260341187A1 公开申请", v: "verified" },
-    { label: "累计报告", value: "5", unit: "天", tone: "blue", sub: "11-23 / 11-25 / 11-26 / 11-27 / 11-28", v: "verified" }
+    { label: "官方全文复核", value: "0", unit: "件", tone: "amber", sub: "USPTO/WIPO 本轮未检得 · 检索受限", v: "verified" },
+    { label: "新增专利", value: "1", unit: "件", tone: "purple", sub: "US12774870B2 公开 · 权项未取", v: "verified" },
+    { label: "可核实来源", value: "7", unit: "个", tone: "teal", sub: "厂商正式页 / 行业媒体 / 专利库", v: "verified" },
+    { label: "累计报告", value: "6", unit: "天", tone: "blue", sub: "11-23 / 11-25 / 11-26 / 11-27 / 11-28 / 11-29", v: "verified" }
   ],
   // ===== 三大技术方向（关键词矩阵为方法，不是已抓取结果）=====
   domains: [
@@ -55,6 +55,168 @@ window.GB_RD_DATA = {
 
   // ===== 每日报告：新的一天插到 days[] 首位 =====
   days: [
+    {
+      date: "2026-11-29",
+      weekday: "周日",
+      generatedAt: "2026-11-29 10:14 (GMT+8) · R1 补交：原调度 08:00，实际 10:14，延迟 134 分钟（超过 +120 分钟，按判定口径为缺交）；本轮为定时自动化触发但启动已过 08:00；D-30 根因：本机 audit-log 今日无该自动化触发记录，平台侧触发/启动延迟证据不足，检索环节本轮耗时不构成瓶颈；result_success 待运行结束判定，产物落地不等于自动化成功",
+      headline: "多光谱整机把「跨通道零位一致性」写成明面公差问题：DNT 自动归零自曝叠差偏移，RIX 用机械螺钉把测距点与分划中心对齐；固定座也开始用升高块与可换顶板做平台化",
+      verdict: "本轮检得 5 条可核实新信号（电子 2 / 接口 1 / 光学 1 / 专利 1），未检出可作为独立测试事实的第三方复现。工程上最关键的三点：① DNT TNC4K650R 在厂商正式公告里明确写出「因叠差，自动热归零后热通道弹着点可能偏移数个像素，须按屏幕提示复验」，这是少见的把公差链风险写进官方文案的案例，可直接转成图纸验收项；② RIX LPR L6R 的 Adjustable LRF Point 用顶部与侧面螺钉物理移动激光束、配可见校准激光与分划中心对齐，属机械接口方向，但其「3-9× 光学变倍」定义存在厂商与二手报道分歧，且 LRF 距离口径 2000 m / 2187 码并存，均已单独标注；③ KDG BOM 系列把 1.57 与 1.93 英寸两种高度收进同一个硬座，用升高块与可换顶板做平台化，说明固定座与快拆座正在走同一条模块化路线。专利方面新增 US12774870B2（Primary Arms，2026-10-27 公开，封闭反射瞄具与安装接口的抵靠面高低差），但 PatSnap Eureka 页面未展示独立权项文本，本轮不得下法律结论。按 D-30 要求尝试 USPTO/WIPO 官方全文复核：Google Patents 与 curl 在本机 SSL 握手失败，WIPO PATENTSCOPE 返回人机验证，USPTO 官方全文本轮未检得，存量 6 件的权项结论仍只作工程参考。四项图纸储备均为基于事实的工程推演（model），不是已量产设计；热成像/夜视/火控只做通用趋势与机械接口，不碰受控规格与算法。",
+      kpi: [
+        { k: "技术信号", v: "5", d: "5 新增 · 附 URL 与日期", tone: "b" },
+        { k: "图纸储备", v: "4", d: "model · 非量产设计", tone: "g" },
+        { k: "官方全文复核", v: "0", d: "USPTO/WIPO 本轮未检得 · 检索受限", tone: "a" },
+        { k: "新增专利", v: "1", d: "US12774870B2 公开 · 权项未取", tone: "t" }
+      ],
+      signals: [
+        {
+        id: "T-46",
+        domain: "elec",
+        type: "新品·厂商正式公告（含公差自曝）",
+        title: "DNT ThermNight TNC4K650R：自动热归零后热通道弹着点可能偏移数个像素，官方要求复验",
+        fact: "DNT Optics 官方新闻页 2026-11-27 发布 TNC4K650R：640×512 热通道、12 μm、≤15 mK NETD、50 mm 物镜、3–12×；4K 日/夜数字通道 4–24×、最高 6× 无损数字变焦、60 fps；1920×1080 Micro-OLED；5–1300 码 LRF 与机内弹道机；DNC 无快门校准。原文在 Thermal Auto Zeroing 段明确写：「Due to stacked tolerances, the thermal POI may vary by a few pixels after Thermal Auto Zeroing. For maximum accuracy, always follow the on-screen prompt to verify thermal zeroing after completing day/night zeroing.」随机附件含 QDS150 标准快拆座与 PM20L 20 MOA 悬臂皮卡汀尼座，两支 21700 电池各标称 5 小时 50 分。",
+        implication: "厂商自己承认的叠差偏移可直接转成图纸验收项：跨通道零位复验提示位、复验靶标流程、快拆座与 20 MOA 悬臂座两种安装姿态下的零位一致性。只取公差链与机械接口结论，热探测器、DNC 算法与弹道解算不入图。",
+        src: "DNT Optics. \"Introducing the DNT ThermNight TNC4K650R: The Pinnacle of Multispectral Precision.\" DNT Optics, 27 Nov. 2026.",
+        url: "https://us.dntoptics.com/blogs/news/introducing-the-dnt-thermnight-tnc4k650r-the-pinnacle-of-multispectral-precision",
+        date: "2026-11-27",
+        v: "verified",
+        caveat: "厂商新闻稿，全部规格为厂商标称，无独立测试；叠差偏移是厂商自己披露的口径而非第三方复现；热成像属受管制品类，只做通用机械与公差趋势情报，不碰受控规格与算法"
+        },
+        {
+        id: "T-47",
+        domain: "elec",
+        type: "新品·机械标定机构（厂商规格 + 二手报道）",
+        title: "RIX LPR L6R：用顶部与侧面螺钉物理移动测距光束，把测距点与分划中心对齐",
+        fact: "RIX Optics 欧洲站 2026-10-13 产品文写明 Adjustable LRF Point 可上下左右机械微调激光测距位置以对齐分划中心；官方规格为 640×512 / 12 μm / NETD<12 mK、50 mm F0.9、3–9× 光学与 1–4× 数字变倍、内置 2000 m LRF、912 g 镁合金壳体、21700/18650 兼容、外形 388×104.2×85.8 mm。Precise Shooters 2026-11-25 转述 The Firearm Blog 时补充：顶部与侧面螺钉直接移动激光束，配可见校准激光；LRF 写作 2187 码，重量约 30% 轻于 LEAP；并提醒该「光学变倍」是目镜放大已显示图像、并不改变传感器采集，不能与真变焦物镜混算。两处 LRF 口径不一致（2000 m 对 2187 码）。",
+        implication: "可入图的只有机械标定座：上下左右微调螺钉的对偶支承、锁紧后抗后坐保持、可见校准光的避让窗口与盖帽，以及分划中心作为基准的装夹工装。测距、图像处理与弹道计算全部排除。",
+        src: "RIX Optics. \"RIX LPR L6R Thermal Riflescope: Adjustable LRF, Optical Zoom and Smart Ballistics.\" RIX Optics, 13 Oct. 2026.",
+        url: "https://eu.rixoptics.com/blogs/news/rix-lpr-l6r-thermal-riflescope-adjustable-lrf-optical-zoom-and-smart-ballistics",
+        date: "2026-10-13",
+        v: "verified",
+        caveat: "厂商规格页；LRF 距离 2000 m / 2187 码与「光学变倍」定义在厂商与二手报道间不一致；未见独立测试；热成像受管制，只做通用机械接口趋势"
+        },
+        {
+        id: "T-48",
+        domain: "mount",
+        type: "新品·固定座平台化（厂商新闻稿）",
+        title: "KDG BOM 系列：一个硬座用升高块覆盖 1.57 / 1.93 英寸，顶板可换适配四种红点接口",
+        fact: "The Tactical Wire 2026-11-03 刊载 KDG 新闻稿：BOM 系列为螺栓固定式硬座，随附模块化升高块，可在 1.57 与 1.93 英寸两种光学中心高度间配置；采用可换顶板架构，首批支持 Aimpoint ACRO、Aimpoint COA（A-CUT）、Aimpoint Micro T-1/T-2、Trijicon RMR 四种接口；壳体为铝体配钢制夹持件；厂商称 BOM COA 是当时唯一的 Aimpoint COA 步枪安装方案。同稿称 SideLok 快拆座主打免工具装拆与可重复的归零复现，BOM 系列计划 2027 年第一季度扩展更多接口并推出 30/34 mm 管径版本。",
+        implication: "固定座与快拆座都在向「共用基座 + 可换高度/可换接口件」收敛。图纸端可预研升高块的定位基准与重复装配精度、顶板更换后的角向一致性、铝钢异材接触面的磨损与预紧；不复制 A-CUT / ACRO / RMR 的具体轮廓与孔位，接口兼容按公开尺寸标准另行核对。",
+        src: "Tactical Wire. \"KDG Continues to Redefine Optic Mount Innovation with SideLok and the New BOM Series.\" The Tactical Wire, 3 Nov. 2026.",
+        url: "https://www.thetacticalwire.com/releases/2026/11/kdg-continues-to-redefine-optic-mount-innovation-with-sidelok-and-the-new-bom-series-2",
+        date: "2026-11-03",
+        v: "verified",
+        caveat: "厂商新闻稿由行业媒体刊载；「唯一方案」「可重复归零」均为厂方口径，无独立测试；原文未给导轨公差、扭矩或重量；不复制受专利保护的接口几何"
+        },
+        {
+        id: "T-49",
+        domain: "optic",
+        type: "实测·进展更新（T-40 / D-34）",
+        title: "SIG Tango-MSR Compact 1-10×24：亮度档之间设关闭位，但最高档出现分划二次反光",
+        fact: "Shooting News Weekly 2026-11-13 作者 Jeff Wood 的长期使用文：Tango-MSR Compact 1-10×24 为 30 mm 主筒、24 mm 物镜、FFP MSR BDC-10 分划；照明旋钮六档，作者明确写「off positions between each setting」；随附 ALPHA-MSR 铝制悬臂座并出厂预装，含拨杆与聚合物翻盖；全长 8.4 英寸、连座 26.5 oz，仰角与风偏各 80 MOA、每圈 44 MOA、1/4 MOA 每响，盖帽旋钮，MSRP 699.99 美元，中国制造。作者实测记录：最高亮度档会照到分划其他部位形成二次反光，低档正常；10× 端视场窄、眼位敏感；光学细节不如更贵 LPVO；未发现旋钮异常。",
+        implication: "这是 T-40 批评点的正向对照：档间关闭位已有量产方案，且新增「最高档二次反光」这一失败模式。D-38 的验收表应同时记录误开灯率、档间关闭位手感与最高档内壁/分划反光，不能只做关断机构。",
+        src: "Wood, Jeff. \"The SIG SAUER Tango-MSR 1-10x24 Compact LPVO.\" Shooting News Weekly, 13 Nov. 2026.",
+        url: "https://www.shootingnewsweekly.com/optics/the-sig-sauer-tango-msr-1-10x24-compact-lpvo",
+        date: "2026-11-13",
+        v: "verified",
+        caveat: "单一作者的长期使用文，非实验室或统计测试；反光与清晰度为主观观察；样品来源未在文中说明；本条为 T-40 与 D-34 的进展更新，不是新型号立项"
+        },
+        {
+        id: "T-50",
+        domain: "mount",
+        type: "专利·公开授权（权项未取）",
+        title: "US 12,774,870 B2：Primary Arms 封闭反射瞄具的安装接口抵靠面存在高低差",
+        fact: "PatSnap Eureka 页面显示 US12774870B2 题名 Enclosed reflex sight for firearms, assembly, system and method，公开日 2026-10-27，Current Assignee/Owner 为 PRIMARY ARMS LLC，页面标注 Active，优先权日 2022-09-30，申请日 2025-05-22。可见摘要写明：后下部容纳调节组件且具有最低表面，其前方的上底面含供安装接口用的抵靠面；装到枪械上安装面后，后下部的最低表面比上底面更靠近枪械安装面。页面未展示标注为 Claims 的独立权项文本，正文有截断。",
+        implication: "该技术方向与「安装接口局部下沉/前后两底面不等高」的贴合基准有关，落图前必须逐要素比对权项；在我方固定座与快拆座的贴合面方案里先标记禁区，不做规避结论。",
+        src: "PatSnap Eureka. \"US12774870B2 - Enclosed reflex sight for firearms, assembly, system and method.\" PatSnap Eureka, 27 Oct. 2026.",
+        url: "https://eureka.patsnap.com/patent/US12774870B2",
+        date: "2026-10-27",
+        v: "verified",
+        caveat: "PatSnap Eureka 为二次数据库且文本有截断；独立权项未取，未用 USPTO 官方全文复核；法律状态以官方为准；FTO 未完成，不得据此下法律结论"
+        }
+      ],
+      designs: [
+        {
+          id: "D-35",
+          name: "双通道零位一致性的叠差链与复验位",
+          domain: "elec",
+          priority: "P0",
+          status: "概念推演",
+          basis: "T-46（DNT 官方承认自动热归零后数像素偏移）、T-47（测距点与分划中心的机械对齐）",
+          input: "把厂商披露的「数像素偏移」转成公差预算：安装座重复定位、镜管夹持、壳体热变形、通道间焦面差；以屏幕提示复验位作为人为闭环，不依赖算法自动补偿",
+          drawing: [
+            "快拆座与 20 MOA 悬臂座两种姿态的零位基准对照",
+            "跨通道复验提示位与靶标卡尺化工装",
+            "镜管夹持区扭矩—滑移—零位偏移记录表",
+            "热态与常温下的基准漂移留量"
+          ],
+          verify: "多次拆装后双通道零位差、复验流程耗时、不同夹持扭矩下的偏移分布",
+          gate: "只做机械公差与验收流程；探测器、NETD、DNC/AI 校准与弹道算法一律不入图；出口合规复核后再立项",
+          v: "model"
+        },
+        {
+          id: "D-36",
+          name: "测距光轴可调标定座（上下左右微调）",
+          domain: "elec",
+          priority: "P1",
+          status: "技术跟踪",
+          basis: "T-47（RIX 顶部与侧面螺钉移动激光束）、T-31（热成像机械边界）",
+          input: "只取机械对偶：顶部与侧面各一组微调螺钉、锁紧后的抗后坐保持、可见校准光避让窗口、分划中心作为装夹基准；激光等级、光束参数与测距算法不入库",
+          drawing: [
+            "两轴微调螺钉与弹性预紧对偶剖面",
+            "校准光窗口避让与盖帽结构",
+            "锁紧后抗后坐位移的限位面",
+            "装夹工装的基准传递链"
+          ],
+          verify: "标定后振动与后坐等效加载下的光轴保持、微调分辨率、盖帽反复拆装后的复现",
+          gate: "受管制品类：只做通用机械接口，不碰激光与测距规格；FTO 待",
+          v: "model"
+        },
+        {
+          id: "D-37",
+          name: "硬座的升高块 + 可换顶板通用平台",
+          domain: "mount",
+          priority: "P1",
+          status: "概念推演",
+          basis: "T-48（KDG BOM 两种高度与四种接口）、T-32（悬臂座附件基准）",
+          input: "1.57 与 1.93 英寸仅作对标高度；升高块承担高度切换、顶板承担接口切换；铝体与钢夹持件的异材接触面需单独处理预紧与磨损",
+          drawing: [
+            "升高块定位基准与重复装配定位面",
+            "可换顶板的角向防转与螺钉布局",
+            "铝钢接触面的预紧与防咬合处理",
+            "两种高度下的悬臂根部载荷路径"
+          ],
+          verify: "换高度与换顶板后的零位复现、后坐等效加载、异材接触面磨损量",
+          gate: "不复制 A-CUT / ACRO / RMR / Micro 的具体轮廓与孔位；US12774870B2 权项比对未完成前不得定贴合面方案",
+          v: "model"
+        },
+        {
+          id: "D-38",
+          name: "照明旋钮档间关闭位与最高档反光规避",
+          domain: "optic",
+          priority: "P2",
+          status: "概念推演",
+          basis: "T-49（SIG 档间关闭位与最高档二次反光）、T-40（Arken 缺少档间关闭位）、D-34（既有方向）",
+          input: "在 D-34 基础上补一条失败模式：最高亮度经分划与其他内壁二次反射；档位布局同时给出关闭位、亮度档与止挡",
+          drawing: [
+            "六档—关闭位—止挡的角度布局",
+            "旋钮内壁与分划面的遮光/消光结构",
+            "detent 弹簧手感与误触窗口",
+            "拨杆包络与挂扯避让"
+          ],
+          verify: "误开灯率、最高档反光强度、档位回位精度、昼夜可读性与耗电",
+          gate: "不复制 MSR BDC-10 与 KLGrid 分划几何；照明电路与算法不入库；FTO 待",
+          v: "model"
+        }
+      ],
+      watchlist: [
+        "D-30 官方全文复核本轮未检得：Google Patents 与 curl 在本机 SSL 握手失败、WIPO PATENTSCOPE 返回人机验证。存量 6 件专利的权项结论继续标注为工程参考，不得升格为法律判断。",
+        "US12774870B2 的独立权项文本未在 PatSnap Eureka 页面展示，且原文有截断；需官方全文与代理所 FTO 后才能判断对 D-37 的影响。",
+        "RIX LPR L6R 的 LRF 口径 2000 m 与 2187 码、「3-9× 光学变倍」定义存在厂商与二手报道分歧，后续以正式规格书与实机为准。",
+        "KDG 的 30/34 mm 管径版本与其 2027 年第一季度接口扩展为厂方路线图，不得当成已上市事实。",
+        "热成像、夜视与火控只做通用趋势与机械接口情报；XM157 等军用项目不入库、不做仿制图纸。"
+      ],
+      dataNote: "本轮使用公开网络检索（厂商正式规格/新闻页、行业媒体、PatSnap Eureka）。5 条信号全部附真实 URL 与日期，厂商口径、二手转述与主观观察均单独标注 caveat；未检得独立第三方复现。D-30 要求的 USPTO/WIPO 官方专利权项全文本轮未检得，已如实记为检索受限。事实 v:verified 与工程推演 v:model 严格分列。"
+    },
     {
       date: "2026-11-28",
       weekday: "周六",
@@ -815,67 +977,67 @@ window.GB_RD_DATA = {
           id: "T-01", domain: "optic", type: "新品", title: "Burris Veracity Gen 2 全系换装 ED 玻璃",
           fact: "2.5-12×42 / 3-15×44 / 5-25×50 三个规格；ED 玻璃用于压制色差，厂商称 600 码远距清晰度保持在 90% 以上；Pro Elevation 旋钮在镜内显示归零距离，并提供按弹道定制的旋钮。",
           implication: "ED 玻璃 + 镜内归零显示正在成为中高端狩猎镜标配，是我方光机架构的直接对标。",
-          src: "Rocky Mountain Elk Foundation", url: "https://rmef.org/media/burris-veracity-gen-2", date: "2026", v: "verified", caveat: "600 码 90% 为厂商测试口径，需独立验证"
+          src: "Rocky Mountain Elk Foundation\", url: \"https://rmef.org/media/burris-veracity-gen-2\", date: \"2026\", v: \"verified\", caveat: \"600 码 90% 为厂商测试口径，需独立验证"
         },
         {
           id: "T-02", domain: "optic", type: "新品", title: "Bushnell R7：ED Prime + EXO Barrier + 弹起锁定归零旋钮",
           fact: "1-8 至 4-20 倍、物镜 24-50mm、30mm 主筒；ED Prime 玻璃配 EXO Barrier 疏水疏油镀膜；FFP 版本带玻璃蚀刻照明分划与 Pop-Up Locking Elevation Turret（含 Zero Stop）；照明 6 小时自动关闭。",
           implication: "Zero Stop 与 6 小时自动断电视为可下放的结构/电路设计点。",
-          src: "Tactical Life", url: "https://www.tactical-life.com/gun-gear/sig-sauer-bdx-optics/", date: "SHOT 2026", v: "verified"
+          src: "Tactical Life\", url: \"https://www.tactical-life.com/gun-gear/sig-sauer-bdx-optics/\", date: \"SHOT 2026\", v: \"verified"
         },
         {
           id: "T-03", domain: "optic", type: "新品", title: "Primary Arms PLx Compact 1.5-12×36 FFP RDB",
           fact: "日本 ED 玻璃 + Red Dot Bright 衍射分划，30mm 主筒，长 9.75 英寸、重 19.67 盎司；内调整 100 MOA 高低 / 50 MOA 风偏，视差 10 码至无穷远；SOS 钢对钢旋钮可设开放式或带盖；倒置燕尾变倍杆兼容 UML；AutoLive 运动感应照明。",
           implication: "紧凑 1.5-12×36 是 LPVO 向 MPVO 过渡的规格窗口，衍射分划与 SOS 旋钮值得单独拆解。",
-          src: "American Hunter", url: "https://www.americanhunter.org/content/new-for-2026-primary-arms-optics-plx-compact-1-5-12x36", date: "2026", v: "verified"
+          src: "American Hunter\", url: \"https://www.americanhunter.org/content/new-for-2026-primary-arms-optics-plx-compact-1-5-12x36\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-04", domain: "optic", type: "趋势", title: "行业评论：超玻璃民主化与 Optics-Ready 成基线",
           fact: "行业媒体将 2026 概括为三点：原属 2000 美元以上镜头的德国 Schott ED 玻璃正进入更低价位机壳；集成激光测距与蓝牙同步弹道 App 的 HUD 从军用原型进入民用；新枪出厂普遍预留红点/LPVO 安装接口。材料上出现碳纤维枪管与钛合金/7075-T6 轻量化镜座。",
           implication: "这是一手产品新闻之外的行业评论，作为方向判断使用，不作为规格事实。",
-          src: "Hunting Magazine", url: "https://huntingmagazine.net/the-2026-gear-shift-industry-trends-and-the-dawn-of-the-thor-era", date: "2026", v: "verified", caveat: "行业评论，非独立测试数据"
+          src: "Hunting Magazine\", url: \"https://huntingmagazine.net/the-2026-gear-shift-industry-trends-and-the-dawn-of-the-thor-era\", date: \"2026\", v: \"verified\", caveat: \"行业评论，非独立测试数据"
         },
         {
           id: "T-05", domain: "optic", type: "专利", title: "JP2026092547A 内调焦等焦距瞄准镜",
           fact: "DEON OPTICAL DESIGN CORP 申请，2026-06-05 公开。固定镜组焦距设为无穷远，使入射调焦组的光束平行于光轴；调焦组沿光轴移动时物镜系统焦距保持恒定，分划刻度与重力/风偏修正量不随对焦距离变化。",
           implication: "解决了传统内调焦改变分划比例的问题。我方若采用同类机构须做规避设计与 FTO 检索。",
-          src: "PatSnap Eureka", url: "https://eureka.patsnap.com/patent/JP2026092547A", date: "2026-06-05", v: "verified"
+          src: "PatSnap Eureka\", url: \"https://eureka.patsnap.com/patent/JP2026092547A\", date: \"2026-06-05\", v: \"verified"
         },
         {
           id: "T-06", domain: "optic", type: "专利", title: "WO2026007265A1 昼夜快速切换镜头机构",
           fact: "在主物镜组与目镜组之间设置可移动切换组件，承载分划板与夜视组件：第一状态分划板入光轴，第二状态夜视组件入光轴；配第一/第二补偿镜使两种状态下焦面分别与物镜像方焦面、目镜物方焦面重合，实现白光/夜视切换而免重新校零。",
           implication: "给出了一条白光+夜视共机壳的机构路径，图纸端可研究切换重复定位精度。",
-          src: "Google Patents", url: "https://patents.google.com/patent/WO2026007265", date: "2026", v: "verified"
+          src: "Google Patents\", url: \"https://patents.google.com/patent/WO2026007265\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-07", domain: "optic", type: "专利", title: "US20260219490A1 测距与弹道显示光学瞄具",
           fact: "公开的光路含物镜组、分光棱镜组、图像旋转镜组、数字分划板与目镜组同轴；物镜前表面镀 905nm 增透膜、后表面镀 400-760nm 增透膜，分光棱镜斜面镀 905nm 全反膜，用以同时透过可见光与激光测距光路。",
           implication: "双波段镀膜标注方式是集成 LRF 光机图纸的关键细节。",
-          src: "Google Patents", url: "https://patents.google.com/patent/US20260219490A1/en", date: "2026", v: "verified"
+          src: "Google Patents\", url: \"https://patents.google.com/patent/US20260219490A1/en\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-08", domain: "mount", type: "标准", title: "MIL-STD-1913 与 STANAG 4694 接口尺寸链",
           fact: "MIL-STD-1913（1995）控制尺寸：顶宽约 21.2mm、横槽宽 5.23-5.26mm、槽深约 3.00mm、槽中心距 10.01mm、侧面 45°。STANAG 4694（2009 NATO）保持标称尺寸但收紧槽宽与槽距公差，并加严边缘几何与全长一致性。标准本身不规定材料与表面处理。",
           implication: "这是快拆座图纸最容易直接落地、也最容易被忽略公差预算的部分。",
-          src: "Redstone Manufacturing", url: "https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer", date: "2026", v: "verified"
+          src: "Redstone Manufacturing\", url: \"https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-09", domain: "mount", type: "工程", title: "6061-T6 vs 7075-T6 与硬阳极对公差的影响",
           fact: "6061-T6 屈服约 276MPa、7075-T6 约 503MPa（高约 80%）；Type III 硬阳极按 MIL-PRF-8625 名义 0.002 英寸，约一半向外生长、一半渗入，每面增加约 0.001 英寸——内孔若不留阳极前余量会偏小；硬阳极对部分高强合金可造成 30-50% 疲劳折减。",
           implication: "镜环内孔与螺纹必须在图纸上写明阳极前尺寸与镀后检验尺寸。",
-          src: "Redstone Manufacturing", url: "https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer", date: "2026", v: "verified"
+          src: "Redstone Manufacturing\", url: \"https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-10", domain: "mount", type: "工程", title: "快拆座归零复现指标",
           fact: "优质皮卡汀尼快拆座在反复拆装后的弹着点漂移通常小于约 1 MOA；更大漂移通常指向槽几何磨损或超差。横销必须坐进横槽而不是压在顶面，才能抵抗后坐造成的纵向移动。",
           implication: "RTZ <1 MOA 可作为我方快拆座图纸的验收指标。",
-          src: "Redstone Manufacturing", url: "https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer", date: "2026", v: "verified"
+          src: "Redstone Manufacturing\", url: \"https://redstonemanufacturing.com/resources/articles/rifle-scope-mount-manufacturer\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-11", domain: "tactical", type: "新品", title: "AGM AdderV2 LRF 60-1280：1280 级热成像 + 1000m 测距",
           fact: "SHOT Show 2026 展品：1280×1024 热成像分辨率、集成 1000 米激光测距、2560×2560 显示、60mm 镜头约 2.5× 基础放大、30mm 主筒、配 American Defense Manufacturing 一体座，标价 7495 美元。",
           implication: "热成像进入 1280 级 + 集成测距，标志电子融合的旗舰方向。",
-          src: "SHOT Show", url: "https://shotshow.org/new-optics-coming-in-2026/", date: "2026", v: "verified"
+          src: "SHOT Show\", url: \"https://shotshow.org/new-optics-coming-in-2026/\", date: \"2026\", v: \"verified"
         },
         {
           id: "T-12", domain: "tactical", type: "新品", title: "夹片式热成像与 AI 图像增强成为独立品类",
@@ -985,6 +1147,13 @@ window.GB_RD_DATA = {
 
   // ===== 检索来源（MLA）=====
   sources: [
+    { t: "DNT Optics", ttl: "Introducing the DNT ThermNight TNC4K650R", u: "https://us.dntoptics.com/blogs/news/introducing-the-dnt-thermnight-tnc4k650r-the-pinnacle-of-multispectral-precision", y: "2026-11-27", mla: "DNT Optics. \"Introducing the DNT ThermNight TNC4K650R: The Pinnacle of Multispectral Precision.\" DNT Optics, 27 Nov. 2026." },
+    { t: "RIX Optics", ttl: "RIX LPR L6R Thermal Riflescope: Adjustable LRF, Optical Zoom and Smart Ballistics", u: "https://eu.rixoptics.com/blogs/news/rix-lpr-l6r-thermal-riflescope-adjustable-lrf-optical-zoom-and-smart-ballistics", y: "2026-10-13", mla: "RIX Optics. \"RIX LPR L6R Thermal Riflescope: Adjustable LRF, Optical Zoom and Smart Ballistics.\" RIX Optics, 13 Oct. 2026." },
+    { t: "Precise Shooters", ttl: "RIX L6R Thermal Scope Fixes the Range-Then-Aim Lag Hunters Hate", u: "https://preciseshooters.com/rix-l6r-thermal-scope-fixes-the-range-then-aim-lag-hunters-hate", y: "2026-11-25", mla: "Precise Shooters. \"RIX L6R Thermal Scope Fixes the Range-Then-Aim Lag Hunters Hate.\" Precise Shooters, 25 Nov. 2026." },
+    { t: "Tactical Wire", ttl: "KDG Continues to Redefine Optic Mount Innovation with SideLok and the New BOM Series", u: "https://www.thetacticalwire.com/releases/2026/11/kdg-continues-to-redefine-optic-mount-innovation-with-sidelok-and-the-new-bom-series-2", y: "2026-11-03", mla: "Tactical Wire. \"KDG Continues to Redefine Optic Mount Innovation with SideLok and the New BOM Series.\" The Tactical Wire, 3 Nov. 2026." },
+    { t: "Shooting News Weekly", ttl: "The SIG SAUER Tango-MSR 1-10x24 Compact LPVO", u: "https://www.shootingnewsweekly.com/optics/the-sig-sauer-tango-msr-1-10x24-compact-lpvo", y: "2026-11-13", mla: "Wood, Jeff. \"The SIG SAUER Tango-MSR 1-10x24 Compact LPVO.\" Shooting News Weekly, 13 Nov. 2026." },
+    { t: "PatSnap Eureka", ttl: "US12774870B2 - Enclosed reflex sight for firearms, assembly, system and method", u: "https://eureka.patsnap.com/patent/US12774870B2", y: "2026-10-27", mla: "PatSnap Eureka. \"US12774870B2 - Enclosed reflex sight for firearms, assembly, system and method.\" PatSnap Eureka, 27 Oct. 2026." },
+    { t: "PatSnap Eureka", ttl: "Riflescope and telescopic sight optical design patents", u: "https://eureka.patsnap.com/resources/blog/rd-blog/riflescope-telescopic-sight-optical-design-patent-landscape", y: "2026-10-20", mla: "PatSnap Eureka. \"Riflescope and Telescopic Sight Optical Design Patent Landscape.\" PatSnap Eureka, 20 Oct. 2026." },
     { t: "Shooting News Weekly", ttl: "Sightron S6 5-30x56 ED IR Riflescopes With A New Lockable Turret", u: "https://www.shootingnewsweekly.com/optics/sightron-s6-5-30x56-ed-ir-riflescopes-with-a-new-lockable-turret", y: "2026-11-24", mla: "Luke C. \"Sightron S6 5-30×56 ED IR Riflescopes With A New Lockable Turret.\" Shooting News Weekly, 24 Nov. 2026." },
     { t: "Gun USA All Day", ttl: "Leupold's LCO Pro F2 Holds Zero Through 600 Rounds in Carbine Class", u: "https://gunusaallday.com/leupolds-lco-pro-f2-holds-zero-through-600-rounds-in-carbine-class", y: "2026-11-23", mla: "\"Leupold's LCO Pro F2 Holds Zero Through 600 Rounds in Carbine Class.\" Gun USA All Day, 23 Nov. 2026." },
     { t: "American Rifleman", ttl: "New for 2026: Pulsar Thermion 3 Riflescope", u: "https://www.americanrifleman.org/content/new-for-2026-pulsar-thermion-3-riflescope", y: "2026-11-10", mla: "American Rifleman Staff. \"New for 2026: Pulsar Thermion 3 Riflescope.\" American Rifleman, 10 Nov. 2026." },
