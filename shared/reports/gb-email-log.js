@@ -23,8 +23,49 @@ window.GB_EMAIL_LOG = {
           "status": "已预览·待所有者批准",
           "note": "预览 2 封合作草稿：① Kgl. priv. Feuerschützengesellschaft 1616 Prien am Chiemsee（DE / info@fsg-prien.de，当地 2026-11-30 10:15 = 北京 2026-11-30 17:15）；② SV-Westerpark（NL / info@sv-westerpark.nl，当地 2026-11-30 13:45 = 北京 2026-11-30 20:45）。今日周日，send_window.py 判 west_eu/uk/nordic/south_eu/east_eu/turkey/us/au/jp/sa 全部当地休息，gulf/israel/egypt 虽周日上班但当日名录内无「有公开邮箱」的俱乐部，故两封落点为工具给出的下一个净空窗 11-30。队列 queue/2026-11-29.json approved=false，未推云端。Agent Mail 剩余配额 47/50。",
           "messageId": ""
+        },
+        {
+          "time": "12:04",
+          "localTime": "11-29 07:04 (Asia/Riyadh) 周日",
+          "netWindow": "09:30-12:20 / 13:10-15:15（海湾·周日上班）",
+          "agent": "AI-GB-Sales",
+          "to": "info@sabtrd.com",
+          "subject": "GunBase (China, Taiwan) – red dots and scopes for SAB Trading Est.",
+          "type": "开发信（首触·A 级 score 9）",
+          "mode": "队列 Q017（send_queue.py，等当地净空窗）",
+          "status": "已入队·待当地净空窗派发",
+          "messageId": "",
+          "note": "沙特利雅得狩猎射击分销（Valiant Optics 分销名录，lead WEB3-024），此前 0 触达。执行时点当地 07:04 尚未上班（send_window 判 closed），按净空窗未硬发；落点当地 09:30 = 北京 14:30，队列自动派发。闸门预检 G4_WINDOW 拦下（符合预期），正文经 email_lang 生成、无价格/无承诺性表述，合规筛查 CLEAR（清单未列）。"
+        },
+        {
+          "time": "12:04",
+          "localTime": "11-29 05:04 (Europe/Berlin) 周日",
+          "netWindow": "09:30-11:50 / 13:10-15:15（西欧/中欧）",
+          "agent": "AI-GB-Sales",
+          "to": "info@waffenschumacher.com",
+          "subject": "Re: Value-tier optics & lights for Schumacher's wholesale range - GunBase",
+          "type": "跟进信（D12 重入队·修复假 sent）",
+          "mode": "队列 Q018（send_queue.py）",
+          "status": "已入队·待当地净空窗派发",
+          "messageId": "",
+          "note": "D-27 预检发现：Q014 于 11-28 标 status=sent，但 IMAP Sent 按 TO 检索仅存 2026-11-18 05:49 UTC 首触一封，sent_at 亦被写成 11-18 13:49——说明该条是与首触对账回填、D7 跟进从未实发。已重建正文（删除 FOB／EXW＋50% 订金句）并重入队，首触 11-18，本次间隔 11 天、0 回复。当地周日休息，落点 11-30 09:30 当地（北京 16:30）。"
+        },
+        {
+          "time": "12:04",
+          "localTime": "11-29 05:04 (Europe/Paris) 周日",
+          "netWindow": "09:30-11:50 / 13:10-15:15（西欧/中欧）",
+          "agent": "AI-GB-Sales",
+          "to": "optyss@orange.fr",
+          "subject": "Re: Optics for OPT'YSS French dealer range",
+          "type": "跟进信（D11 重入队·修复假 sent）",
+          "mode": "队列 Q019（send_queue.py）",
+          "status": "已入队·待当地净空窗派发",
+          "messageId": "",
+          "note": "同源问题：Q016 标 sent 但 IMAP Sent 仅存 2026-11-19 09:28 UTC 首触一封，sent_at 写成 11-19 17:28，D7 跟进未实发。正文沿用 11-28 已清洗版本（「Following up once more」改为「Following up」，避免重复致歉口径），无价格。当地周日休息，落点 11-30 09:30 当地（北京 16:30）。"
         }
-      ]
+      ],
+      "queuedToday": 3,
+      "salesNote": "截至 12:04（北京）对外实发 0 封：唯一在当地净空窗内的机会是沙特 Q017，落点北京 14:30；其余 7 条候选（欧洲 6 + 中东 1）当地为周日或未满 7 天去重窗。IMAP Sent 今日实读 0 封，与 quotaUsed=0 一致，差异 0（D-27 要求）。"
     },
     {
       "date": "2026-11-28",
