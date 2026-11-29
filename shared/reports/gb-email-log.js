@@ -7,9 +7,29 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-11-29",
+      "weekday": "周日",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "11:58",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "内部预览（非对外触达）",
+          "mode": "预览",
+          "status": "已预览·待所有者批准",
+          "note": "预览 2 封合作草稿：① Kgl. priv. Feuerschützengesellschaft 1616 Prien am Chiemsee（DE / info@fsg-prien.de，当地 2026-11-30 10:15 = 北京 2026-11-30 17:15）；② SV-Westerpark（NL / info@sv-westerpark.nl，当地 2026-11-30 13:45 = 北京 2026-11-30 20:45）。今日周日，send_window.py 判 west_eu/uk/nordic/south_eu/east_eu/turkey/us/au/jp/sa 全部当地休息，gulf/israel/egypt 虽周日上班但当日名录内无「有公开邮箱」的俱乐部，故两封落点为工具给出的下一个净空窗 11-30。队列 queue/2026-11-29.json approved=false，未推云端。Agent Mail 剩余配额 47/50。",
+          "messageId": ""
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "weekday": "周六",
-      "quotaUsed": 0,
+      "quotaUsed": 2,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -62,9 +82,34 @@ window.GB_EMAIL_LOG = {
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
           "note": "当地周六周末休息，sendableNow=false，未硬发；下一落点 11-30 09:30 当地（北京 16:30）。首触 2026-11-19 17:27（队列 Q003），间隔 9 天、0 回复。"
+        },
+        {
+          "time": "15:15:13",
+          "localTime": "11-28 10:15 (Europe/Istanbul)",
+          "agent": "AI-GB-Marketing",
+          "to": "iletisim@poligonmetropol.com",
+          "subject": "Ataşehir optics night, 50-gun line",
+          "type": "合作邀约（对外已发出）",
+          "mode": "云端队列派发（approval 13:39:36 后放行）",
+          "status": "已发送",
+          "messageId": "<179585011267.2099.15671186063837469613@gunbase-optics.com>",
+          "note": "Poligon Metropol（TR / Ataşehir İstanbul）；计划当地 10:15，实际 10:15:13，准点。总管席 2026-11-28 22:50 按 IMAP INTERNALDATE 回填（原台账缺此条、quotaUsed 记 0）"
+        },
+        {
+          "time": "18:45:13",
+          "localTime": "11-28 13:45 (Europe/Istanbul)",
+          "agent": "AI-GB-Marketing",
+          "to": "sarsilmaz@sarsilmaz.com",
+          "subject": "Optics track for Mersin 10 m juniors",
+          "type": "合作邀约（对外已发出）",
+          "mode": "云端队列派发（approval 13:39:36 后放行）",
+          "status": "已发送",
+          "messageId": "<179586271318.2310.2454922574853270539@gunbase-optics.com>",
+          "note": "Sarsılmaz Silah Sanayi（TR / Düzce）；计划当地 13:45，实际 13:45:13，准点。总管席按 IMAP INTERNALDATE 回填"
         }
       ],
-      "note": "2026-11-28 周六：三封 D7 跟进已入队（Q014-Q016），对外实发 0 封。原因：全部目标当地为周末休息，send_window.py 三地均 sendableNow=false，state=weekend，下一落点 11-30 09:30 当地。硬约束「周末不发 + 不在窗口不硬发」优先于发信数量目标。"
+      "note": "2026-11-28 周六：对外实发 2 封（Marketing 15:15:13 / 18:45:13，土耳其当地 10:15 / 13:45，准点落窗）；Sales 0 封，三封 D7 跟进已入队 Q014-Q016，待 11-30 09:30 当地窗口。总管席 22:50 按 IMAP INTERNALDATE 重建：原台账 quotaUsed=0 且漏记两封，与事实不符，已补正（Date 头 -0000 导致时间提前 8 小时，见指令板 D-28）。",
+      "rebuiltBy": "AI-GB-Team（总管席按 IMAP INTERNALDATE 重建，非业务线自报）"
     },
     {
       "date": "2026-11-27",
