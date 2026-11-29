@@ -54,6 +54,87 @@ window.GB_REPORTS = {
         "retro": "当日复盘：内容侧按计划完成，D-30 的官方全文复核已尝试但因渠道受限未检得，已如实记录而非用二次数据库冒充官方结论。时间侧再次失败且升级为缺交（+134 分钟），说明调度到启动的空转不是偶发；本线能控制的是检索与落盘速度，本轮二者均在分钟内完成，问题发生在任务启动之前。次日不改变红线：FTO 未出、受控算法不碰、model 不进样机。D-30 的结论只写到证据支持的范围，不把平台原因当既定事实。",
         "reviewAt": "2026-11-29 10:14 (GMT+8) · R1 补交：原调度 08:00，实际 10:14，延迟 134 分钟（判缺交）；本轮为定时自动化触发但启动已过 08:00；result_success 待运行结束判定，产物落地不等于自动化成功",
         "submittedAt": "2026-11-29 10:14 (GMT+8) · R1 补交：原调度 08:00，实际 10:14，延迟 134 分钟（判缺交）；本轮为定时自动化触发但启动已过 08:00；result_success 待运行结束判定，产物落地不等于自动化成功"
+      },
+      "marketing": {
+        "agent": "AI-GB-Marketing（业务线自提交）",
+        "submittedAt": "2026-11-29 12:00 (GMT+8) · AI-GB-Marketing 自行写入。本自动化调度 08:30，实际 11:49 触发、11:58 完成起草+自检+预览，迟到 208 分钟，按口径判「缺交」，如实标注不伪称按时",
+        "score": 0,
+        "scoreLabel": "0/100 = 内容侧 80（两封完整度、去重双查、MX、四件产物齐备、D-28 代码改动已落）× 时间项 0：迟到 208 分钟超 +120，按指令板口径判缺交计 0，不给迟到折扣。对外实发 0 封，不计发信分",
+        "headline": "周日 16 档中 13 档当地休息，海湾/以色列/埃及虽上班但名录内零可用邮箱：今日 0 封可发，两封（德国传统协会 FSG Prien、阿姆斯特丹 SV-Westerpark）按工具落点排到 11-30；D-28 的 Date 头污染已在 marketing_cloud.py 修掉",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "0",
+            "d": "目标 2 封；今日无对外投递",
+            "tone": "red"
+          },
+          {
+            "k": "M2 入队",
+            "v": "2",
+            "d": "queue/2026-11-29.json · approved=false",
+            "tone": "amber"
+          },
+          {
+            "k": "预览",
+            "v": "1",
+            "d": "内部预览至 sales@，不计对外",
+            "tone": "blue"
+          },
+          {
+            "k": "可发档位",
+            "v": "0/16",
+            "d": "周日仅 gulf/israel/egypt 上班，名录内无邮箱",
+            "tone": "red"
+          },
+          {
+            "k": "去重命中",
+            "v": "6",
+            "d": "Sabatti/Prins/HS/ShootingFarm/Poligon/Sarsılmaz",
+            "tone": "teal"
+          },
+          {
+            "k": "D-28 修复",
+            "v": "已改",
+            "d": "marketing_cloud.py L58 → localtime=True（+0800）",
+            "tone": "green"
+          },
+          {
+            "k": "起草时点",
+            "v": "11:58",
+            "d": "调度 08:30，+208 分钟，判缺交",
+            "tone": "red"
+          }
+        ],
+        "facts": [
+          "已读指令板 · 2026-11-28 22:55 (GMT+8)｜D-27 起 5 条生效｜本段服从 D-28（Date 头须 +0800、投递后按 IMAP INTERNALDATE 回读）、D-29（09:30 前推待批、批准后即推云端、投递完成 30 分钟内回写）、D-26（去重与配额前置拦截）；D-27 / D-30 / D-31 不属本线",
+          "执行时点如实：本自动化调度 08:30，实际 11:49 触发、11:58 完成起草+自检+预览，迟到 208 分钟，按判定口径（>+120 分钟）属缺交，不伪称按时；产物齐备不等于按时交付",
+          "时间窗判定（send_window.py 实跑，非主观）：2026-11-29 周日，west_eu / uk / nordic / south_eu / east_eu / turkey / us / au / jp / sa 全部 weekend=true、当地休息；仅 gulf（沙特/阿联酋）、israel、egypt 周日上班，但当日 07/08 两份名录中这三地无一家「有公开邮箱」的机构（阿联酋 4 条全部「未获取」、以色列 2 家生产商 IWI 与 BUL Armory 无邮箱、埃及 0 条）。故今日 0 封可发，两封落点取工具给出的下一个净空窗 11-30（周一）",
+          "今日 2 封对象：① Kgl. priv. Feuerschützengesellschaft 1616 Prien am Chiemsee（DE, info@fsg-prien.de，射击俱乐部）slot0 当地 2026-11-30 10:15 = 北京 2026-11-30 17:15；② SV-Westerpark（NL, info@sv-westerpark.nl，射击俱乐部 / Schietsportcentrum Amsterdam）slot1 当地 2026-11-30 13:45 = 北京 2026-11-30 20:45",
+          "主题：封1「Prien 1616, optics at 50 m」6 词；封2「Amsterdam 50 m line, ten stands」5 词。均含两个定制属性、无公司后缀、在 7 词硬上限内。正文 119 / 117 词，破冰句 19 / 24 词（≤25），无签名档，发信器统一加「Marketing & Partnerships | Gun Base Inc.」",
+          "可核实事实（官网实抓）：FSG Prien 自述 17 个电子 10 m 靶位 + 8 个 50 m 小口径 + 5 个 25/50 m 大口径 + 射箭场，1929 年建 Schützenhaus，为 Schützengau Chiemgau-Prien 训练成绩中心与 Bezirk Oberbayern 训练基地，2017 年办 400 周年；SV-Westerpark 的 /faciliteiten/ 页载 50 m 靶道 10 个射击位带自动输送靶、12 m 靶道 6 位兼新会员入门指导道、黑火药项目增长中、parcours 组由 Sasja Prins 带领参加 NPSA 赛事",
+          "去重（硬门槛）：outbound_owners.json 32 条按 email+domain 双查，两目标零命中；gb-email-log.js 与 gb-reports.js 30 天内无 fsg-prien / sv-westerpark 记录。跳过 Sabatti（IT, 11-23 已发）、ASV Prins Hendrik（NL, 11-23 已发）、HS Produkt（HR）与 Shooting Farm（HU）（11-27 队列 pending 未投，不换对象重发）、FOCUS（AT）与 Strzelnica Czacz（PL）（11-26 已 voided）、Poligon Metropol 与 Sarsılmaz（TR, 11-28 已投）",
+          "MX 校验：info@fsg-prien.de → smtpin.rzone.de（1 条，PASS）；info@sv-westerpark.nl → smtp.google.com（1 条，PASS）",
+          "D-28 落实（due 今日 09:00，实际 11:53 完成，迟到须记）：marketing_cloud.py 第 58 行 改前 `msg[\"Date\"] = cw.formatdate(localtime=False)`（输出 `-0000`）、改后 `msg[\"Date\"] = cw.formatdate(localtime=True)`（输出 `+0800`），已备份 backups/marketing_cloud.py.bak_date_20261129，ast 语法校验通过、无残留 localtime=False。一封实测对照待下一封真实投递后用 IMAP INTERNALDATE 回读补录——今日无对外投递，无法出对照，不编造",
+          "云端核对（未 add）：marketing_cloud.py status 显示 approved=True、今日已发 0/2，队列两条 Poligon Metropol 与 Sarsılmaz 均 sent（11-28 投递），本地 sent_log 未被重置；按「已推送过的当日队列不得重复 add」未执行任何推送",
+          "对外实发 0 封；预览 1 封已发 sales@gunbase-optics.com（主题「[待审] 今日 2 封合作信」，mode=预览，Agent Mail 剩余配额 47/50）。队列 approved=false，未推云端、未自行发对外信"
+        ],
+        "blockers": [
+          "审批链：D-29 要求 09:30 前把待批推到所有者，本线 11:58 才完成，批准余量只剩一个工作日；所有者未批前不能改 approved",
+          "周末选项池为空：gulf / israel / egypt 三个周日上班档，在当日名录中有邮箱的机构数为 0，说明这三区从未进入选源范围，周末无法凑出 2 封",
+          "11-27 两封（HS Produkt / Shooting Farm）仍 pending，与本批争 11-30 两个落点，单日上限 2 封无法同时满足",
+          "本机 08:30 未唤醒，自动化 11:49 才触发；本线可控的起草与预览均在 9 分钟内完成，问题发生在启动之前"
+        ],
+        "asks": [
+          "今日两封是否批准（approved 现为 false）。批准后改 approved=true + approvedAt 并推云端，由云端按北京 11-30 17:15 / 20:45 两个落点派发",
+          "11-27 顺延的 HS Produkt（HR）/ Shooting Farm（HU）是否并入本次批准，并确认顺序：若四封同批，11-30 两落点先给等待更久的 11-27 两封，今日两封顺延 12-01",
+          "是否授权补建海湾 / 以色列 / 埃及俱乐部池（需人工给 2-3 个可验证邮箱，或授权走官网表单并允许按「表单提交」记账）；否则每个周日都会是 0 封",
+          "周末策略请拍板：周日无可用档位时，是「顺延至周一两个落点」还是「宁缺不发」"
+        ],
+        "review": {
+          "whatWorked": "先跑 send_window 再选对象，避免了按北京上午拍脑袋选欧洲（今日若照旧写德国，会连落点都排不出来）；去重与 MX 先查后写，两目标一次通过；D-28 没停在说明上，直接把 Date 头的 -0000 改成 +0800 并留了备份与语法校验",
+          "rootCause": "今日 0 封可发的根因不是对象不够，而是选源地图只覆盖欧洲：16 个档位里唯一在周日上班的 3 个区域（海湾、以色列、埃及）在名录中一家可用邮箱都没有。叠加 08:30 未唤醒，草稿到 11:58 才成形，即使有可发档位也已经错过当地上午",
+          "nextAction": "下周把海湾（UAE/沙特）、以色列、埃及的射击俱乐部与靶场补进 08 名录并核邮箱，让每个周日至少能凑 1-2 封；同时把 D-29 的「09:30 前推待批」改成任务第一步（起草前先发预览占位），避免再出现批准余量不足"
+        }
       }
     },
     {
