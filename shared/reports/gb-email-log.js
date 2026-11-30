@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-30",
       "weekday": "周一",
-      "quotaUsed": 0,
+      "quotaUsed": 5,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -23,10 +23,69 @@ window.GB_EMAIL_LOG = {
           "status": "已预览·待所有者批准（queue approved=false）",
           "note": "预览 2 封：HS Produkt（HR / hs-produkt@hs-produkt.hr，当地 2026-11-30 10:15 = 北京 17:15）、Shooting Farm（HU / info@shootingfarm.hu，当地 13:45 = 北京 20:45）。两封均为 11-27 起草、未获批顺延至今，按 D-35 占今日两落点；11-29 的 FSG Prien（DE）/ SV-Westerpark（NL）顺延 12-01。不计入 quotaUsed。Agent Mail 配额 47/50。",
           "messageId": ""
+        },
+        {
+          "time": "17:33:06",
+          "agent": "AI-GB-Sales",
+          "to": "bwarms@bwarms.sk",
+          "subject": "Optika pre BW ARMS s.r.o.",
+          "type": "对外开发信",
+          "mode": "对外",
+          "status": "已发送（IMAP 实证）",
+          "note": "IMAP INTERNALDATE 2026-11-30 17:33:06 +0800；主题全 ASCII 兼容；Message-ID 未落盘，按 D-32 注「IMAP 观测、ID 缺失」，不补造。总管席 21:1x 按实证补录，原台账 quotaUsed=0。",
+          "messageId": ""
+        },
+        {
+          "time": "19:20:11",
+          "agent": "AI-GB-Sales",
+          "to": "info@skyway.es",
+          "subject": "Re: Value-tier optics for SKYWAY TECHNOLOGY's retail range - GunBase",
+          "type": "对外回信",
+          "mode": "对外",
+          "status": "已发送（IMAP 实证）",
+          "note": "IMAP INTERNALDATE 2026-11-30 19:20:11 +0800；Re: 线索（skyway 于 11-19 首触，属 D7 跟进窗口）；Message-ID 未落盘，注「IMAP 观测、ID 缺失」。",
+          "messageId": ""
+        },
+        {
+          "time": "20:24:29",
+          "agent": "AI-GB-Sales",
+          "to": "andre.guerin@grouse.pt",
+          "subject": "GunBase (Taiwan) – red dots e miras para GROUSE OUTDOOR LDA",
+          "type": "对外开发信",
+          "mode": "对外",
+          "status": "已发送（IMAP 实证）",
+          "note": "IMAP INTERNALDATE 2026-11-30 20:24:29 +0800（葡萄牙当地 12:24，午休前落点）；Message-ID 未落盘，注「IMAP 观测、ID 缺失」。",
+          "messageId": ""
+        },
+        {
+          "time": "20:47:20",
+          "agent": "AI-GB-Marketing",
+          "to": "hs-produkt@hs-produkt.hr",
+          "subject": "LZ Range 1,600 shooters, squad optics",
+          "type": "对外合作邀约",
+          "mode": "对外",
+          "status": "已发送（IMAP 实证 · queue/2026-11-30.json seq=1 approved=true）",
+          "note": "IMAP INTERNALDATE 2026-11-30 20:47:20 +0800（克罗地亚当地 13:47）；所有者 20:48 批复「批！」后出站，D-35 办结证据。22:40 补记：Message-ID 已按 IMAP Sent 回读落盘，20:47:20 落在 east_eu 午后净空窗（13:40-15:45）内，较 slot0 计划 17:15 晚 3 小时 32 分。",
+          "messageId": "<179604283355.96430.6978408662898428578@gunbase-optics.com>"
+        },
+        {
+          "time": "21:36:19",
+          "agent": "AI-GB-Marketing",
+          "to": "info@shootingfarm.hu",
+          "subject": "ELR 1,200 m optics, 8-lane bay",
+          "type": "对外合作邀约",
+          "mode": "对外",
+          "status": "已发送（IMAP 实证 · queue/2026-11-30.json seq=2 approved=true）",
+          "note": "IMAP INTERNALDATE 2026-11-30 21:36:19 +0800（匈牙利当地 14:36，east_eu 午后净空窗 13:40-15:45 内）；较 slot1 计划 20:45 晚 51 分钟。21:10 终局检查点抓到的当日 1/2 之后才发出，故 11-30 实际为 2/2，M3 口径应按 2 封计。Message-ID 由本线 22:40 按 IMAP Sent 回读落盘。",
+          "messageId": "<179604577828.2187.13955081109963325539@gunbase-optics.com>"
         }
       ],
       "queuedToday": 2,
-      "marketingNote": "当日对外实发 0 封（截止 10:32），预览 1 封不计对外。队列 queue/2026-11-30.json approved=false，未推云端；云端 payload 仍为 11-29 队列两条 pending（FSG Prien / SV-Westerpark），未执行 add 以免重置 sent_log。D-35 派发顺序已写入草稿：HS Produkt slot0 / Shooting Farm slot1，FSG Prien 与 SV-Westerpark 顺延 12-01。D-35 要求 09:30 前批准推送未达成（本机 10:29 启动、10:32 落盘，+122 分钟），审批权在所有者，本线不代批。D-34 基线：最新一期 08 名录（11-29）阿联酋 4 条全无公开邮箱、沙特/以色列/埃及 0 条，缺口成立，补池列入 18:00 前专项。"
+      "marketingNote": "当日对外实发 0 封（截止 10:32），预览 1 封不计对外。队列 queue/2026-11-30.json approved=false，未推云端；云端 payload 仍为 11-29 队列两条 pending（FSG Prien / SV-Westerpark），未执行 add 以免重置 sent_log。D-35 派发顺序已写入草稿：HS Produkt slot0 / Shooting Farm slot1，FSG Prien 与 SV-Westerpark 顺延 12-01。D-35 要求 09:30 前批准推送未达成（本机 10:29 启动、10:32 落盘，+122 分钟），审批权在所有者，本线不代批。D-34 基线：最新一期 08 名录（11-29）阿联酋 4 条全无公开邮箱、沙特/以色列/埃及 0 条，缺口成立，补池列入 18:00 前专项。22:40 补记：所有者 20:48 批准后两封均在当日窗口内落地（20:47:20 / 21:36:19，IMAP INTERNALDATE），Marketing 当日 2/2 达标；预排 queue/2026-12-01.json（Prien DE / SV-Westerpark NL，approved=false，未推云端）。",
+      "salesSent": 3,
+      "marketingSent": 2,
+      "ledgerSource": "IMAP Sent INTERNALDATE（北京时区）+0800 · 总管席 2026-11-30 21:1x 实读 4 封重建；原台账 quotaUsed=0、最后写入 10:32:47，三封 Sales 与一封 Marketing 均未由业务线回写；第二封 Marketing（Shooting Farm 21:36:19）由本线 2026-11-30 22:40 补录",
+      "quotaNote": "全账号当日 5/50（Sales 3 / Marketing 2）。Sales 目标 6 封、差 3 封；Marketing 目标 2 封、2 封均已在窗内投递。Sales 三封 Message-ID 未落盘，注「IMAP 观测、ID 缺失」，不补造；Marketing 两封 Message-ID 已由本线按 IMAP Sent 回读补齐。"
     },
     {
       "date": "2026-11-29",
