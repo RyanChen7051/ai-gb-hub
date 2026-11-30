@@ -13,23 +13,23 @@ window.GB_RD_DATA = {
     shortName: "AI GB-RD",
     en: "AI GB Research & Development",
     org: "GunBase 火械基地 · 全球技术与图纸储备中心",
-    version: "1.4.14",
-    reportDate: "2026-11-29",
-    generatedAt: "2026-11-29 10:14 (GMT+8) · R1 补交：原调度 08:00，实际 10:14，延迟 134 分钟（超过 +120 分钟，按判定口径为缺交）；本轮为定时自动化触发但启动已过 08:00；D-30 根因：本机 audit-log 今日无该自动化触发记录，平台侧触发/启动延迟证据不足，检索环节本轮耗时不构成瓶颈；result_success 待运行结束判定，产物落地不等于自动化成功",
+    version: "1.4.15",
+    reportDate: "2026-11-30",
+    generatedAt: "2026-11-30 09:49 (GMT+8) · R1 周报：定时触发时刻约 09:47，早于新版调度 10:00，属提前执行而非补交；按真实时刻记录，未伪称 10:00 准点；result_success 待运行结束判定，产物落地不等于自动化成功",
     scope: "全球 · 瞄准镜 / 枪械配件 / 战术装备",
-    tagline: "每日全球技术扫描 → 可落图纸的设计储备",
-    cadence: "每日 08:00（北京时间）自动更新",
+    tagline: "每周全球技术扫描 → 可落图纸的设计储备",
+    cadence: "每周一 10:00（北京时间）自动更新，覆盖上周一至上周日",
     desktopDir: "~/Desktop/AI-GB-RD/",
     note: "本页技术信号来自公开可核实来源（每条附 URL 与日期）；图纸设计储备是基于这些事实的工程推演方向，尚未量产、未做专利自由实施（FTO）检索，落地前须经工程评审与法务复核。IX 类军用项目只做趋势情报，不做仿制图纸。"
   },
 
   kpis: [
-    { label: "当日技术信号", value: "5", unit: "条", tone: "blue", sub: "5 新增 · 附 URL 与日期", v: "verified" },
-    { label: "图纸储备方向", value: "4", unit: "项", tone: "green", sub: "基于已核实事实的工程推演", v: "model" },
-    { label: "官方全文复核", value: "0", unit: "件", tone: "amber", sub: "USPTO/WIPO 本轮未检得 · 检索受限", v: "verified" },
-    { label: "新增专利", value: "1", unit: "件", tone: "purple", sub: "US12774870B2 公开 · 权项未取", v: "verified" },
-    { label: "可核实来源", value: "7", unit: "个", tone: "teal", sub: "厂商正式页 / 行业媒体 / 专利库", v: "verified" },
-    { label: "累计报告", value: "6", unit: "天", tone: "blue", sub: "11-23 / 11-25 / 11-26 / 11-27 / 11-28 / 11-29", v: "verified" }
+    { label: "上周技术信号", value: "10", unit: "条", tone: "blue", sub: "9 新增 + 1 进展 · 附 URL 与日期", v: "verified" },
+    { label: "图纸储备方向", value: "4", unit: "项", tone: "green", sub: "D-39 至 D-42 · 基于事实的工程推演", v: "model" },
+    { label: "新增专利", value: "4", unit: "件", tone: "purple", sub: "3 申请公布 + 1 授权 · 官方全文未取", v: "verified" },
+    { label: "官方全文复核", value: "0", unit: "件", tone: "amber", sub: "Google Patents 两例 404 · 交所有者拍板", v: "verified" },
+    { label: "可核实来源", value: "10", unit: "个", tone: "teal", sub: "厂商页 / 行业媒体 / 财经媒体转述国知局", v: "verified" },
+    { label: "报告节奏", value: "周报", unit: "期", tone: "blue", sub: "首期覆盖 11-23 至 11-29 · 历史日报保留", v: "verified" }
   ],
   // ===== 三大技术方向（关键词矩阵为方法，不是已抓取结果）=====
   domains: [
@@ -55,6 +55,233 @@ window.GB_RD_DATA = {
 
   // ===== 每日报告：新的一天插到 days[] 首位 =====
   days: [
+    {
+      date: "2026-11-30",
+      weekday: "周一",
+      period: "2026-11-23 00:00 至 2026-11-29 23:59 (GMT+8) · 上周一至上周日",
+      generatedAt: "2026-11-30 09:49 (GMT+8) · R1 周报：定时触发时刻约 09:47，早于新版调度 10:00，属提前执行而非补交；按真实时刻记录，未伪称 10:00 准点；result_success 待运行结束判定，产物落地不等于自动化成功",
+      headline: "周报首期：快拆座把材料牌号、分组扭矩与 RTZ 摆到同一张表；封闭红点的「夜视档位」被实测证伪；1,000 m 集成 LRF 与 12 μm 下探到中价位；四条中国专利只做到公开摘要级",
+      verdict: "覆盖 11-23 至 11-29，共检得 10 条可核实信号（9 新增 + T-29 进展 1 条）：接口 3 / 光学 3 / 电子 2 / 专利 4（其中有交叉计数，按主领域归类）。本周最值得转图纸的三点：① DNT 把 6063、1.5/1.7 英寸、35/30 in-lbs 分组扭矩与 ≤0.3 mil RTZ 写成厂商比较页，Steiner 与 Osight 又分别给出 20 与 15–17 in-lbs 的另一组窗口——扭矩与材料必须进入同一张公差预算表，不能只抄单一厂值；② Osight 评测把「有夜视档」与「夜视下可读」区分开，最低两档实测不可用、第三档才可读，和 SIG 最高档二次反光合并后，D-40 的验收项从档位数量改为夜视可读性与消光；③ Falcon 的 1–8× 标称与约 2.8× 实测起始倍率、LRF 1,000 m 标称与 >1,400 m 回波冲突，说明「标称口径一致性」本身是值得入图的验收维度。专利侧新增 4 件中国公开/授权，均为二次来源摘要；D-36 指定的官方全文渠道按 URL 与失败码记录后仍为 0/2，交所有者拍板代理所。所有设计储备均为 model 推演，热成像/夜视/火控只做通用趋势与机械接口，不碰受控算法。",
+      kpi: [
+        { k: "技术信号", v: "10", d: "9 新增 + 1 进展 · 附 URL 与日期", tone: "b" },
+        { k: "图纸储备", v: "4", d: "D-39 至 D-42 · 全部 v:model", tone: "g" },
+        { k: "新增专利", v: "4", d: "4 件中国公开/授权 · 权项未取", tone: "t" },
+        { k: "官方全文", v: "0", d: "Google Patents 两例 404 · 交所有者拍板", tone: "a" }
+      ],
+      signals: [
+        {
+        id: "T-51",
+        domain: "mount",
+        type: "新品·厂商正式比较页（上周发布）",
+        title: "DNT QDS150 / QDM150 / QDF170：6063 铝快拆座把 1.5 与 1.7 英寸、扭矩与 RTZ 写成同一张表",
+        fact: "DNT Optics 2026-11-26 官方比较页列出三款快拆座：QDS150 与 QDM150 光学中心高 1.5 英寸、QDF170 为 1.7 英寸；重量分别 2.93 oz、4.20 oz（含皮卡汀尼转接板）、4.69 oz。三者共同标称 6063 航空铝、硬质阳极、自动 locking latch、≤0.3 mil 归零复现、800 Gs / .50 BMG 后坐等级、−20 至 50°C 工作温度。安装扭矩按螺钉分组：QDS150 三颗 M5 为 35 in-lbs；QDM150 转接板 35 in-lbs、侧板 30 in-lbs；QDF170 两颗 M5 为 35 in-lbs。QDM150 采用双皮卡汀尼抓持（一侧快拆、一侧螺栓），QDF170 为 NVMD 翻侧座且排除 HS650 / HS650R。",
+        implication: "把「材料牌号—高度—重量—扭矩分组—RTZ 标称值」放进同一张图纸输入表，可直接形成扭矩阶梯与基准链验收；6063 与 7075/6061 的差异只作为候选对照，不按厂方口径当作强度结论。快拆 latch 的磨损寿命与重复定位需单独验证。",
+        src: "DNT Optics. \"QDM150 vs. QDS150 vs. QDF170: Which Quick-Detach Mount Should You Choose?\" DNT Optics, 26 Nov. 2026.",
+        url: "https://us.dntoptics.com/blogs/optics-comparison/qdm150-vs-qds150-vs-qdf170-which-quick-detach-mount-should-you-choose",
+        date: "2026-11-26",
+        v: "verified",
+        caveat: "厂商正式比较页；6063 牌号、≤0.3 mil、800 Gs 均为厂方标称，未见独立测试；1.5/1.7 英寸为轨面至光学中心高度，不直接等同镜环中心高的行业通用标注；不复制任何 proprietary 接口几何"
+        },
+        {
+        id: "T-52",
+        domain: "mount",
+        type: "实测·行业媒体（上周发布）",
+        title: "Steiner MPS 2.0：ACRO 式横向螺钉夹持座加宽，20 in-lb 扭矩，250 发实测未见异常",
+        fact: "American Rifleman 2026-11-28 刊出 Paul Fitch 的 MPS 2.0 评测：二代改用 CR2032、亮度按钮面积加倍且移至右下缘、称在 4 档下 90,000 小时续航、电池盖磁化。安装侧沿用 ACRO 式横向单螺钉夹持斜面纵向燕尾，T10 螺钉预涂蓝螺纹胶，作者按 20 inch-pounds 扭矩装到 Staccato HD P4.5 的 HOST 板上；作者明确写二代夹具比一代更宽、更大，一代曾需 Apex Tactical 售后夹具。两场共约 250 发（第二场 185 发，2/3 为 7 码 Dot Torture、其余 10 码 2 英寸圆），作者称未见明显问题、无闪烁。倒置发射器使反射镜片向下曲，作者认为较不易捕获杂光形成假点。",
+        implication: "夹持座加宽是可直接入图的改进方向：接触长度、斜面角、单螺钉预紧与板材厚度形成公差链；验收表应记录 20 in-lb 反复装拆后的贴合与零位，不因「无异常」而省略循环数。ACRO 轮廓与孔位不复制。",
+        src: "Fitch, Paul. \"Review: Steiner Optics MPS 2.0 Red Dot.\" American Rifleman, 28 Nov. 2026.",
+        url: "https://cdn.americanrifleman.org/content/review-steiner-optics-mps-2-0-red-dot",
+        date: "2026-11-28",
+        v: "verified",
+        caveat: "单一作者约 250 发实射，样品来源未说明，非实验室统计测试；90,000 小时为厂方标称；倒发射器防假点为作者解释，非量化光学测试"
+        },
+        {
+        id: "T-53",
+        domain: "optic",
+        type: "实测·行业媒体（上周发布）",
+        title: "Osight XE GN：7075-T6 封闭 emitter / RMR 脚位，最低两档在夜视下不可读，第三档才可用",
+        fact: "The Firearm Blog 2026-11-24 发布 Darwin N. 的 XE GN 评测：CNC 7075-T6 壳体、IPX7、1.8 oz（含电池）、0.91×0.71 英寸视窗、RMR 脚位、±45 MOA、1 MOA 每响；随附多种螺钉与 15–17 in-lbs 扭矩建议。十档亮度中前两档标为夜视用途，作者实测：最低档在夜视下看不到，第二档肉眼勉强可见但夜视下太暗，第三档（第一个日光档）才在夜视与肉眼同时清晰；作者约 700 发未见闪烁或明显耐久问题。厂方称 2 MOA 点在第 3 档 170,000 小时续航，作者明确未做真实续航测试。",
+        implication: "夜视兼容不能只按「有几档」判定：应把夜视增益条件下的最低可读档位、二次反光与误开灯率并列为验收项。D-38 的档位布局需增加「夜视可用档 ≠ 最低档」这一失败模式；壳体材料只取 7075-T6 的重量与刚性对照，不复制 RMR 脚位。",
+        src: "Darwin, N. \"TFB Review: The Osight XE GN.\" The Firearm Blog, 24 Nov. 2026.",
+        url: "http://www.thefirearmblog.com/blog/tfb-review-the-osight-xe-gn-44831596",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "单一样品、单一作者的主观夜视观察，无照度计或夜视设备型号记录；170,000 小时为厂方标称且作者未验证；RMR 脚位仅作通用接口趋势"
+        },
+        {
+        id: "T-54",
+        domain: "elec",
+        type: "二手转述·视频实测（上周发布）",
+        title: "Falcon Medusa M1 V2.0-650L：标称 1–8× 被实测起始倍率约 2.8×，LRF 标 1,000 m 却报出 >1,400 m",
+        fact: "Tactical Americans 2026-11-24 转述 sootch00 的实机视频：Medusa M1 V2.0-650L 标称 640×512 / 60 Hz / sub-15 mK、探测 2,500 m、内置 LRF 额定 1,000 m；作者称实测 LRF 返回超过 1,400 m。标称 1–8×，但评测者按 50 mm 物镜判断真实起始光学倍率约 2.8×，数字变倍为无级；四按键布局、画中画、陀螺仪、 Wi-Fi、快换 18650、金属屈光度与调焦环、随附悬臂座。",
+        implication: "「标称倍率 — 实测起始倍率」和「LRF 标称距离 — 实测回波」两类口径偏差都适合转成验收表，而不是规格宣传：用靶标法测起始倍率、用标准靶距核对测距显示，均只涉及外部可观察量。热成像只做通用机械与标称口径趋势，探测器与测距算法不入库。",
+        src: "Tactical Americans. \"Falcon Medusa M1V2.0-650L Thermal Scope Packs Flagship Specs at Budget Price.\" Tactical Americans, 24 Nov. 2026.",
+        url: "https://tacticalamericans.com/falcon-medusa-m1v2-0-650l-thermal-scope-packs-flagship-specs-at-budget-price",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "二手文字转述 YouTube 视频，非实验室测试；标称与实测口径冲突未获厂商确认；热成像属受管制品类，只做通用趋势与机械接口"
+        },
+        {
+        id: "T-55",
+        domain: "elec",
+        type: "行业盘点·厂商口径（上周发布）",
+        title: "Tactical Retailer 热成像盘点：1,000 m 集成 LRF 与 12 μm 已下探到 799.97–4,695 美元区间",
+        fact: "Tactical Retailer 2026-11-26 由 Gordy Krahn 刊出的经销商产品盘点列出：AGM RattlerV3 LRF 35-640（35 mm、sub-15 mK、2,560×2,560、1,000 m 镜内 LRF、2.5× 基础倍率、NE-4400 电池、MSRP 4,695 美元）；Alpen Apex 640 50 mm 夹片（640×512 / 12 μm / sub-18 mK、50 mm、1,000 m LRF、镁合金壳、MSRP 2,999.99 美元）；Angry Stag ThermaLoc 320（Lynred 320×240、无快门、50 Hz、1,125 m 探测、1000G、MSRP 999 美元起）；Armasight Contractor Pro 640（12 μm、1.8 GHz 四核 GPU、IP67、MSRP 4,499 美元）；ATN ThOR 6（≤15 mK / 12 μm、SharpIR AI、部分型号 LRF、MSRP 2,695 美元起）；Sightmark Shade（256×192 / 12 μm / sub-50 mK、IP65、MSRP 799.97 美元起）。",
+        implication: "可作为「LRF 与基础倍率成为中价位标配」的价位锚点；图纸端只取夹片夹持套、镁合金壳体与电池仓的机械趋势，以及 IP 等级与后坐等级作为验收字段。AI 图像增强、NETD 与探测距离均为厂方口径，不作性能结论。",
+        src: "Krahn, Gordy. \"Thermal Optics Roundup.\" Tactical Retailer, 26 Nov. 2026.",
+        url: "https://www.tacretailer.com/optics/thermal-optics-roundup",
+        date: "2026-11-26",
+        v: "verified",
+        caveat: "行业媒体面向经销商的产品盘点，全部规格/MSRP 为厂方口径，非独立测试；文章未说明样品是否实测；受管制品类只做通用机械接口与价位趋势"
+        },
+        {
+        id: "T-56",
+        domain: "optic",
+        type: "进展更新（T-29）·厂商规格页 + 行业媒体",
+        title: "SIGHTRON S6 5-30×56 ED IR 锁定旋钮：官方页写明仅仰角锁定且已向授权经销商出货",
+        fact: "SIGHTRON 官方产品页（SKU 66014）列「Elevation Locking Turret」「SHIPPING TO AUTHORIZED RETAILERS NOW」、5–30× / 56 mm / 34 mm 管、Zero Stop、11 档开关式照明、IPX7、1000G、ExacTrack W&E、23.3 MRAD 仰角与 17.5 MRAD 风偏。Shooting News Weekly 2026-11-24 文章再次确认锁定功能严格限于仰角、与既有 zero stop 并存，三个 SKU 1,899.99–1,999.99 美元，作者指出产品页与新闻稿同日上线但厂商新闻稿日期为 11-15。",
+        implication: "这是 T-29 的进展更新而非新型号：单轴锁定与 zero stop 的叠层关系已有量产先例，可作为 D-38 的对照样本；新增可核实事实是「已向授权经销商出货」与官方页的仰角锁定限定。",
+        src: "Shooting News Weekly. \"Sightron S6 5-30×56 ED IR Riflescopes With A New Lockable Turret.\" Shooting News Weekly, 24 Nov. 2026.",
+        url: "https://www.shootingnewsweekly.com/optics/sightron-s6-5-30x56-ed-ir-riflescopes-with-a-new-lockable-turret",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "厂商新闻稿原日期 11-15 早于覆盖窗口，本条按 11-24 行业媒体文章与官方页本周可访问状态记为进展更新；官方页未显示发布日期；Shipping 状态为厂方口径"
+        },
+        {
+        id: "T-57",
+        domain: "optic",
+        type: "专利·申请公布（上周）·二次来源",
+        title: "CN123156425A：宇瞳光学 14 枚透镜五组元变焦，1/2.7″ 靶面 436–850 nm 7× 变倍",
+        fact: "新浪财经 2026-11-25 引国家知识产权局信息：东莞市宇瞳光学科技股份有限公司「一种变焦镜头」申请公布号 CN123156425A、申请号 CN202611400016.0、申请公布日 2026-11-24、申请日 2026-09-10，发明人费穷等五人，分类号 G02B15/14、G02B15/17、G02B13/00、G02B13/18。摘要称镜头沿光轴依次为第一固定组（正）、变焦组（负）、第二固定组（正）、对焦组（负）、第三固定组（正），通过移动变焦组与对焦组在广角/长焦端切换；14 枚透镜构成五组元，在 1/2.7″ 靶面、436–850 nm 波段实现广角端共焦与 7× 变倍。",
+        implication: "只作变焦镜组架构的公开技术情报：五组元正负光焦度排布与变焦/对焦组联动可用于理解凸轮与导轨公差分配；不照搬透镜参数，不做规避结论。落图前必须官方全文与 FTO。",
+        src: "新浪财经. \"宇瞳光学申请变焦镜头相关专利，该变焦镜头实现7倍变倍等高性能成像作用.\" 新浪财经, 25 Nov. 2026.",
+        url: "https://finance.sina.com.cn/stock/aigc/zl/2026-11-25/doc-inizxian8571282.shtml",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "二次财经媒体转述国知局公告，非官方全文；本轮 Google Patents 该号返回 404，独立权项未取；该专利为安防镜头方向，与瞄准镜不是同一产品，只作光机架构参考；FTO 待"
+        },
+        {
+        id: "T-58",
+        domain: "optic",
+        type: "专利·实用新型授权（上周）·二次来源",
+        title: "CN202620145345.4：奥普特「可调式双视野镜头」用可转动棱镜解决共轴性与良品率",
+        fact: "证券之星 2026-11-25 据天眼查信息：广东奥普特科技股份有限公司「一种可调式双视野镜头」实用新型授权，申请号 CN202620145345.4，授权日 2026-11-24。摘要称镜头壳体内设反射腔与分光腔，物侧镜组连通反射腔，两个像侧镜组分别连通分光腔，反射棱镜组件与分光棱镜组件均可转动安装；用于解决固定式棱镜安装导致共轴性差与良品率低的问题。",
+        implication: "可转动棱镜的安装基准与可调锁紧方式属于光机共轴性方向，可作为 D-42 的参考思路；仅记录公开摘要，不复制结构，不把授权等同于可自由实施。",
+        src: "证券之星. \"奥普特获得实用新型专利授权：一种可调式双视野镜头.\" 证券之星, 25 Nov. 2026.",
+        url: "https://news.stockstar.com/RB2026112500007571.shtml",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "二次数据库（天眼查）经财经媒体转述，授权号与权项未用官方全文核对；非瞄准镜专用；FTO 待"
+        },
+        {
+        id: "T-59",
+        domain: "optic",
+        type: "专利·实用新型授权（上周）·二次来源",
+        title: "CN202620107713.6：奥普特「液态调焦镜头」用柔性安装座隔离装配应力",
+        fact: "证券之星 2026-11-25 据天眼查信息：广东奥普特科技股份有限公司「一种液态调焦镜头」实用新型授权，申请号 CN202620107713.6，授权日 2026-11-24。摘要称外壳组件内物侧镜组与像侧镜组之间设柔性安装座，其边沿被两镜组夹紧、液体透镜安装在中间位置以脱离两镜组，用于解决液体透镜在装配或使用中因应力集中损坏的问题。",
+        implication: "对镜筒设计的可迁移点是「柔性支承把装配夹紧力与光学元件本体隔离」，可用于评价夹持环与镜片座的应力路径；液体透镜本身不进入图纸，权项与法律状态待官方核对。",
+        src: "证券之星. \"奥普特获得实用新型专利授权：一种液态调焦镜头.\" 证券之星, 25 Nov. 2026.",
+        url: "https://news.stockstar.com/RB2026112500007896.shtml",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "二次数据库经财经媒体转述；授权号/权项未经 USPTO 或国知局官方全文核对；非瞄准镜专用；FTO 待"
+        },
+        {
+        id: "T-60",
+        domain: "elec",
+        type: "专利·授权（上周）·二次来源",
+        title: "CN118229559B：浙江大学与永新光学公开温度退化模型驱动的像质提升方法",
+        fact: "新浪财经 2026-11-25 引国家知识产权局信息：浙江大学、宁波永新光学股份有限公司「一种深空极端环境下的光学图像质量提升方法」授权公告号 CN118229559B、授权公告日 2026-11-24、申请号 CN202410521812.4、申请日 2024-04-28。摘要称先用常温物理参数构建深空极端环境退化模型，光线追迹计算不同温度下的退化点扩散函数，构建训练集训练图像质量提升网络，再对当前采集图像做像质提升。",
+        implication: "只记录「温度—点扩散函数—图像退化」这一工程现象的公开研究方向，可提示光机热补偿与验收温度点的关联；算法、训练数据与网络结构一律不入图、不碰受控处理链。",
+        src: "新浪财经. \"浙江大学永新光学取得光学图像质量提升方法相关专利，实现深空极端环境下光学图像的像质提升.\" 新浪财经, 25 Nov. 2026.",
+        url: "https://finance.sina.com.cn/stock/aigc/zl/2026-11-25/doc-inizxaup1871869.shtml",
+        date: "2026-11-24",
+        v: "verified",
+        caveat: "二次财经媒体转述国知局公告，权项未取；深空场景不是战术产品，不能外推为瞄具性能；只做通用技术趋势，AI 算法不入库；FTO 待"
+        }
+      ],
+      designs: [
+        {
+          id: "D-39",
+          name: "快拆座材料—扭矩—复零公差预算表",
+          domain: "mount",
+          priority: "P0",
+          status: "概念推演",
+          basis: "T-51（DNT 6063 / 35 与 30 in-lbs / ≤0.3 mil）、T-52（Steiner 加宽夹具 / 20 in-lb）、T-53（Osight 15–17 in-lbs）、T-09（存量 6061/7075 对照）",
+          input: "把三类扭矩窗口与材料牌号放进同一张矩阵：接触面长度、斜面角、螺钉预紧、latch 磨损、温度区间；厂方 RTZ 值只作目标不是结论。",
+          drawing: [
+            "导轨接触面与斜面角的基准链",
+            "分组扭矩—装配顺序记录表",
+            "反复拆装后 latch 磨损量测点",
+            "6063/6061/7075 候选材料的重量与刚度对照栏"
+          ],
+          verify: "循环装拆后的零位复现、扭矩离散下的夹持位移、后坐等效加载后的滑移",
+          gate: "不复制 ACRO / RMR / A-CUT 具体轮廓与孔位；所有厂方数值需自测复核；FTO 待",
+          v: "model"
+        },
+        {
+          id: "D-40",
+          name: "夜视可用档位与最高档消光验收",
+          domain: "optic",
+          priority: "P1",
+          status: "概念推演",
+          basis: "T-53（Osight 最低两档夜视不可用）、T-56（SIGHTRON 11 档）、T-49（SIG 最高档二次反光）、D-38（存量方向）",
+          input: "在 D-38 的档间关闭位上增加夜视增益条件：记录最低可读档、止挡手感、最高档内壁与分划二次反光；亮度档数量本身不作为合格指标。",
+          drawing: [
+            "档位—关闭位—止挡角度布局",
+            "旋钮内壁遮光与消光结构",
+            "夜视增益下的读数记录卡",
+            "误开灯率统计表"
+          ],
+          verify: "夜视与裸眼双条件下的最低可读档、最高档反光、回位精度、误触率",
+          gate: "照明电路与图像处理算法不入库；不复制现有分划几何；FTO 待",
+          v: "model"
+        },
+        {
+          id: "D-41",
+          name: "标称倍率与实测起始倍率一致性工装",
+          domain: "elec",
+          priority: "P1",
+          status: "技术跟踪",
+          basis: "T-54（Falcon 标称 1–8× vs 评测约 2.8× 起始）、T-47（RIX 光学变倍口径分歧）",
+          input: "只用外部可观察量：固定靶标距离下的视角放大比、目镜端显示放大与物镜端采集变化的区分记录；不引用探测器或变倍算法参数。",
+          drawing: [
+            "靶标—整机—观察端对准夹具",
+            "倍率读数与靶标尺寸记录表",
+            "目镜端与物镜端放大来源的标注字段"
+          ],
+          verify: "同一靶标下的实测起始倍率重复性、与厂方标称的偏差分布",
+          gate: "受管制品类只做通用接口与标称口径趋势；不做探测器规格、不做图像处理；出口合规复核后立项",
+          v: "model"
+        },
+        {
+          id: "D-42",
+          name: "五组元变焦的镜座公差与可转动棱镜共轴调整座预研",
+          domain: "optic",
+          priority: "P2",
+          status: "概念推演",
+          basis: "T-57（CN123156425A 五组元）、T-58（CN202620145345.4 可转动棱镜）、T-59（柔性安装座隔离应力）",
+          input: "只提取公开摘要中的工程问题：变焦/对焦组移动的导向与限位、棱镜转动后的共轴调整与锁紧、夹紧力与光学件隔离；不照搬透镜曲率、棱镜角度或权项结构。",
+          drawing: [
+            "镜组移动导向与限位槽的公差分配栏",
+            "棱镜转动座的可调与锁紧基准",
+            "镜片座柔性隔离的应力路径示意"
+          ],
+          verify: "导向重复性、转动后共轴漂移、夹紧力加载后的镜片应力",
+          gate: "三件中国专利均只有二次来源摘要，官方全文与 FTO 未完成；本方向仅作预研，禁入样机",
+          v: "model"
+        }
+      ],
+      watchlist: [
+        "D-36 要求「记录当次尝试 URL 与失败码，仍失败即交所有者拍板代理所」已执行：本轮 Google Patents https://patents.google.com/patent/CN123156425A/zh 与 https://patents.google.com/patent/US12808632B2/en 均返回 Error 404 (Not Found)，未取得官方全文；请所有者拍板是否委托代理所调取。",
+        "新增 4 件中国专利（CN123156425A / CN202620145345.4 / CN202620107713.6 / CN118229559B）只有二次财经或数据库转述摘要，独立权项与法律状态未核；连同存量 7 件共 11 件需 FTO。",
+        "D-36 的 due 08:00 来自每日口径，与邦杰 2026-11-30 改成「每周一 10:00 周报」的决定冲突；请总管席在下一版指令板更新 R1 调度与判定口径，本轮按新版周报执行并如实标注触发时刻。",
+        "Falcon Medusa 的 LRF 1,000 m 标称与 >1,400 m 评测回波、1–8× 标称与约 2.8× 起始倍率仍冲突，需正式规格书或第二套实测。",
+        "Osight 夜视最低两档不可读为单一作者主观观察，未记录夜视设备型号与照度；需在统一夜视增益条件下复测后才能写入验收阈值。",
+        "热成像、夜视、火控与 XM157 等军用项目只做通用趋势与机械接口情报，不做仿制图纸、不碰受控算法；受管制品类出口合规未复核前不得立项。"
+      ],
+      dataNote: "覆盖 2026-11-23 00:00 至 2026-11-29 23:59（北京时间）。本轮以厂商正式页、行业媒体、二次财经/专利数据库转述为来源，10 条信号均附真实 URL 与日期，厂商口径、二手转述与主观观察逐条标注 caveat；9 条新增、1 条为 T-29 进展更新，未检出独立实验室级第三方复现。D-36 的官方全文尝试按「记录 URL 与失败码」执行，Google Patents 两例 404，未用二次数据库冒充官方结论。事实 v:verified 与工程推演 v:model 严格分列；4 项图纸储备均为基于公开事实的推演方向，不是已量产设计，FTO 未完成前禁入样机。"
+    },
     {
       date: "2026-11-29",
       weekday: "周日",
@@ -1147,6 +1374,16 @@ window.GB_RD_DATA = {
 
   // ===== 检索来源（MLA）=====
   sources: [
+    { t: "DNT Optics", ttl: "QDM150 vs. QDS150 vs. QDF170: Which Quick-Detach Mount Should You Choose?", u: "https://us.dntoptics.com/blogs/optics-comparison/qdm150-vs-qds150-vs-qdf170-which-quick-detach-mount-should-you-choose", y: "2026-11-26", mla: "DNT Optics. \"QDM150 vs. QDS150 vs. QDF170: Which Quick-Detach Mount Should You Choose?\" DNT Optics, 26 Nov. 2026." },
+    { t: "American Rifleman", ttl: "Review: Steiner Optics MPS 2.0 Red Dot", u: "https://cdn.americanrifleman.org/content/review-steiner-optics-mps-2-0-red-dot", y: "2026-11-28", mla: "Fitch, Paul. \"Review: Steiner Optics MPS 2.0 Red Dot.\" American Rifleman, 28 Nov. 2026." },
+    { t: "The Firearm Blog", ttl: "TFB Review: The Osight XE GN", u: "http://www.thefirearmblog.com/blog/tfb-review-the-osight-xe-gn-44831596", y: "2026-11-24", mla: "Darwin, N. \"TFB Review: The Osight XE GN.\" The Firearm Blog, 24 Nov. 2026." },
+    { t: "Tactical Americans", ttl: "Falcon Medusa M1V2.0-650L thermal scope packs flagship specs at budget price", u: "https://tacticalamericans.com/falcon-medusa-m1v2-0-650l-thermal-scope-packs-flagship-specs-at-budget-price", y: "2026-11-24", mla: "Tactical Americans. \"Falcon Medusa M1V2.0-650L Thermal Scope Packs Flagship Specs at Budget Price.\" Tactical Americans, 24 Nov. 2026." },
+    { t: "Tactical Retailer", ttl: "Thermal Optics Roundup", u: "https://www.tacretailer.com/optics/thermal-optics-roundup", y: "2026-11-26", mla: "Krahn, Gordy. \"Thermal Optics Roundup.\" Tactical Retailer, 26 Nov. 2026." },
+    { t: "Shooting News Weekly", ttl: "Sightron S6 5-30×56 ED IR Riflescopes With A New Lockable Turret", u: "https://www.shootingnewsweekly.com/optics/sightron-s6-5-30x56-ed-ir-riflescopes-with-a-new-lockable-turret", y: "2026-11-24", mla: "Shooting News Weekly. \"Sightron S6 5-30×56 ED IR Riflescopes With A New Lockable Turret.\" Shooting News Weekly, 24 Nov. 2026." },
+    { t: "新浪财经", ttl: "宇瞳光学申请变焦镜头相关专利，该变焦镜头实现7倍变倍等高性能成像作用", u: "https://finance.sina.com.cn/stock/aigc/zl/2026-11-25/doc-inizxian8571282.shtml", y: "2026-11-25", mla: "新浪财经. \"宇瞳光学申请变焦镜头相关专利，该变焦镜头实现7倍变倍等高性能成像作用.\" 新浪财经, 25 Nov. 2026." },
+    { t: "证券之星", ttl: "奥普特获得实用新型专利授权：一种可调式双视野镜头", u: "https://news.stockstar.com/RB2026112500007571.shtml", y: "2026-11-25", mla: "证券之星. \"奥普特获得实用新型专利授权：一种可调式双视野镜头.\" 证券之星, 25 Nov. 2026." },
+    { t: "证券之星", ttl: "奥普特获得实用新型专利授权：一种液态调焦镜头", u: "https://news.stockstar.com/RB2026112500007896.shtml", y: "2026-11-25", mla: "证券之星. \"奥普特获得实用新型专利授权：一种液态调焦镜头.\" 证券之星, 25 Nov. 2026." },
+    { t: "新浪财经", ttl: "浙江大学永新光学取得光学图像质量提升方法相关专利", u: "https://finance.sina.com.cn/stock/aigc/zl/2026-11-25/doc-inizxaup1871869.shtml", y: "2026-11-25", mla: "新浪财经. \"浙江大学永新光学取得光学图像质量提升方法相关专利，实现深空极端环境下光学图像的像质提升.\" 新浪财经, 25 Nov. 2026." },
     { t: "DNT Optics", ttl: "Introducing the DNT ThermNight TNC4K650R", u: "https://us.dntoptics.com/blogs/news/introducing-the-dnt-thermnight-tnc4k650r-the-pinnacle-of-multispectral-precision", y: "2026-11-27", mla: "DNT Optics. \"Introducing the DNT ThermNight TNC4K650R: The Pinnacle of Multispectral Precision.\" DNT Optics, 27 Nov. 2026." },
     { t: "RIX Optics", ttl: "RIX LPR L6R Thermal Riflescope: Adjustable LRF, Optical Zoom and Smart Ballistics", u: "https://eu.rixoptics.com/blogs/news/rix-lpr-l6r-thermal-riflescope-adjustable-lrf-optical-zoom-and-smart-ballistics", y: "2026-10-13", mla: "RIX Optics. \"RIX LPR L6R Thermal Riflescope: Adjustable LRF, Optical Zoom and Smart Ballistics.\" RIX Optics, 13 Oct. 2026." },
     { t: "Precise Shooters", ttl: "RIX L6R Thermal Scope Fixes the Range-Then-Aim Lag Hunters Hate", u: "https://preciseshooters.com/rix-l6r-thermal-scope-fixes-the-range-then-aim-lag-hunters-hate", y: "2026-11-25", mla: "Precise Shooters. \"RIX L6R Thermal Scope Fixes the Range-Then-Aim Lag Hunters Hate.\" Precise Shooters, 25 Nov. 2026." },
