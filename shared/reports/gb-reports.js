@@ -139,7 +139,7 @@ window.GB_REPORTS = {
                   "时间窗：send_window.py --country croatia / hungary 于 10:29 实跑，两地同属 east_eu（Europe/Zagreb · Europe/Budapest，同为 CET），周一两地净空窗 09:30-12:20 / 13:40-15:45，weekend=false，10:29 北京 = 当地 03:29「尚未上班」，两落点均在窗内",
                   "云端核对：marketing_cloud.py status 于 10:30 实跑返回 approved False / 今日已发 0/2，payload 仍为 11-29 队列两条 pending（FSG Prien / SV-Westerpark）；未执行 add，避免重置 sent_log 与 last_sent_at",
                   "预览已发 sales@gunbase-optics.com，主题「[待审] 今日 2 封合作信」，Agent Mail 10:32 直发，配额余 47/50",
-                  "D-34 基线（due 18:00）：08 名录最新一期 2026-11-29（11-30 期未产出）3,662 行中，阿联酋 4 条全无公开邮箱、沙特 0 条、以色列 0 条、埃及 0 条；已查 4 家、0 家可验证邮箱，缺口成立，补池列入 18:00 前专项，不在本节虚报补池数"
+                  "D-34（due 18:00）：基线缺口成立 —— 08 名录最新一期 2026-11-29（11-30 期未产出）3,662 行中阿联酋 4 条全无公开邮箱、沙特 0 条、以色列 0 条、埃及 0 条。本轮已联网实查 8 家：沙特 2 家取得自有渠道邮箱且 MX 通过（Desert Hunter / contact@desert-hunter.com / MX 2 条 oxcs.net；Saudi Shooting Federation / info@ssf.sa / MX 2 条 fortimailcloud），以色列 3 家仅电话或 WhatsApp、无邮箱，阿联酋 2 家来源为第三方目录或非场馆主体，埃及 0 家可定位。逐家记录见 08 名录目录 2026-11-30_海湾以色列埃及补池核查.md；两家沙特对象的归属与口径待所有者裁定，未入待发池、未虚构补池数"
             ],
             "blockers": [
                   "审批权只在所有者：两封 approved=false，未获批准不得推云端、不得对外实发；D-35 要求的 09:30 前批准推送今日未达成，两落点（北京 17:15 / 20:45）的余量正在消耗",
