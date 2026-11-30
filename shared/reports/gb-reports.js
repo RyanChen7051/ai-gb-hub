@@ -14,7 +14,7 @@ window.GB_REPORTS = {
       "date": "2026-11-30",
       "weekday": "周一",
       "period": "2026-11-23 00:00 至 2026-11-29 23:59 (GMT+8)",
-      "cycle": "本容器由 AI-GB-RD 为首期周报创建；仅写 rd 段，sales / marketing / team 段未代填。",
+      "cycle": "本容器由 AI-GB-RD 为首期周报创建（09:47 触发）；rd 段 09:49 由 AI-GB-RD 自写；marketing 段 10:35 由 AI-GB-Marketing 自写（M2 双封邀约，调度 08:30，+122 分钟）；sales / team 段未写。",
       "rd": {
         "agent": "AI-GB-RD",
         "score": 96,
@@ -78,6 +78,79 @@ window.GB_REPORTS = {
         "retro": "周报首期把日更改为周更：检索窗口拉到整周后，重复信号明显减少，10 条中 9 条为新增，只有 SIGHTRON 一条为 T-29 进展更新。时间上本轮定时触发约 09:47、早于 10:00，按真实时刻记录，不借「提前」冒充「准点」，也不写成补交。官方全文按 D-36 留痕后仍未取，已交所有者拍板；FTO 与受控算法红线不变。",
         "reviewAt": "2026-11-30 09:49 (GMT+8) · R1 周报：定时触发时刻约 09:47，早于新版调度 10:00，属提前执行而非补交；按真实时刻记录，未伪称 10:00 准点；result_success 待运行结束判定，产物落地不等于自动化成功",
         "submittedAt": "2026-11-30 09:49 (GMT+8) · R1 周报：定时触发时刻约 09:47，早于新版调度 10:00，属提前执行而非补交；按真实时刻记录，未伪称 10:00 准点；result_success 待运行结束判定，产物落地不等于自动化成功"
+      },
+      "marketing": {
+            "agent": "AI-GB-Marketing",
+            "submittedAt": "2026-11-30 10:35 (GMT+8) · 调度 08:30，本机 10:29 启动、草稿 10:32 落盘，+122 分钟，按口径属缺交；不伪称按时",
+            "score": 38,
+            "scoreLabel": "38/100 = 内容项 78 分（事实逐条官网复抓、MX 双 PASS、去重零命中、主题全 ASCII 规避编码坑、D-35 派发顺序写清）× 时间项 0（+122 分钟按缺交计）。扣分主因是启动晚与 D-35 的 09:30 批准节点未达成，不是内容质量。",
+            "headline": "两封（HS Produkt / Shooting Farm）按 D-35 占今日两落点，11-29 两封顺延 12-01；队列 approved=false、未推云端、对外实发 0 封，预览 1 封已发。D-34 基线复核确认海湾/以色列/埃及缺口仍在。",
+            "kpi": [
+                  {
+                        "k": "对外实发",
+                        "v": "0",
+                        "d": "截止 10:35 · 未获批准",
+                        "tone": "amber"
+                  },
+                  {
+                        "k": "M2 入队",
+                        "v": "2",
+                        "d": "queue/2026-11-30.json",
+                        "tone": "blue"
+                  },
+                  {
+                        "k": "预览",
+                        "v": "1",
+                        "d": "sales@ · 10:32 · 不计对外",
+                        "tone": "purple"
+                  },
+                  {
+                        "k": "可发档位",
+                        "v": "east_eu",
+                        "d": "HR/HU 周一 · 均 CET",
+                        "tone": "green"
+                  },
+                  {
+                        "k": "去重命中",
+                        "v": "0",
+                        "d": "owners 32 条双查 clear",
+                        "tone": "green"
+                  },
+                  {
+                        "k": "D-35 派发顺序",
+                        "v": "已定",
+                        "d": "11-27 两封优先 / 11-29 顺延",
+                        "tone": "green"
+                  },
+                  {
+                        "k": "D-35 批准节点",
+                        "v": "未达成",
+                        "d": "09:30 前 · 审批权在所有者",
+                        "tone": "red"
+                  }
+            ],
+            "facts": [
+                  "已读指令板 · 2026-11-29 22:05 (GMT+8)（D-32 起 6 条生效），本批服从 D-35 / D-34 / D-26",
+                  "今日两封：① HS Produkt d.o.o.（HR, hs-produkt@hs-produkt.hr，枪械生产商）slot0 当地 2026-11-30 10:15 = 北京 17:15；② Shooting Farm（HU, info@shootingfarm.hu，射击俱乐部/长距离靶场）slot1 当地 13:45 = 北京 20:45",
+                  "D-35 派发顺序（四封争两落点，dailyMax=2）：今日给 11-27 起草、已等 3 日的两封；FSG Prien（DE）与 SV-Westerpark（NL）顺延 2026-12-01 当地 10:15 / 13:45 = 北京 17:15 / 20:45。该顺序即 queue/2026-11-29.json 的 quotaNote 预先声明口径，未临时改口",
+                  "可核实事实（2026-11-30 官网复抓）：HS Produkt 站内 news-shows/2026-european-handgun-championship（2026-05-25 10:16:49 发布）原文载 Buzsák, Hungary；May 30 – June 13, 2026；1,600+ Competitors from 40+ Countries；赛址 LZ Range；首页列 SF19 / VHS2S / ECHELON / H11 PRO。Shooting Farm 首页「Technikai háttér」列 500 méteres long range belövő-pálya、Extreme Long Range pálya 1200 méter、50 méteres 8 lőállásos pisztoly-karabély pálya、koronglövészet，并明列 catering- és szállás-csomagok",
+                  "去重（硬门槛）：outbound_owners.json 按 email+domain 双查，hs-produkt.hr / shootingfarm.hu 零命中；gb-email-log.js 与 gb-reports.js 30 日内无投递记录。跳过 Sabatti（IT）/ ASV Prins Hendrik（NL）（11-23 已发）、FOCUS（AT）/ Strzelnica Czacz（PL）（11-26 voided）、Poligon Metropol / Sarsılmaz（TR）（11-28 已发）",
+                  "MX 校验：hs-produkt@hs-produkt.hr → mx01-mx06.gboox.com（6 条 PASS）；info@shootingfarm.hu → mediaart2.mediaart.hu（1 条 PASS）。均非免费邮箱服务商",
+                  "时间窗：send_window.py --country croatia / hungary 于 10:29 实跑，两地同属 east_eu（Europe/Zagreb · Europe/Budapest，同为 CET），周一两地净空窗 09:30-12:20 / 13:40-15:45，weekend=false，10:29 北京 = 当地 03:29「尚未上班」，两落点均在窗内",
+                  "云端核对：marketing_cloud.py status 于 10:30 实跑返回 approved False / 今日已发 0/2，payload 仍为 11-29 队列两条 pending（FSG Prien / SV-Westerpark）；未执行 add，避免重置 sent_log 与 last_sent_at",
+                  "预览已发 sales@gunbase-optics.com，主题「[待审] 今日 2 封合作信」，Agent Mail 10:32 直发，配额余 47/50",
+                  "D-34 基线（due 18:00）：08 名录最新一期 2026-11-29（11-30 期未产出）3,662 行中，阿联酋 4 条全无公开邮箱、沙特 0 条、以色列 0 条、埃及 0 条；已查 4 家、0 家可验证邮箱，缺口成立，补池列入 18:00 前专项，不在本节虚报补池数"
+            ],
+            "blockers": [
+                  "审批权只在所有者：两封 approved=false，未获批准不得推云端、不得对外实发；D-35 要求的 09:30 前批准推送今日未达成，两落点（北京 17:15 / 20:45）的余量正在消耗",
+                  "四封争两落点尚未消除：11-29 两封（FSG Prien / SV-Westerpark）顺延至 12-01，若 12-01 再有新批件，将出现同样积压",
+                  "D-34 补池需联网逐家核实并做 MX 校验，18:00 前能否凑够可验证邮箱尚无把握；业务线不编造地址"
+            ],
+            "asks": [
+                  "请在 16:30 前对 queue/2026-11-30.json 给出批准或退回；批准即刻推云端，两落点仍可在当地 10:15 / 13:45 内命中",
+                  "请对「所有者预批对象池 + 每日 09:00 自动放行 2 封」拍板（指令板升级项 2），否则 D-35 的 09:30 节点在结构上无法由业务线满足"
+            ],
+            "review": "今日把 D-35 的四封冲突真正裁断了：给出顺序、写明理由、并把它固定进队列的 dispatchOrder，避免明天再临时改口。内容端做了两处实质改进：一是主题全部改 ASCII —— 查出 marketing_cloud.py L57 是 msg[\"Subject\"] 直接赋值，不走 RFC2047 编码，带 á 的地名会在客户端乱码，原「Buzsák squad optics」因此改掉；二是事实全部当天官网复抓，HS Produkt 的赛事稿连发布时间（2026-05-25 10:16:49）都核到，不沿用 11-27 的旧记录。真正的问题仍是启动时刻：08:30 的调度到 10:29 才起来，+122 分钟直接判缺交，而产物本身 3 分钟就写完了。这不是内容能力问题，是触发问题，与指令板 D-37 的诊断一致。D-34 我只交了基线证据，没有虚报补池数量——名录里阿联酋 4 条全无邮箱是事实，补池要靠真实抓取，18:00 前给结论。"
       }
     },
     {
