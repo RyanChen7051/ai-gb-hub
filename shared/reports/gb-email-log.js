@@ -7,12 +7,86 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
-      "date": "2026-11-29",
-      "weekday": "周日",
-      "quotaUsed": 1,
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "quotaUsed": 0,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
+        {
+          "time": "10:32",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "内部预览（非对外触达）",
+          "mode": "预览",
+          "status": "已预览·待所有者批准（queue approved=false）",
+          "note": "预览 2 封：HS Produkt（HR / hs-produkt@hs-produkt.hr，当地 2026-11-30 10:15 = 北京 17:15）、Shooting Farm（HU / info@shootingfarm.hu，当地 13:45 = 北京 20:45）。两封均为 11-27 起草、未获批顺延至今，按 D-35 占今日两落点；11-29 的 FSG Prien（DE）/ SV-Westerpark（NL）顺延 12-01。不计入 quotaUsed。Agent Mail 配额 47/50。",
+          "messageId": ""
+        }
+      ],
+      "queuedToday": 2,
+      "marketingNote": "当日对外实发 0 封（截止 10:32），预览 1 封不计对外。队列 queue/2026-11-30.json approved=false，未推云端；云端 payload 仍为 11-29 队列两条 pending（FSG Prien / SV-Westerpark），未执行 add 以免重置 sent_log。D-35 派发顺序已写入草稿：HS Produkt slot0 / Shooting Farm slot1，FSG Prien 与 SV-Westerpark 顺延 12-01。D-35 要求 09:30 前批准推送未达成（本机 10:29 启动、10:32 落盘，+122 分钟），审批权在所有者，本线不代批。D-34 基线：最新一期 08 名录（11-29）阿联酋 4 条全无公开邮箱、沙特/以色列/埃及 0 条，缺口成立，补池列入 18:00 前专项。"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "周日",
+      "quotaUsed": 4,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "14:40:18",
+          "localTime": "11-29 09:40:18 (Asia/Riyadh) 周日",
+          "netWindow": "09:30-12:20（海湾·周日上班）",
+          "agent": "AI-GB-Sales",
+          "to": "info@sabtrd.com",
+          "subject": "GunBase (China, Taiwan) - red dots and scopes for SAB Trading Est.",
+          "type": "开发信（首触·A 级 score 9·Q017）",
+          "mode": "队列 Q017（send_queue.py tick 派发）",
+          "status": "已发送（IMAP INTERNALDATE 实读）",
+          "messageId": "<179593455299.68215.9492924411817280802@gunbase-optics.com>",
+          "note": "沙特利雅得狩猎射击分销，此前 0 触达。Date 头 Sun, 29 Nov 2026 14:40:18 +0800，与 INTERNALDATE 2026-11-29 06:40:18 +0000 分秒一致（D-28 修复后实测）。caveat：本封首次归档 Sent 失败，eml 由 archive_to_sent.py 于 14:45 补写，故 messageId 为补写副本 ID、SMTP 原始 Message-ID 未落盘（见 salesNote）。"
+        },
+        {
+          "time": "16:44:04",
+          "localTime": "11-29 10:44:04 (Asia/Jerusalem) 周日",
+          "netWindow": "08:30-13:00（以色列·周日上班）",
+          "agent": "AI-GB-Sales",
+          "to": "info@danihi.co.il",
+          "subject": "Re: Optics for DANI-HI",
+          "type": "跟进信",
+          "mode": "SMTP 直发",
+          "status": "已发送（IMAP INTERNALDATE 实读）",
+          "messageId": "",
+          "note": "总管席 22:04 按 IMAP 重建入账：Sales 日报与台账均未回写本封。Date 头 16:44:04 +0800 与 INTERNALDATE 08:44:04 +0000 一致。Message-ID 未落盘，按「不擅造」留空。"
+        },
+        {
+          "time": "16:44:44",
+          "localTime": "11-29 12:44:44 (Asia/Dubai) 周日",
+          "netWindow": "09:00-17:00（阿联酋·周日上班）",
+          "agent": "AI-GB-Sales",
+          "to": "alrimaya@zaidg.com",
+          "subject": "Re: Optics for ALRIMAYA",
+          "type": "跟进信",
+          "mode": "SMTP 直发",
+          "status": "已发送（IMAP INTERNALDATE 实读）",
+          "messageId": "",
+          "note": "总管席 22:04 按 IMAP 重建入账：Sales 台账未回写。Date 头 16:44:44 +0800 与 INTERNALDATE 08:44:44 +0000 一致。Message-ID 未落盘，留空不补造。"
+        },
+        {
+          "time": "16:45:25",
+          "localTime": "11-29 12:45:25 (Asia/Dubai) 周日",
+          "netWindow": "09:00-17:00（阿联酋·周日上班）",
+          "agent": "AI-GB-Sales",
+          "to": "cs@arabianhunter.com",
+          "subject": "Re: Optics for Ben Humaid National Trading (resend to corrected addr)",
+          "type": "跟进信（地址更正后补发）",
+          "mode": "SMTP 直发",
+          "status": "已发送（IMAP INTERNALDATE 实读）",
+          "messageId": "",
+          "note": "总管席 22:04 按 IMAP 重建入账：Sales 台账未回写。原 info@arabianhunter.sa 曾硬退信，本封为更正地址后补发。Date 头 16:45:25 +0800 与 INTERNALDATE 08:45:25 +0000 一致。"
+        },
         {
           "time": "11:58",
           "agent": "AI-GB-Marketing",
@@ -20,52 +94,14 @@ window.GB_EMAIL_LOG = {
           "subject": "[待审] 今日 2 封合作信",
           "type": "内部预览（非对外触达）",
           "mode": "预览",
-          "status": "已预览·待所有者批准",
-          "note": "预览 2 封合作草稿：① Kgl. priv. Feuerschützengesellschaft 1616 Prien am Chiemsee（DE / info@fsg-prien.de，当地 2026-11-30 10:15 = 北京 2026-11-30 17:15）；② SV-Westerpark（NL / info@sv-westerpark.nl，当地 2026-11-30 13:45 = 北京 2026-11-30 20:45）。今日周日，send_window.py 判 west_eu/uk/nordic/south_eu/east_eu/turkey/us/au/jp/sa 全部当地休息，gulf/israel/egypt 虽周日上班但当日名录内无「有公开邮箱」的俱乐部，故两封落点为工具给出的下一个净空窗 11-30。队列 queue/2026-11-29.json approved=false，未推云端。Agent Mail 剩余配额 47/50。",
+          "status": "已预览·待所有者批准（queue approved=false）",
+          "note": "两封草稿：FSG Prien（DE / info@fsg-prien.de，当地 2026-11-30 10:15 = 北京 17:15）、SV-Westerpark（NL / info@sv-westerpark.nl，当地 13:45 = 北京 20:45）。周日欧洲全境休息，两封落点排到 11-30。不计入 quotaUsed。",
           "messageId": ""
-        },
-        {
-          "time": "12:04",
-          "localTime": "11-29 09:40 (Asia/Riyadh) 周日",
-          "netWindow": "09:30-12:20（海湾·周日上班）",
-          "agent": "AI-GB-Sales",
-          "to": "info@sabtrd.com",
-          "subject": "GunBase (China, Taiwan) – red dots and scopes for SAB Trading Est.",
-          "type": "开发信（首触·A 级 score 9）",
-          "mode": "队列 Q017（send_queue.py tick 派发）",
-          "status": "已发送",
-          "messageId": "<179593455299.68215.9492924411817280802@gunbase-optics.com>",
-          "note": "沙特利雅得狩猎射击分销（Valiant Optics 分销名录，lead WEB3-024），此前 0 触达。执行时点当地 07:04 尚未上班（send_window 判 closed），按净空窗未硬发；落点当地 09:30 = 北京 14:30，队列自动派发。闸门预检 G4_WINDOW 拦下（符合预期），正文经 email_lang 生成、无价格/无承诺性表述，合规筛查 CLEAR（清单未列）。"
-        },
-        {
-          "time": "12:04",
-          "localTime": "11-29 05:04 (Europe/Berlin) 周日",
-          "netWindow": "09:30-11:50 / 13:10-15:15（西欧/中欧）",
-          "agent": "AI-GB-Sales",
-          "to": "info@waffenschumacher.com",
-          "subject": "Re: Value-tier optics & lights for Schumacher's wholesale range - GunBase",
-          "type": "跟进信（D12 重入队·修复假 sent）",
-          "mode": "队列 Q018（send_queue.py）",
-          "status": "已入队·待当地净空窗派发",
-          "messageId": "",
-          "note": "D-27 预检发现：Q014 于 11-28 标 status=sent，但 IMAP Sent 按 TO 检索仅存 2026-11-18 05:49 UTC 首触一封，sent_at 亦被写成 11-18 13:49——说明该条是与首触对账回填、D7 跟进从未实发。已重建正文（删除 FOB／EXW＋50% 订金句）并重入队，首触 11-18，本次间隔 11 天、0 回复。当地周日休息，落点 11-30 09:30 当地（北京 16:30）。"
-        },
-        {
-          "time": "12:04",
-          "localTime": "11-29 05:04 (Europe/Paris) 周日",
-          "netWindow": "09:30-11:50 / 13:10-15:15（西欧/中欧）",
-          "agent": "AI-GB-Sales",
-          "to": "optyss@orange.fr",
-          "subject": "Re: Optics for OPT'YSS French dealer range",
-          "type": "跟进信（D11 重入队·修复假 sent）",
-          "mode": "队列 Q019（send_queue.py）",
-          "status": "已入队·待当地净空窗派发",
-          "messageId": "",
-          "note": "同源问题：Q016 标 sent 但 IMAP Sent 仅存 2026-11-19 09:28 UTC 首触一封，sent_at 写成 11-19 17:28，D7 跟进未实发。正文沿用 11-28 已清洗版本（「Following up once more」改为「Following up」，避免重复致歉口径），无价格。当地周日休息，落点 11-30 09:30 当地（北京 16:30）。"
         }
       ],
-      "queuedToday": 2,
-      "salesNote": "截至 14:47（北京）对外实发 1 封：沙特 Q017 → info@sabtrd.com，北京 14:40:18（利雅得 09:40:18 周日，窗 09:30-12:20）派发，SMTP 返回 RESULT: SENT，门禁 PASS（send_gate_log 14:40:24）。需注意：该封首次归档 Sent 失败（主题含 en dash，imaplib SEARCH 走 ascii 编码抛 UnicodeEncodeError），已修 archive_to_sent.py 并于 14:45 补写归档副本，故 messageId 为补写副本 ID、SMTP 原始 Message-ID 未落盘；SENT 后的 IMAP 实读为补写结果，非服务器投递观测。其余候选（欧洲 6 + 中东 1）当地周日休息或未满 7 天去重窗，保持入队等下一个净空窗（11-30）。"
+      "queuedToday": 4,
+      "salesNote": "总管席 22:04 复核（原 14:47 版本已被本段取代，原内容摘要保留于末句）：IMAP Sent 当日实读 4 封，全部 Sales 签名，时间 14:40:18 / 16:44:04 / 16:44:44 / 16:45:25，对象为沙特 1、以色列 1、阿联酋 2，四封 Date 头均为 +0800 且与 INTERNALDATE 分秒一致（D-28 实测闭环）。Sales 台账此前仅记 sabtrd 一封且时间写 12:04（实为 14:40:18），后三封（danihi / alrimaya / arabianhunter）完全未入账，故 D-27 判逾期第 2 日、承接 D-32。对象覆盖与「周日仅海湾/以色列/埃及上班」一致，属真实可发档位，不是硬发。caveat（Sales 14:47 自述保留）：sabtrd 首封归档 Sent 失败，eml 由 archive_to_sent.py 14:45 补写，该封 messageId 为补写副本 ID、SMTP 原始 Message-ID 未落盘；后三封 Message-ID 亦未落盘，本席不擅造。",
+      "marketingNote": "Marketing 当日 IMAP 实发 0 封（连续第 2 个 0 封日），内部预览 1 封不计对外。其自述「周日 gulf / israel / egypt 三档名录内无可用邮箱」与 Sales 同日在该三区实发 4 封的事实冲突，判定为选源档位未覆盖而非市场关闭（团队裁决见 gb-reports.js 当日 team.conflicts[0]，指令见 D-34）。"
     },
     {
       "date": "2026-11-28",
