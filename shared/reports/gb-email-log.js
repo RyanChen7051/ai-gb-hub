@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-01",
       "weekday": "周二",
-      "quotaUsed": 1,
+      "quotaUsed": 4,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -39,77 +39,77 @@ window.GB_EMAIL_LOG = {
         },
         {
           "time": "14:34",
-          "localTime": "2026-12-01 09:30 起（Europe/Madrid）",
+          "localTime": "2026-12-01 09:50（Europe/Madrid，未出站）",
           "netWindow": "南欧/地中海 09:30-13:50 / 15:10-16:15（当地）",
           "agent": "AI-GB-Sales",
           "to": "info@gabilondosport.com",
           "subject": "Óptica para Gabilondo Sport",
           "type": "开发信",
-          "mode": "节流队列 Q020",
-          "status": "已入队·待当地净空窗派发",
+          "mode": "节流队列 Q020（15:00 已交棒云端队列）",
+          "status": "已入队",
           "messageId": "",
-          "note": "Shield 经销商名录 WEB3-021，此前 0 封触达；西语正文，无价格。北京 16:30 后当地 09:30 窗口起投。"
+          "note": "IMAP Sent SINCE 01-Dec-2026 逐封核查：无 To=info@gabilondosport.com 的实体邮件，判未出站。当地 2026-12-01 09:50（Europe/Madrid，UTC+1）时仍在净空窗 09:30-13:50 内，但本日 Sales 额度 6 封已用满，闸门不放行，不硬发、不绕过。Q020 于 15:00 由 handover_to_cloud 交棒云端（handover_to=Q003），本机队列已置 skipped 防重复。下一落点：2026-12-02 当地 09:30（北京 16:30）净空窗首轮补发。"
         },
         {
           "time": "14:34",
-          "localTime": "2026-12-01 09:30 起（Europe/Berlin）",
+          "localTime": "2026-12-01 09:30（Europe/Berlin）",
           "netWindow": "西欧/中欧 09:30-11:50 / 13:10-15:15（当地）",
           "agent": "AI-GB-Sales",
           "to": "info@manfred-alberts.de",
           "subject": "Re: Optics supply for Manfred Alberts' hunting range",
           "type": "跟进信",
-          "mode": "节流队列 Q021",
-          "status": "已入队·待当地净空窗派发",
-          "messageId": "",
-          "note": "D13 跟进，首触 2026-11-18 15:49，IMAP 复核实存；德文正文，无价格。"
+          "mode": "节流队列 Q021（交棒云端后投递）",
+          "status": "已发送",
+          "messageId": "<179611381747.2175.8347272382490260022@gunbase-optics.com>",
+          "note": "IMAP Sent 实读确认出站：seq 83，INTERNALDATE 01-Dec-2026 08:30:18 +0000（北京 16:30:18 / 当地 09:30:18 Europe/Berlin），落在 09:30-11:50 净空窗内。D13 跟进，首触 2026-11-18 15:49，IMAP 复核实存；德文正文，无价格。"
         },
         {
           "time": "14:34",
-          "localTime": "2026-12-01 09:30 起（Europe/Paris）",
+          "localTime": "2026-12-01 09:50（Europe/Paris，未出站）",
           "netWindow": "西欧/中欧 09:30-11:50 / 13:10-15:15（当地）",
           "agent": "AI-GB-Sales",
           "to": "info@humbert.com",
           "subject": "Re: Value-tier optics for Humbert's hunting range - GunBase",
           "type": "跟进信",
-          "mode": "节流队列 Q022",
-          "status": "已入队·待当地净空窗派发",
+          "mode": "节流队列 Q022（15:00 已交棒云端队列）",
+          "status": "已入队",
           "messageId": "",
-          "note": "D13 跟进，首触 2026-11-18 13:49，IMAP 复核实存；法文正文，无价格。"
+          "note": "IMAP Sent SINCE 01-Dec-2026 逐封核查：无 To=info@humbert.com 的实体邮件，判未出站。当地 2026-12-01 09:50（Europe/Paris，UTC+1）仍在 09:30-11:50 净空窗内，但本日 Sales 额度 6 封已用满，闸门不放行，不硬发、不绕过。Q022 于 15:00 交棒云端队列，本机队列置 skipped 防重复。下一落点：2026-12-02 当地 09:30（北京 16:30）。"
         },
         {
           "time": "14:36",
-          "localTime": "2026-12-01 09:30 起（Europe/Berlin）",
+          "localTime": "2026-12-01 09:44（Europe/Berlin）",
           "netWindow": "西欧/中欧 09:30-11:50 / 13:10-15:15（当地）",
           "agent": "AI-GB-Sales",
           "to": "info@waffenschumacher.com",
           "subject": "Re: Value-tier optics & lights for Schumacher's wholesale range",
           "type": "跟进信",
-          "mode": "节流队列 Q025",
-          "status": "已入队·待当地净空窗派发",
-          "messageId": "",
-          "note": "D-40 复核确认原跟进从未出站（假 sent），清洗正文重投；首触 2026-11-18 13:49 为唯一实体邮件。"
+          "mode": "D3 跟进通道（followup_sender，16:44:52 投递）",
+          "status": "已发送",
+          "messageId": "<179611465765.35668.15344502136797629306@gunbase-optics.com>",
+          "note": "IMAP Sent 实读确认出站：seq 84，INTERNALDATE 01-Dec-2026 08:44:21 +0000（北京 16:44:21 / 当地 09:44:21 Europe/Berlin），落在 09:30-11:50 净空窗内。实投走 D3 跟进通道，落地主题为「Re: Value-tier optics & lights for Schumacher's wholesale range - GunBase」（与队列登记主题差一个「 - GunBase」后缀，收件人与正文一致）。D-40 复核确认原跟进从未出站（假 sent），清洗正文重投；首触 2026-11-18 13:49 为唯一实体邮件。"
         },
         {
           "time": "14:36",
-          "localTime": "2026-12-01 09:30 起（Europe/Paris）",
+          "localTime": "2026-12-01 09:50（Europe/Paris，未出站）",
           "netWindow": "西欧/中欧 09:30-11:50 / 13:10-15:15（当地）",
           "agent": "AI-GB-Sales",
           "to": "optyss@orange.fr",
           "subject": "Re: Optics for OPT'YSS French dealer range",
           "type": "跟进信",
-          "mode": "节流队列 Q026",
-          "status": "已入队·待当地净空窗派发",
+          "mode": "节流队列 Q026（15:00 已交棒云端队列）",
+          "status": "已入队",
           "messageId": "",
-          "note": "D-40 复核确认原跟进从未出站（假 sent），清洗正文重投；首触 2026-11-19 17:28 为唯一实体邮件。"
+          "note": "IMAP Sent SINCE 01-Dec-2026 逐封核查：无 To=optyss@orange.fr 的实体邮件，判未出站。当地 2026-12-01 09:50（Europe/Paris，UTC+1）仍在 09:30-11:50 净空窗内，但本日 Sales 额度 6 封已用满，闸门不放行，不硬发、不绕过。Q026 于 15:00 交棒云端队列，本机队列置 skipped 防重复。下一落点：2026-12-02 当地 09:30（北京 16:30）。"
         }
       ],
       "queuedToday": 5,
       "marketingNote": "当日对外实发 0 封（截至 13:47，IMAP Sent SINCE 01-Dec-2026 实读 0 封，全账号今日尚无任何出站）。队列 queue/2026-12-01.json approved=false，本机未执行 add；云端 payload 已存在 date=2026-12-01 的同两对象 pending，approved=False，故云端不会发出、未造成触达。今日不新选源：积压恰 2 封占满两落点，无空位、无顺延。迟到如实：调度 08:30，13:44 启动 / 13:46:58 入队 / 13:47:38 发预览，+317 分钟，判缺交；D-41 的 08:30 入队与 09:30 待批推送两项均未达成。",
-      "salesSent": 1,
+      "salesSent": 3,
       "marketingSent": 0,
-      "ledgerSource": "IMAP Sent 只读实读（SINCE 01-Dec-2026，2026-12-01 13:47 跑，0 封）；Agent Mail sent 列表 created_at=2026-12-01T05:47:38Z（北京 13:47:38）核实预览已出站",
-      "quotaNote": "全账号当日 1/50（Sales 1 / Marketing 0）。Sales 今日上限 6，实发 1 + 入队 5 = 6，余量 0（队列内 5 封按当地净空窗派发，若窗口未到不入账 quotaUsed）。Marketing 两封仍 approved=false 未出站。",
-      "salesNote": "AI-GB-Sales 2026-12-01：调度 09:00，本机 14:29 启动、15:05 完成，+329 分钟，判缺交（如实标注）。实发 1 封（台湾 Ksmail，zh-TW 繁体，当地 14:33 在 13:40-17:15 净空窗内），入队 5 封等欧洲当地 09:30 窗口（北京 16:30 起）：西班牙 Gabilondo（新开发）、德国 Manfred Alberts / 法国 HUMBERT（D13 跟进）、德国 Schumacher / 法国 OPT'YSS（D-40 复核确认假 sent 后重投）。今日 Sales 1+5=6/6 用满，未超发。D-40 复核清单已出（6 条：4 真 / 2 假），文件见桌面 03_线索与甄别/2026-12-01_跟进复核清单.md。顺延：意大利 rpoptix（Q023）、立陶宛 Valrima（Q024）让位给假 sent 重投，标 skipped，明日首轮补发。"
+      "ledgerSource": "IMAP Sent 只读实读（mail.privateemail.com:993，SINCE 01-Dec-2026，2026-12-01 16:50-16:55 两轮跑；Sent 全量 84 封，今日 seq 81-84 共 4 封）。逐封取 INTERNALDATE + Message-ID 核对 5 个收件人：Manfred Alberts（Q021）与 Schumacher（Q025）各有实体邮件出站，Gabilondo / Humbert / OPT'YSS 零命中。队列自报状态不作证据。",
+      "quotaNote": "全账号当日 4/50（IMAP 实读 4 封：Ksmail 种子 14:33、Varuste D3 跟进 14:42、Manfred Alberts 16:30、Schumacher 16:44）。Sales 今日上限 6：台账条目实发 3 封（Ksmail / Manfred / Schumacher），另 3 封 D3 跟进（Varuste 已确认过站；Argos Armurerie 16:44:08、Hofmann 16:44:17 自报 SENT 但 Sent 未落档，未计入）——按最严口径今日 Sales 已顶满 6，余量 0。Q020 / Q022 / Q026 因额度用满未发，未入账 quotaUsed。Marketing 两封仍 approved=false 未出站。",
+      "salesNote": "AI-GB-Sales 2026-12-01：调度 09:00，本机 14:29 启动、15:05 完成，+329 分钟，判缺交（如实标注）。16:50 执行 send_queue tick 一次（原子锁，返回「当前无邮件处于可发窗口（0 封等待客户当地工作时段）」：5 封已于 15:00 交棒云端队列并置 skipped，本机不再重复投递）。IMAP 复核结论：5 封中实出站 2 封——德国 Manfred Alberts（当地 09:30:18）、德国 Schumacher（当地 09:44:21）；未出站 3 封——西班牙 Gabilondo、法国 HUMBERT、法国 OPT'YSS，均因本日 Sales 6 封额度用满且已交棒云端，不硬发不绕过，下一落点 2026-12-02 当地 09:30。今日 Sales 6/6 用满，未超发。D-40 复核清单已出（6 条：4 真 / 2 假），文件见桌面 03_线索与甄别/2026-12-01_跟进复核清单.md。顺延：意大利 rpoptix（Q023）、立陶宛 Valrima（Q024）让位给假 sent 重投，标 skipped，明日首轮补发。"
     },
     {
       "date": "2026-11-30",
