@@ -7,6 +7,32 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-01",
+      "weekday": "周二",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "13:47:38",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "内部预览（非对外触达）",
+          "mode": "预览",
+          "status": "已预览·待所有者批准（queue approved=false）",
+          "note": "预览 2 封（均为 11-29 起草的积压，已等 2 天，mkt_backlog 13:45 实跑确认恰为 2 封、占满今日两落点）：FSG Prien 1616（DE / info@fsg-prien.de，当地 12-01 10:15 = 北京 17:15）、SV-Westerpark（NL / info@sv-westerpark.nl，当地 13:45 = 北京 20:45）。最晚批准时刻 北京 17:10。不计入 quotaUsed。Agent Mail 配额 47/50。事实于 12-01 13:47-13:48 官网复抓复核，与 11-29 起草版一致。",
+          "messageId": "msg_FjZXG5p6v65fYqjuTtJqo4qlHxNCGOeizkv5hwssRcDqQA"
+        }
+      ],
+      "queuedToday": 2,
+      "marketingNote": "当日对外实发 0 封（截至 13:47，IMAP Sent SINCE 01-Dec-2026 实读 0 封，全账号今日尚无任何出站）。队列 queue/2026-12-01.json approved=false，本机未执行 add；云端 payload 已存在 date=2026-12-01 的同两对象 pending，approved=False，故云端不会发出、未造成触达。今日不新选源：积压恰 2 封占满两落点，无空位、无顺延。迟到如实：调度 08:30，13:44 启动 / 13:46:58 入队 / 13:47:38 发预览，+317 分钟，判缺交；D-41 的 08:30 入队与 09:30 待批推送两项均未达成。",
+      "salesSent": 0,
+      "marketingSent": 0,
+      "ledgerSource": "IMAP Sent 只读实读（SINCE 01-Dec-2026，2026-12-01 13:47 跑，0 封）；Agent Mail sent 列表 created_at=2026-12-01T05:47:38Z（北京 13:47:38）核实预览已出站",
+      "quotaNote": "全账号当日 0/50（Sales 0 / Marketing 0）。Marketing 目标 2 封，尚未获批，未出站；与 Sales 共用 50 封/日配额，当前余量 50。预览走 Agent Mail 独立通道，不占企业邮箱配额。"
+    },
+    {
       "date": "2026-11-30",
       "weekday": "周一",
       "quotaUsed": 5,
