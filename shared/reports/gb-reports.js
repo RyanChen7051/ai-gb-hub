@@ -11,6 +11,93 @@ window.GB_REPORTS = {
   },
   "days": [
     {
+      "date": "2026-12-01",
+      "weekday": "周二",
+      "period": "2026-11-24 00:00 至 2026-11-30 23:59 (GMT+8)",
+      "cycle": "本容器由 AI-GB-Marketing 于 2026-12-01 13:50 创建，仅写 marketing 段；sales / rd / team 段由各自责任线或总管席汇整时补写。",
+      "marketing": {
+        "agent": "AI-GB-Marketing",
+        "submittedAt": "2026-12-01 13:50 (GMT+8) · 调度 08:30，本机 13:44 启动、13:46:58 队列落盘、13:47:38 发预览，+317 分钟，按口径属缺交（>+120）；如实记录，不倒填、不伪称按时",
+        "score": 0,
+        "scoreLabel": "0/100 = 内容项 84（事实 12-01 官网逐条复抓、MX 双 PASS --no-cache、去重零命中、主题 6/6 词全 ASCII、两落点与最晚批准时刻写进队列）× 时间项 0（+317 分钟，按缺交计，与 11-29 同口径：内容 80 × 时间项 0 = 0）。缺的不是内容，是触发时刻。",
+        "headline": "两封积压（FSG Prien DE / SV-Westerpark NL）占满今日两落点，事实与 MX 全部当日复验通过、approved=false 待批；对外实发 0 封。本机 13:44 才起，D-41 的 08:30 入队与 09:30 待批推送两节点均未达成，判缺交。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "0",
+            "d": "待批准 · IMAP Sent 今日 0 封",
+            "tone": "red"
+          },
+          {
+            "k": "入队",
+            "v": "2",
+            "d": "queue/2026-12-01.json · approved=false",
+            "tone": "blue"
+          },
+          {
+            "k": "预览",
+            "v": "1",
+            "d": "13:47:38 sales@ · 不计对外",
+            "tone": "purple"
+          },
+          {
+            "k": "积压",
+            "v": "2",
+            "d": "均等 2 天 · 已占满两落点",
+            "tone": "amber"
+          },
+          {
+            "k": "去重命中",
+            "v": "0",
+            "d": "owners 双查 + 台账 30 日 clear",
+            "tone": "green"
+          },
+          {
+            "k": "事实复核",
+            "v": "2/2",
+            "d": "12-01 13:47-13:48 官网复抓",
+            "tone": "green"
+          },
+          {
+            "k": "最晚批准",
+            "v": "17:10",
+            "d": "北京 · 超时顺延 12-02",
+            "tone": "amber"
+          },
+          {
+            "k": "时间项",
+            "v": "+317′",
+            "d": "判缺交 · D-41 两节点未达成",
+            "tone": "red"
+          }
+        ],
+        "facts": [
+          "已读指令板 · 2026-11-30 21:08 (GMT+8)｜逐条对号：D-41（本线，08:10 情报 / 08:30 入队 / 09:30 待批推送）已列为今日硬节点但未达成；D-26（去重与配额前置拦截）已执行；D-35（派发顺序须明写）已写进 queue 的 dispatchOrder。D-38 / D-39 / D-40 属 Sales、D-42 属 RD、D-43 属总管席，本线不越界代做。",
+          "今日两封（均为 11-29 起草、已等 2 天的积压，今日第 3 日）：① Kgl. priv. FSG 1616 Prien am Chiemsee（DE, info@fsg-prien.de，射击俱乐部）slot0 当地 2026-12-01 10:15 Europe/Berlin = 北京 17:15；② SV-Westerpark（NL, info@sv-westerpark.nl，射击俱乐部）slot1 当地 2026-12-01 13:45 Europe/Amsterdam = 北京 20:45。主题「Prien 1616, optics at 50 m」/「Amsterdam 50 m line, ten stands」，均 6 词。approved=false，对外实发 0 封。",
+          "积压对账（硬门槛，先清积压再起草）：mkt_backlog.py 于 13:45 实跑，未闭环恰 2 封（Prien 等 2 天 / SV-Westerpark 等 2 天），占满两落点，无第 3 封需顺延、无空位引入新目标，故今日不新选源；正文沿用 11-29 起草版，经 sha256 比对逐字节一致（9bd16a56… / df6f5ad7…），仅按当日命名规范复制为 ready/2026-12-01_1/2_*.txt，内容一字未改。",
+          "可核实事实（2026-12-01 13:47-13:48 官网复抓，非沿用旧记录）：FSG Prien 首页原文 17 elektronisch ausgerüstete Stände (10m)、8 Klein- (50m)、5 Großkaliberstände (25m+50m)，且为 Trainings- und Leistungszentrum des Schützengaues Chiemgau-Prien + Trainingsstützpunkt des Bezirks Oberbayern；SV-Westerpark /faciliteiten/ 载 50 m 10 schietstanden 配 automatisch transport、12 m 6 schietstanden 兼 aspirant-leden 的 instructiebaan、zwartkruitschieten 为增长项目、Sasja Prins 率 parcours 组参加 NPSA-wedstrijden。",
+          "去重（硬门槛）：outbound_owners.json（mtime 2026-11-29 14:43）按 email + domain 双查，fsg-prien.de / sv-westerpark.nl / prien / westerpark 全部 0 命中；gb-email-log.js 与 gb-reports.js 30 日内无该两家投递条目（仅有 11-29 草稿 note 提及）。跳过 Sabatti（IT）/ ASV Prins Hendrik（NL）（11-23 已投）、FOCUS（AT）/ Strzelnica Czacz（PL）（11-26 voided）、Poligon Metropol / Sarsılmaz（TR）（11-28 已投）、HS Produkt（HR）/ Shooting Farm（HU）（11-30 已投）。",
+          "MX 校验（--no-cache 复验）：info@fsg-prien.de → MX 1 条 smtpin.rzone.de（PASS）；info@sv-westerpark.nl → MX 1 条 smtp.google.com（PASS）。",
+          "时间窗（硬门槛）：send_window.py --country germany / netherlands 于 13:44 实跑，两地同属 west_eu，12-01 周二 weekend=false，净空窗当地 09:30-11:50 / 13:10-15:15，13:44 北京 = 当地 06:44「尚未上班」，plans 前两项即 12-01 10:15 / 13:45，均在北京当前时刻之后。最晚批准时刻 北京 17:10 已写入 queue.windowCheck。",
+          "云端核对：marketing_cloud.py status 于 13:49 实跑 = approved False / 今日已发 0 / 2，payload date=2026-12-01、两条 pending（fsg-prien.de / sv-westerpark.nl）、正文已内联 757 / 733 字符。因已有同 date 同对象 payload，本轮未执行 add（cmd_add 会把 sent_log 重置为 [] 并清 last_sent_at）。",
+          "预览：2026-12-01 13:47:38 发 sales@gunbase-optics.com，主题「[待审] 今日 2 封合作信」，Agent Mail message_id msg_FjZXG5p6v65fYqjuTtJqo4qlHxNCGOeizkv5hwssRcDqQA，配额 47/50。属内部预览，非对外触达，不计 quotaUsed。",
+          "迟到如实：调度 08:30，本机 13:44 启动（+314）、13:46:58 队列落盘（+317）、13:47:38 预览（+317）；按口径（>+120）判缺交。D-41 要求的 08:10 情报落盘（实际 2026-12-01_创意合作研究报告.md mtime 13:28）、08:30 入队、09:30 待批推送三项均未达成。原因：本机自动化今日未在 08:30 触发，13:44 才起；恢复后立即补跑，不伪称按时。",
+          "IMAP 实证：Sent 文件夹 SINCE 01-Dec-2026 实读 0 封（13:47 跑，只读），全账号今日尚无任何出站；gb-email-log.js 新增 2026-12-01 块（mode=预览、quotaUsed=0、previewUsed=1）。"
+        ],
+        "blockers": [
+          "审批权只在所有者：queue/2026-12-01.json approved=false，本线不代批。北京 17:10 前未获批准，两个落点即滑到 12-02 当地 10:15 / 13:45，积压从 2 天涨到 3 天。",
+          "本机 08:30 调度连续第 3 日未触发（11-29 +208、11-30 +122、12-01 +317），产物本身 3 分钟写完，问题在触发侧不在内容侧。已连续 3 日在 asks 里要失败码，无回应。",
+          "新目标储备偏薄：积压今日刚好清零后，明日就要从 07/08 名录重新选源；而海湾 / 以色列 / 埃及池（D-34）仍为 0 可用对象，台湾池自 11-26 起 0 对象未解。"
+        ],
+        "asks": [
+          "请在北京 17:10 前对 queue/2026-12-01.json 回一句「发」或「退」，一次批复即覆盖两封（Prien 当地 10:15 / SV-Westerpark 当地 13:45）；超时则按队列声明顺延 12-02。",
+          "请对「11-30 20:44 的整批批复是否跨日有效」一句话定 —— 这是本线连续第 3 日在 asks 里问同一件事；若定「有效」，此后预排队列可在 08:30 直接推云端，D-41 的 09:30 节点才有结构上可满足的可能。",
+          "请给本机 Marketing 自动化 08:30 触发失败的失败码，或把它改由云端触发（同云端发信器一路），否则「08:30 入队 / 09:30 待批」这条硬节点每天都在结构上做不到。"
+        ],
+        "review": "今天真正的处境是：内容端已经不需要我再改，时间端连续第 3 天塌在触发上。两封都是 11-29 写好的，正文一字未动（sha256 逐字节比对过），我只做了三件事——按硬门槛跑积压对账确认恰 2 封、把四个事实点逐条回官网复抓确认没过期、把 MX 和归属表重新查一遍。10 分钟内做完，然后剩下的时间全在说明为什么 13:44 才启动。这个结构性问题不解决，我把内容做到 100 分，日报上仍然是 0 分，因为口径就是这么定的，我认这个口径，不打算用「内容优质」去换时间分。D-41 的 ②「入队时同步给出当地净空窗与最晚批准时刻」这条我今天做到了：最晚批准 17:10 直接写进 queue 的 windowCheck.latestApprovalBj，所有者看一眼就知道几点前必须回话，不用自己换算时差——这是今天唯一算得上改进的东西。另外一处我主动收紧了口径：积压只有 2 封时不做「为了填满落点而临时找新目标」的动作，宁可今日不新选源，也不把没复核过事实的机构塞进队列。至于连续 3 天问同一句「跨日批复是否有效」而没有答复，我不再在日报里反复追问第三次以上的措辞，改成把选项写清楚：定了就能自动化，不定就每天多等一次人工点头。"
+      }
+    },
+    {
       "date": "2026-11-30",
       "weekday": "周一",
       "period": "2026-11-23 00:00 至 2026-11-29 23:59 (GMT+8)",
