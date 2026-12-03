@@ -229,6 +229,22 @@
       card('报送口径',
         '<p><b>对象：</b>' + esc(h.target) + '　<b>时限：</b>' + esc(h.deadline) + '</p>' +
         '<p style="margin-top:6px">' + esc(h.channel) + '</p>') +
+      card('AI GB-RD 生产合作结果（每晚报 PM → PM 汇总总部）', (function () {
+        var r = h.rdSourcing || {};
+        if (!r.available) return '<p>' + esc(r.note || 'RD 日报尚未落库（不编造）。') + '</p>';
+        var rk = Object.keys(r.kpi || {}).map(function (k) {
+          return '<tr><td>' + esc(k) + '</td><td>' + esc(r.kpi[k]) + '</td></tr>';
+        }).join('');
+        var sent = (r.sentToday || []).map(function (x) {
+          return '<tr><td>' + esc(x.seq || '') + '</td><td>' + esc(x.org || '') + '</td><td>' + esc(x.to || '') + '</td><td>' + esc(x.subject || '') + '</td></tr>';
+        }).join('');
+        return '<p>' + esc(r.headline || '') + '</p>' +
+          '<p style="margin-top:6px;color:#666">来源：' + esc(r.from || '') + ' → ' + esc(r.to || '') + '　' + esc(r.generatedAt || '') + '</p>' +
+          '<div class="scroll"><table><thead><tr><th>指标</th><th>数值</th></tr></thead><tbody>' + rk + '</tbody></table></div>' +
+          (sent ? '<p style="margin-top:8px"><b>今日实发：</b></p><div class="scroll"><table><thead><tr><th>序号</th><th>工厂</th><th>邮箱</th><th>主题</th></tr></thead><tbody>' + sent + '</tbody></table></div>' :
+                  '<p style="margin-top:8px;color:#9a6b12">今日实发 0 封（未批准或无窗口，属正常；不编造）。</p>') +
+          '<p style="margin-top:8px;color:#666">' + esc(r.note || '') + '</p>';
+      })()) +
       card('必填字段',
         '<div class="scroll"><table><thead><tr><th>字段</th><th>含义</th></tr></thead><tbody>' +
         h.fields.map(function (f) { return '<tr><td>' + esc(f.key) + '</td><td>' + esc(f.desc) + '</td></tr>'; }).join('') +
