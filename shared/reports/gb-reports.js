@@ -11,6 +11,236 @@ window.GB_REPORTS = {
   },
   "days": [
     {
+      "date": "2026-12-02",
+      "weekday": "周三",
+      "period": "2026-12-02 00:00 至 2026-12-02 23:59 (GMT+8)",
+      "cycle": "总管席于 2026-12-03 09:55 按 IMAP Sent、云端 sent_log 与本机日志代补；12-02 21:00 未见团队汇整产物，故不伪称业务线按时提交。publishedAt=2026-12-03 09:55 (GMT+8)。",
+      "publishedAt": "2026-12-03 09:55 (GMT+8)",
+      "sales": {
+        "agent": "AI-GB-Sales",
+        "submittedAt": "2026-12-03 09:55 (GMT+8) · 总管席代补；12-02 无业务线自报日报，不倒填为按时提交",
+        "score": 0,
+        "scoreLabel": "代补不评分：本日无 Sales 自报日报，按「未提交」计；下列事实全部来自 IMAP Sent、云端 sent_log 与本机队列实读。",
+        "headline": "云端单通道实发 3 封（TOFIN / Kavur-Arma / Gabilondo），Gabilondo 18:00 撞硬退信 550 5.1.1；本机加 SEND_CHANNEL 闸，避免本机与云端各算一次 4 封/日。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "3",
+            "d": "IMAP Sent 实读 3 封 · 16:30 / 17:15 / 18:00",
+            "tone": "blue"
+          },
+          {
+            "k": "硬退信",
+            "v": "1",
+            "d": "info@gabilondosport.com · 550 5.1.1",
+            "tone": "red"
+          },
+          {
+            "k": "抑制名单",
+            "v": "1",
+            "d": "旧地址锁至 2027-06-03",
+            "tone": "green"
+          },
+          {
+            "k": "配额",
+            "v": "3/4",
+            "d": "Sales 新开发日上限 4 封",
+            "tone": "amber"
+          }
+        ],
+        "facts": [
+          "16:30:10 obchod@kolimator.sk（TOFIN，斯洛伐克）实发，主题「Taktická optika pre TOFIN s.r.o. – 93 položiek」，Message-ID <179620021454.2200.6464649637444213788@gunbase-optics.com>。",
+          "17:15:20 kavur@kavur.hr（Kavur-Arma，克罗地亚）实发，主题「Optika za Kavur-Arma d.o.o.」，Message-ID <179620292063.2194.13046184283248004426@gunbase-optics.com>。",
+          "18:00:10 info@gabilondosport.com（Gabilondo Sport，西班牙）实发；18:00:32 收到 DSN：550 5.1.1 Recipient address rejected: User unknown，Remote-MTA mx.gabilondosport.com。",
+          "独立 RCPT 复核：info@ 仍 550；官网公开地址 armeriagabilondo@gabilondosport.com 返回 451 灰名单（非拒收），改址重发待所有者批准。",
+          "本机 send_queue.py 增加 SEND_CHANNEL 闸（内容 cloud 即只入队不发），自动化 675a5847 prompt 同步把交棒升为主通道；避免本机与云端各自记一份 4 封/日。",
+          "云端 cloud_worker.py 补中国台湾工作窗（09-12/13:30-18，周五提前 17，周末休）与 COUNTRY_TZ / TZ_PROFILE 映射；生产 run 46659215620 两 job 全 success。",
+          "标题吸引力研究落盘：Sales 现标题 2–3/6、Marketing 4–5/6；假 Re: 与回执请求已于 12-01 修复，报告末尾已更正「三封 Sales 待发」为「12-02 均已实发」。",
+          "第二份 DMARC 汇总报告（微软）覆盖北京 11-30 08:00 至 12-01 08:00，源 IP 198.54.127.144 对 skyway.es 1 封 SPF+DKIM 双 pass、disposition=none。",
+          "旧地址 info@gabilondosport.com 已写入云端抑制名单至 2027-06-03；台账 WEB3-021 改为「已修复待重发」。"
+        ],
+        "blockers": [
+          "Gabilondo 旧邮箱不存在，新邮箱仍被灰名单拦在 451；改址重发未获批准，本日该封实际未送达。",
+          "4 封/日上限仍由本机 sent_log 与云端 sent_log 各算一次；单通道只是绕开，根因未改（应改读 IMAP Sent 单一账本）。",
+          "health_guard 扫到 9 条退信，其中 7 条仍 unresolved（Bey Teknoloji×2、arabianhunter、pulsarsbrija、post@sss.no 等），会持续告警。",
+          "本机 send_queue.py 仍无抑制名单检查；恢复本机发信前必须补，否则 skyway 类客户会被本地重发。"
+        ],
+        "asks": [
+          "请决定 Gabilondo：改址重发到 armeriagabilondo@（建议标题 Gabilondo: ¿value junto a Shield Sights?）/ 冷处理 / 等灰名单 250 再发。",
+          "请确认是否排期把 4 封/日上限改为直接读 IMAP Sent 当日实发数，彻底消除双端重复计数。",
+          "请确认 7 条历史退信是否按同一口径逐条处置（退信淘汰或已修复待重发）。"
+        ],
+        "review": "今天执行侧终于把「谁发」说清楚了：新开发统一由云端发，本机只入队，单通道闸把双计风险截断。但 Gabilondo 的硬退信说明 11-18 只验 MX 不够——域名收信不等于邮箱存在，今后名录入库必须做到 RCPT 级验证。标题研究也提醒我们：那三封所谓「待发」其实已经出站，改标题只能用在下一轮或重发，不能追回已发信。"
+      },
+      "marketing": {
+        "agent": "AI-GB-Marketing",
+        "submittedAt": "2026-12-02 13:31 (GMT+8) 所有者回复「发」批准两封；日报段由总管席 12-03 代补，不倒填为按时提交",
+        "score": 0,
+        "scoreLabel": "代补不评分：本日无 Marketing 自报日报；批准与投递事实以 IMAP Sent 与云端 sent_log 为准。",
+        "headline": "两封积压合作信获批并实发：Prien 17:15、Westerpark 18:45；均为 11-29 起草，正文未改，审批覆盖整封内容。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "2",
+            "d": "IMAP Sent 实读 2 封",
+            "tone": "green"
+          },
+          {
+            "k": "积压清空",
+            "v": "2",
+            "d": "11-29 两封全部落地",
+            "tone": "blue"
+          },
+          {
+            "k": "待批",
+            "v": "0",
+            "d": "批准时刻 13:31 (GMT+8)",
+            "tone": "green"
+          },
+          {
+            "k": "配额",
+            "v": "2/2",
+            "d": "Marketing 合作信日上限 2 封",
+            "tone": "green"
+          }
+        ],
+        "facts": [
+          "13:31 所有者回复「发」，批准 queue/2026-12-01.json 两封（Prien / Westerpark）；批准前 IMAP Sent 按两地址查重均为 0。",
+          "prien: 17:15:10 info@fsg-prien.de 实发「Prien 1616, optics at 50 m」，Message-ID <179620291871.2063.2990196420028819514@gunbase-optics.com>。",
+          "westerpark: 18:45:27 info@sv-westerpark.nl 实发「Amsterdam 50 m line, ten stands」，Message-ID <179620835408.2066.6214293567816850926@gunbase-optics.com>。",
+          "draft_publisher.py 在云端日期与条目数相同会 SKIP_ALREADY_PUBLISHED，故审批走 marketing_cloud.save_mkt(build_payload(...)) 直接推，HTTP 200。",
+          "手动触发 run 46818021196 验证：marketing 日志 SKIP「无当地净空窗内 + 已到落点 + 未发过」的合作信，未提前发。",
+          "标题研究报告建议下批改用「17 electronic stands at Prien 1616?」「Ten stands on Amsterdam's 50 m line?」，已批准两封不追改。"
+        ],
+        "blockers": [
+          "SV-Westerpark 批准落点当地 13:45（北京 20:45），IMAP 实发 18:45（当地 11:45），比批准落点早 2 小时；plan_reached 的日期/时刻口径需复核。",
+          "12-02 未见新一批合作信起草；两封积压清空后，下一落点需重新补池。"
+        ],
+        "asks": [
+          "请确认 Westerpark 提前 2 小时发出是否可接受；若不可接受，请授权修 plan_reached 的日期比较逻辑。",
+          "请确认下批是否采用问句式标题（设施数字 + 问句），不再以 optics 打头。"
+        ],
+        "review": "审批链条本身是干净的：先查重、再改状态、再直推云端、再跑一次验证任务确认没有提前发。真正需要回头看的是 Westerpark 的实际投递时刻比批准落点早了两小时——说明「只比 HH:MM、不比日期」的旧口径还有边角没扫干净。内容端两封都是 11-29 的成稿，没有借批准之名改正文，这点保持住。"
+      },
+      "team": {
+        "agent": "AI-GB-Team（汇整席·代补）",
+        "score": 0,
+        "scoreLabel": "产物未按时生成：12-02 21:00 无团队汇整段，12-03 09:55 由总管席按账本代补；按守门口径记缺交，不倒填。",
+        "headline": "12-02 对外实发 5 封（Sales 3 + Marketing 2）、硬退信 1 封；团队汇整缺交，总管席代补并点名三处待拍板。",
+        "verdict": "12-02 21:00 团队汇整窗口未见自动产物，本段由总管席于 12-03 09:55 按 IMAP Sent、云端 sent_log 与本机日志代补，按守门口径记缺交，不伪称按时。投递账本：Sales 3 封（TOFIN 16:30 / Kavur-Arma 17:15 / Gabilondo 18:00）、Marketing 2 封（Prien 17:15 / Westerpark 18:45），全账号 5/50；Gabilondo 18:00:32 硬退信 550 5.1.1，旧地址已抑制、台账改「已修复待重发」。本机加 SEND_CHANNEL 闸，新开发统一云端发，解决双端各算 4 封/日；台湾工作窗已上线。三项未决：Gabilondo 是否改址重发、4 封/日是否改读 IMAP Sent 单一账本、7 条历史退信是否逐条清。",
+        "verdictLevel": "watch",
+        "checkins": [
+          {
+            "id": "T1",
+            "agent": "AI-GB-Team",
+            "task": "21:00 团队汇整",
+            "scheduled": "21:00",
+            "actual": "2026-12-03 09:55 (GMT+8) 代补",
+            "verdict": "缺交（次日代补）：无 12-02 21:00 自动产物证据，按真实时刻记录。",
+            "evidence": "本文件 publishedAt=2026-12-03 09:55；12-02 日报数组原缺该日。"
+          },
+          {
+            "id": "S1",
+            "agent": "AI-GB-Sales",
+            "task": "业务线日报",
+            "scheduled": "09:00",
+            "actual": "未提交，总管席代补",
+            "verdict": "缺交（未提交）：无 Sales 自报日报。",
+            "evidence": "12-02 sales 段由总管席按 IMAP Sent 与云端 sent_log 写入。"
+          },
+          {
+            "id": "M1",
+            "agent": "AI-GB-Marketing",
+            "task": "业务线日报",
+            "scheduled": "08:30",
+            "actual": "未提交，总管席代补",
+            "verdict": "缺交（未提交）：审批动作 13:31 有账本，但无日报段。",
+            "evidence": "queue/2026-12-01.json approvedAt=2026-12-02 13:31 (GMT+8)。"
+          },
+          {
+            "id": "D1",
+            "agent": "投递账本",
+            "task": "对外发信与退信核对",
+            "scheduled": "实时",
+            "actual": "2026-12-02 16:30–18:45 实发 5 封",
+            "verdict": "准时（IMAP 实读）：5 封实发、1 封硬退信均逐封可核。",
+            "evidence": "IMAP Sent SINCE 02-Dec BEFORE 03-Dec 共 5 封；INBOX #27 DSN 550 5.1.1。"
+          }
+        ],
+        "directives": [
+          {
+            "id": "D-90",
+            "title": "Gabilondo 旧地址停用并裁决重发",
+            "level": "关注",
+            "status": "待执行",
+            "to": "AI-GB-Sales + 所有者",
+            "due": "2026-12-03",
+            "detail": "info@gabilondosport.com 已抑制至 2027-06-03；新地址 armeriagabilondo@ 官网可查但 RCPT 仍 451 灰名单。未批准前不得改址重发。",
+            "basis": "DSN 550 5.1.1 + 两次独立 RCPT 探测"
+          },
+          {
+            "id": "D-91",
+            "title": "4 封/日上限改读 IMAP Sent 单一账本",
+            "level": "警示",
+            "status": "待执行",
+            "to": "AI-GB-Sales",
+            "due": "待排期",
+            "detail": "本机与云端 sent_log 各算一次，12-01 已出现 5 封 > 上限 4 封；单通道只是绕开根因。",
+            "basis": "本机 14:33 + 云端 16:30/16:45/17:30/18:15 实发记录"
+          },
+          {
+            "id": "D-92",
+            "title": "右下角对话组件铺到每个 AI 员工页",
+            "level": "关注",
+            "status": "已完成",
+            "to": "总管席",
+            "due": "2026-12-03",
+            "detail": "抽取 Sales 对话面板为共享组件，接入 Team/Sales/Marketing/RD/PM/AS/Fin；同时补返回键与 Home（更新）键。",
+            "basis": "所有者 2026-12-03 09:42 截图指令"
+          },
+          {
+            "id": "D-93",
+            "title": "7 条历史退信逐条处置",
+            "level": "关注",
+            "status": "待执行",
+            "to": "AI-GB-AS + 所有者",
+            "due": "待排期",
+            "detail": "health_guard 扫到 9 条退信，7 条 unresolved，会持续告警；按「退信淘汰 / 已修复待重发」两种口径清。",
+            "basis": "health_guard.scan_bounces() 输出"
+          }
+        ],
+        "conflicts": [
+          {
+            "topic": "本机 SMTP 与云端 worker 双通道",
+            "sides": "本机 sent_log 记 4 封/日，云端 sent_log 另记 4 封/日，互不可见",
+            "ruling": "新开发桶统一由云端 GitHub Actions 发；本机 SEND_CHANNEL=cloud 只入队并交棒，不再直发。"
+          },
+          {
+            "topic": "Westerpark 批准落点与实际投递时刻",
+            "sides": "批准落点当地 13:45（北京 20:45），IMAP 实发 18:45（当地 11:45）",
+            "ruling": "如实记录偏差 2 小时；plan_reached 的日期/时刻比较口径列为待复核，不倒填为按时。"
+          }
+        ],
+        "escalations": [
+          {
+            "item": "Gabilondo 改址重发与否",
+            "why": "旧邮箱硬退信，新邮箱灰名单未放通；改址等于新发信，需授权。",
+            "blocks": "不发则本条线索断；发则需重查 Sent 与 RCPT。"
+          },
+          {
+            "item": "4 封/日上限的双账本根因",
+            "why": "单通道只是临时闸，任一链路恢复都会重新双计。",
+            "blocks": "预热期超发风险持续。"
+          },
+          {
+            "item": "7 条历史退信",
+            "why": "台账仍是「已发信」，健康巡检持续告警。",
+            "blocks": "告警噪音掩盖新退信。"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-01",
       "weekday": "周二",
       "period": "2026-11-24 00:00 至 2026-11-30 23:59 (GMT+8)",
