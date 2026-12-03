@@ -4,7 +4,7 @@
  *     fetch(req) 会命中 HTTP 缓存拿到旧文件 → 必须 fetch(req,{cache:'no-store'})。
  * 作用域：/ai-gb-hub/ 全域（含 marketing、sales）；rd/ 与 pm/ 有自己更窄的 SW，优先级更高。
  */
-const CACHE = 'ai-gb-team-hub-v51';
+const CACHE = 'ai-gb-team-hub-v52';
 const BASE = './';
 const CORE = [
   BASE,
@@ -23,6 +23,7 @@ const CORE = [
   BASE + 'tasks.html',
   BASE + 'creative.html',
   BASE + 'shared/reports/gb-email-log.js',
+  BASE + 'shared/hq-charts.js',
   BASE + 'shared/reports/gb-market-intel.js',
   BASE + 'shared/market-intel-widget.js',
   BASE + 'shared/partner-assessment.js',
