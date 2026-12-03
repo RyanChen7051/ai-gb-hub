@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="gb-build" content="20261203e">
+<meta name="gb-build" content="20261203f">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#123a5e">
 <meta name="description" content="AI GB Team — AI GB-Sales 与 AI GB-Marketing 的统一入口与协作契约">
@@ -371,12 +371,12 @@
   <footer>
     <div id="footMeta"></div>
     <div>本页展示的是组织设计与展示层互通；不是数据库实时双向同步。AI GB-PM 已搭框架，项目数据仍为示例占位，尚未接入真实业务线。</div>
-    <div id="buildBadge" style="margin-top:6px;color:#9aa7b4">版本 2.2.6 · 构建 20261128l · <a href="./reset/" style="color:#9aa7b4">显示旧界面？点此修复</a></div>
+    <div id="buildBadge" style="margin-top:6px;color:#9aa7b4">版本 2.2.6 · <span id="gbBuildTag">构建校验中…</span> · <a href="./reset/" style="color:#9aa7b4">显示旧界面？点此修复</a></div>
   </footer>
 </div>
 
 <script src="./shared/reports/gb-email-log.js"></script>
-<script src="./shared/reports/gb-reports.js?v=20261203d"></script>
+<script src="./shared/reports/gb-reports.js?v=20261203f"></script>
 <script src="./shared/reports/gb-delivery-failures.js"></script>
 <script src="./pm/data.js"></script>
 <script src="./shared/reports/gb-market-intel.js"></script>
@@ -589,13 +589,13 @@
 /* 只读显示当前 build 号 —— 不做任何自动刷新 / 注销 SW / 清缓存。
    升级方式：关掉窗口从分享链接重新打开一次；或点区块右上角的「更新」按钮。 */
 (function(){
-  fetch('./version.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+  fetch('./version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
     var tag=document.getElementById('gbBuildTag');
     if(tag) tag.textContent='build '+(j.build||'?');
-  }).catch(function(){});
+  }).catch(function(){ var tag=document.getElementById('gbBuildTag'); if(tag) tag.textContent='构建读取失败'; });
 })();
 </script>
-<script src="./shared/tabbar.js?v=20261128l"></script>
+<script src="./shared/tabbar.js?v=20261203f"></script>
 <script>
 /* 导航自愈：老缓存里的 tabbar.js 只认 5 个标签，会把 PM / AS 删掉。
    检测到底部标签不足 7 个时自动重载一次（每会话只刷一次，不会循环）。 */
@@ -612,7 +612,7 @@
   window.addEventListener('load', function () { setTimeout(fix, 900); });
 })();
 </script>
-<script src="./shared/back-to-top.js?v=20261128l"></script>
+<script src="./shared/back-to-top.js?v=20261203f"></script>
 <script>
 /* 区块「更新」按钮（Team / Marketing 为静态文件页）
  * 点一下 = 清 SW 缓存 + 强制重取页面依赖的所有本站 JS（cache:'reload'）+ 重载页面
@@ -759,7 +759,7 @@ if('serviceWorker' in navigator){
     '<div class="note" style="margin-top:6px">'+esc(day.headline||'')+'</div></div>';
 })();
 </script>
-<script src="./shared/gb-bfcache-heal.js?v=20261128l"></script>
-<script src="./shared/hq-charts.js?v=20261203e"></script>
+<script src="./shared/gb-bfcache-heal.js?v=20261203f"></script>
+<script src="./shared/hq-charts.js?v=20261203f"></script>
 </body>
 </html>
