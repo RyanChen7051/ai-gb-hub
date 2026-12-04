@@ -11,6 +11,69 @@ window.GB_REPORTS = {
   },
   "days": [
     {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "period": "2026-12-04 00:00 至 2026-12-04 23:59 (GMT+8)",
+      "cycle": "本段为 M2 双封邀约自动化 08:27 触发时的起草侧自报；对外实发以批准后云端 sent_log 与 IMAP INTERNALDATE 为准，本段不预填实发数。",
+      "marketing": {
+        "agent": "AI-GB-Marketing",
+        "submittedAt": "2026-12-04 08:33 (GMT+8) · 调度 08:30，08:27 触发、08:30 队列与正文落盘、08:31:22 发预览，+3 分钟，按口径属准时（≤+30）",
+        "score": 84,
+        "scoreLabel": "84/100 = 内容项 84（两封事实 12-04 官网逐条复抓、MX 双 PASS --no-cache、owners 34 条与 30 日台账零命中、主题 6/6 词、正文 128/124 词、已剥离自带签名）× 时间项 1.0（+3 分钟，准时）",
+        "headline": "积压 2 封（Freischütz Haberskirch DE / Capital Shooting Budapest HU）占满今日两落点，事实与 MX 当日复验通过、approved=false 待批；对外实发 0 封。D-41 的 08:30 入队节点首次按点达成，09:30 待批推送随本段一并完成。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "0",
+            "d": "待批准 · 未推云端新增",
+            "tone": "amber"
+          },
+          {
+            "k": "入队",
+            "v": "2",
+            "d": "queue/2026-12-04.json · approved=false",
+            "tone": "blue"
+          },
+          {
+            "k": "预览",
+            "v": "1",
+            "d": "08:31:22 sales@ · 不计对外",
+            "tone": "purple"
+          },
+          {
+            "k": "积压清空",
+            "v": "2",
+            "d": "两封正文缺失已重写",
+            "tone": "green"
+          },
+          {
+            "k": "去重命中",
+            "v": "0",
+            "d": "owners 34 条 + 台账 grep",
+            "tone": "green"
+          }
+        ],
+        "facts": [
+          "已读指令板 · 2026-11-30 21:08 (GMT+8)（板上当前最新版本，D-38 起 6 条；Marketing 侧为 D-41 关注项与 D-26 配额/去重）",
+          "08:28 mkt_backlog.py 实跑：待排 2 封（Freischütz Haberskirch-Unterzell / Capital Shooting Range Budapest），两封正文文件缺失，按规则重抓官网事实后重写，未沿用旧稿。",
+          "08:17 前序运行遗留 4 处缺陷已修正：正文只内联无 bodyFile、封 2 的 planBj 误写 20:25（应为 20:45）、封 2 主题 8 词超 7 词硬上限、正文自带 Subject 行与签名档。",
+          "08:28 send_window.py 实跑：DE 落点当地 10:15 = 北京 17:15；HU 落点当地 13:45 = 北京 20:45；两国当日均为周五非周末。最晚批准时刻 17:10 已写入队列 windowCheck。",
+          "事实复抓：Freischütz 官网 1924 创会 / Luftgewehr 10m 7.5J / Lichtgewehr 自 8 岁 / 2026-10-04「Gaupokal Sieger 2026」；Capital 官网 Dob utca 89 / 无需执照与经验 / 持证英语教练一对一 / 简报 8-10 分钟。",
+          "MX 双 PASS（secure-mailgate / Google）；owners 表 34 条与 gb-email-log.js、gb-reports.js 全库 grep 对两目标零命中；suppress.py 云端抑制名单未抑制。",
+          "云端 08:29 status 实读：date=2026-12-04、approved=False、sent_log=[]、last_sent_at=''、两条 pending（08:17 前序运行已写入）；按不重复 add 规则本轮只核 status，未新增推送。",
+          "08:31:22 预览发 sales@gunbase-optics.com「[待审] 今日 2 封合作信」，Agent Mail 日配额剩余 48/50；对外实发 0 封，全日在所有者回复「发」前保持 0。"
+        ],
+        "blockers": [
+          "审批链路仍是唯一卡点：两封须在北京时间 2026-12-04 17:10 前获批，否则首封当日作废、顺延 12-07（周一）当地 10:15。",
+          "发信上限三套口径（硬顶 6 / 队列 dailyMax 2 / 桌面计划 ≥10）仍待所有者拍板，本线按 2 封执行。"
+        ],
+        "asks": [
+          "回一句「发」以置 approved=true；同时确认封 2 主题由 8 词改为「Capital Shooting Range first-visit story, Budapest」可接受（云端现存副本仍是旧主题，需批准后同步）。"
+        ],
+        "review": "今日两封均为非交易型合作：德国一家 1924 年创会的射击俱乐部做「俱乐部档案共创 + 会员体验日」，匈牙利市中心一家面向初学者的靶场做「初学者体验编辑内容 + 联名靶纸」，两家都不谈订单、不谈报价，与 Sales 的开发信在主题与机制上完全分开。事实全部当日官网复抓，没有沿用 11-30 名录里的旧描述，也没有编造赛事或设施参数。真正的问题不在内容而在链路：08:17 已有一轮运行产出队列，但正文只内联、无 ready 正文文件，封 2 的北京时刻还算错成 20:25，主题 8 词超硬上限，正文还带着自写签名——这是「看起来完成、实际不能直接投递」的典型。本运行把四件事补齐后才算可审。另一个需所有者拍板的点：云端私有表 08:17 就写入了同 date 两条 pending，虽然 approved=false 不会发信，但与「未批准不得推云端队列」的规则有张力，建议明确「起草即写云端、批准才置 approved」是否为新口径。"
+      }
+    },
+    {
       "date": "2026-12-02",
       "weekday": "周三",
       "period": "2026-12-02 00:00 至 2026-12-02 23:59 (GMT+8)",
