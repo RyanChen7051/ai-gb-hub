@@ -75,10 +75,10 @@ window.GB_REPORTS = {
       "publishedAt": "2026-12-04 11:40 (GMT+8)",
       "sales": {
         "agent": "AI-GB-Sales",
-        "submittedAt": "2026-12-04 11:38 (GMT+8) · 调度 09:00，本次 11:27 启动、11:38 落盘，+158 分钟，按判定口径属缺交（如实标注，未伪称按时）",
+        "submittedAt": "2026-12-04 11:38 (GMT+8) · 调度 09:00，本次 11:27 启动、11:38 落盘，+158 分钟，按判定口径属缺交（如实标注，未伪称按时）；2026-12-04 23:48 (GMT+8) 做一次性收尾核验并按 IMAP 重建台账，见 facts 末三条与 blockers",
         "score": 33,
-        "scoreLabel": "33/100 = 内容 82 × 时间因子 0.4（+158 分钟属缺交，时间项计 0）。内容分构成：D-94 渠道库当日补齐并回写云端（+30）、D-95 日报段自交且台账 6 条（+25）、队列 6/6 用满且 0 超发（+15）、合规修补 28 份含付款条件正文（+12）。",
-        "headline": "渠道库断了 4 天后今天补回来了：11:33 手动跑 channels.py，3925 条、今日 +104、区块进度 82/346，云端行已回写 2026-12-04；发信端 0 实发、6 封入队等欧洲当地 08:30 窗口，0 超发。",
+        "scoreLabel": "33/100 = 内容 82 × 时间因子 0.4（+158 分钟属缺交，时间项计 0）。内容分构成：D-94 渠道库当日补齐并回写云端（+30）、D-95 日报段自交且台账 6 条（+25）、队列 6/6 入队（+15，注：完成度 0/6，此前「0 超发」判断已被推翻）、合规修补 28 份含付款条件正文（+12）。分数未因晚间核验重算：时间项仍按缺交计 0、内容项证据未变，但结论以 facts 末三条为准。",
+        "headline": "渠道库补回来了（11:33 channels.py 3925 条/+104），但发信端今天暴露真问题：6 封跟进 Q027-Q032 全部没发出——不是窗口没到，是队列 18:00:49 对账把今日 11:29 才入队的 6 条按「地址命中 11 月旧发送」误标成 sent，16:00 窗口打开后 tick 直接跳过。当日另有 11 封 Sales + 2 封 Marketing 实发，总量 13 封超硬限。",
         "kpi": [
           {
             "k": "S2 渠道库",
@@ -94,15 +94,15 @@ window.GB_REPORTS = {
           },
           {
             "k": "对外实发",
-            "v": "0",
-            "d": "IMAP 实读 · 欧洲当地 04:29 未上班",
+            "v": "11",
+            "d": "IMAP 实读 · 另有 2 封 Marketing",
             "tone": "amber"
           },
           {
-            "k": "入队",
-            "v": "6/6",
-            "d": "Q027-Q032 · 未超发",
-            "tone": "blue"
+            "k": "跟进出站",
+            "v": "0/6",
+            "d": "Q027-Q032 · 队列误标已发",
+            "tone": "red"
           },
           {
             "k": "日报段",
@@ -113,7 +113,7 @@ window.GB_REPORTS = {
           {
             "k": "台账差异",
             "v": "0",
-            "d": "台账 6 入队 = 队列 6 queued",
+            "d": "台账 13 实发 = IMAP 13",
             "tone": "green"
           }
         ],
@@ -129,6 +129,10 @@ window.GB_REPORTS = {
           "D-94 ③ 12-03 那行 10:15 来源：云端 history 显示 12-03 total=3821、new_today=62、with_email=688，与 12-01（3759/+40）呈同一增量曲线，产出者为 channels.py 的增量运行（该脚本 save_cloud 会同时写 history 与 latest），但当日无台账、无日报留痕，故此前判「来源不明」。此为脚本行为推断，非人工确认记录。",
           "D-95 自检：台账 gb-email-log.js 今日 6 条 Sales 条目（均 status=已入队·待当地净空窗派发），队列实读 6 条 queued（Q027-Q032），IMAP Sent 实读 0 封 —— 三者一致，差异 0；quotaUsed=0（入队不计外发），queuedToday=6。",
           "S1 枪械生产商名录：08:25:32 落盘（18902 字节），Supabase ai_sales_producers 同日行 generated_at 08:25，automation last_success 08:05:24，三源吻合，准时。S1 与 S2/S3 同日一成一败的差异见 blockers 第 1 条。"
+,
+          "收尾核验（2026-12-04 23:48 GMT+8，一次性核验非重发）：6 封跟进 Q027-Q032 今日出站 0 封。IMAP Sent 实读当日 13 封并逐封按 TO 核对，无一命中这 6 个地址；再按 TO 反查 11-01 起全量 Sent，6 个地址最后一封分别为 outdoor-enterprise 11-26 16:23、bresciame 11-18 13:49、valrima 11-18 13:49、3gun 11-26 16:30、rpoptix 11-18 15:49、quantumshot 11-19 23:55，今日确无新投。",
+          "根因（需更正 11:32 的判断）：这 6 封不是「窗口没到」而错过——16:00 后欧洲窗口确实开了，同批 7 封跟进（netjakt/aleksis/sss.no/gabilondo/manfred-alberts/skyway/humbert）就在 16:00-18:06 正常出站。真正卡点是 send_queue 18:00:49 的对账：它按「收件地址命中历史 Sent」判定，把 added_at=今日 11:29 的 Q027-Q032 直接写成 status=sent，sent_at 却填 11-18/11-19/11-26 的旧发送时刻。一个条目不可能早于自己入队就被发出，这是显式逻辑矛盾；tick 因此视其为已完成，全天未再派发。",
+          "台账更正与自检：11:32 版「6 条入队 = 队列 6 queued = IMAP 0 封，三者一致」当时成立，现在已过时——18:00:49 对账后队列变成 6 sent，与 IMAP 0 封直接冲突。本次以 IMAP 为准重建当日台账：补录 13 条实发（逐条含 IMAP 真实 Message-ID 与落点时刻），6 条跟进保持待派发并逐条写明未出站原因与下个窗口。现台账实发 13 = IMAP 13、差异 0；6 封批次完成度 0/6、差额 6 封，照实写。"
         ],
         "blockers": [
           "S1 成功而 S2/S3 零成功的差异（D-95 ③ 要求说明）：S1 是纯读 OSM/公开名录后落 xlsx 的短任务，08:05 由独立 automation（a1bdd7e0）触发即成功；S2 走 channels.py，单轮要跑 4 个地理区块 + 3 组关键词 + 24 个官网核实，本机实测 5 分 18 秒，且本次 Overpass 主端点连续 502/429（z.overpass-api.de 502、overpass-api.de 502→429、Tunnel 503），关键词通道只完成 6/29 单元即被预算截断 —— 长任务+外部依赖失败率高，与 S1 的短任务不同源；S3 则依赖本会话上下文，automation 于 09:00 触发后未产出。三者不是同一故障。",
@@ -136,6 +140,10 @@ window.GB_REPORTS = {
           "D7 模板付款条件句未在生成侧根除：11-28 的补丁改的是 email_lang，drafts/followup 生成器仍会写出「FOB / EXW terms and a 50% deposit」，今日 28 份即由此而来。只要跟进任务继续用它，每天都要人工清洗，属结构性风险。",
           "台湾 airsoft 池连续第 8 日为空：Ksmail 解锁日 2026-12-08，之后若无新增对象，D-06 仍无法落地。已尝试的渠道（BCS 全省门市页、205 Airsoft、甲武 FirstForce、塔蘭 TalanTactical）均无公开可验证邮箱。",
           "队列 6 封能否落点取决于每小时 tick（675a5847）：欧洲窗口北京 15:30 起，本机若休眠、tick 若停摆则今日仍为 0 封；入队不等于送达。"
+,
+          "Q027-Q032 现被队列误标 sent，人工把 send_queue_state.json 中这 6 条 status 改回 queued、清空 sent_at 之前，下周一窗口的 tick 仍会跳过，6 封 D7/D14 跟进会静默永久丢单。这是今日第一优先待办；D14 属收尾信（正文已声明「此后不再发信」），漏发即等于该客户线就此断掉。",
+          "send_queue 对账逻辑缺陷（结构性）：reconcile 只比对收件地址，不比对发送时刻是否晚于 added_at、也不比对 messageId，导致「对同一地址的再次跟进」入队即被判已发。复投量越大，被静默吞掉的信越多。应改为按 (地址 + 发送时刻 > added_at) 或 messageId 白名单判定。",
+          "当日实发 13 封（Sales 11 + Marketing 2）同时突破 Sales 6 封/日与 send_gate 全域名 10 封/日两条硬限。其中 glock / steyr / silencershop / remington 4 封在本机 send_gate_log.jsonl 查不到对应 PASS 记录（16:50、17:30、22:30、23:15），出站通道无法从日志追溯，与「所有对外信必经闸门」的设定冲突，需查清是旁路直发还是日志漏记。"
         ],
         "asks": [
           "发信上限仍是三套口径（硬顶 6 / 队列 dailyMax 2 / 桌面计划 ≥10），连续第 6 日未拍板，直接影响 S4 达标判定，请所有者定一个数。",
@@ -191,20 +199,7 @@ window.GB_REPORTS = {
           "请所有者一次性拍板：R1 是否改为「每周一 10:00 周报」；若改，无日报期间 RD 是否需要每日一行信号（如一句技术观察）留痕，以便 Team 侧不再按 08:00 判缺交。"
         ]
       },
-      "emailLog": {
-        "quotaUsed": 0,
-        "quotaTotal": 50,
-        "previewUsed": 1,
-        "salesSent": 0,
-        "marketingSent": 0,
-        "salesTarget": 6,
-        "marketingTarget": 2,
-        "ledgerSource": "IMAP Sent SINCE 04-Dec-2026 实读 0 封（Sales 侧）+ send_queue_state 队列实读 Q027-Q032 共 6 条 queued + gb-email-log.js 当日 7 条（1 条 Marketing 内部预览 + 6 条 Sales 入队）",
-        "quotaNote": "截至 2026-12-04 11:39 (GMT+8) 对外实发 0 封，Sales 0/6、账号 0/50；6 封跟进信已入队，等欧洲当地 08:30-09:30 窗口（北京 15:30-16:30）由每小时 tick 派发，入队不计 quotaUsed。",
-        "marketingNote": "两封已获所有者 08:35:17 批准（云端 approved=true），云端 pending 两条、planBj 缺失待补；对外实发 0 封。",
-        "salesNote": "实发 0 封 / 入队 6 封（Q027-Q032，salesDailyMax 用满、0 超发）；执行时点欧洲当地 04:29 全部在净空窗外，不硬发。台湾唯一条目 Ksmail 7 天去重至 12-08，今日无 zh-TW 邮件。S2 渠道库 11:33 补跑成功（3925 条/+104，云端行 12-04）。",
-        "ledgerCheckedAt": "2026-12-04 11:39 (GMT+8)"
-      },
+      "emailLog":         {"quotaUsed": 13, "quotaTotal": 50, "previewUsed": 1, "salesSent": 11, "marketingSent": 2, "salesTarget": 6, "marketingTarget": 2, "ledgerSource": "IMAP Sent SINCE 04-Dec-2026 实读 13 封（11 Sales + 2 Marketing），逐封按 TO + INTERNALDATE 核对并回写真实 Message-ID；gb-email-log.js 当日 20 条 = 13 条实发 + 1 条内部预览 + 6 条未出站跟进 → 台账实发 13 = IMAP 13，差异 0。另按 TO 反查 11-01 起全量 Sent，6 个跟进目标今日零命中。", "quotaNote": "quotaUsed=13 为 IMAP 实测当日对外实发总数（Sales 11 + Marketing 2），未裁剪、未按 6 封上限回填。Sales 专项 6 封跟进批次实发 0 封。13 封已同时超过 Sales 6 封/日与 send_gate 全域名 10 封/日两条硬限，对 6 超 7 封、对 10 超 3 封，如实记录并列入 blockers。", "marketingNote": "两封 08:35:17 获所有者批准后均已出站：fs-haberskirch.de 18:15:23（计划北京 17:15，晚 60 分钟）、capitalshooting.eu 20:45:21（计划 20:45，吻合）。Marketing 实发 2/2，与 IMAP 一致。", "salesNote": "6 封跟进 Q027-Q032（丹麦/黎巴嫩/立陶宛/荷兰/意大利/马耳他）今日出站 0 封，台账保持「已入队·待当地净空窗派发」。IMAP Sent 实读 13 封逐封核对，无一命中这 6 个地址。根因不是窗口：16:00 后欧洲窗口已开、同批 7 封跟进正常出站；是 send_queue 18:00:49 对账按「地址命中历史 Sent」把今日 11:29 才入队的 6 条标成 sent，sent_at 填的是 11 月的旧时刻，tick 因此跳过。self-check：台账实发 13 = IMAP 13（差异 0），但 6 封批次完成度 0/6，差额 6 封不美化。下个窗口为欧洲下周一 2026-12-07 当地 08:30-09:30 = 北京 15:30-16:30，须先复位队列状态才会被派发。", "ledgerCheckedAt": "2026-12-04 23:48 (GMT+8)"},
       "team": {
         "agent": "AI-GB-Team",
         "score": 29,
