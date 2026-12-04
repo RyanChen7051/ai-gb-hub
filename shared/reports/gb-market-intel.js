@@ -12,6 +12,2736 @@ window.GB_MARKET_INTEL = {
   },
   "days": [
     {
+      "date": "2026-12-04",
+      "weekday": "星期五",
+      "generatedAt": "2026-12-04 10:19 (GMT+8) · 调度 08:10；自动化上下文 10:12 注入，实际检索、生成与发布完成于 2026-12-04 10:19，相对调度 +129 分钟，按守门 +120 分钟口径属缺交（恢复后补跑）；如实标注，不伪称按时，线上以本条 generatedAt 为准",
+      "headline": "ISSF 世界杯总决赛今日在罗马开赛（30 余国 120 人争 12 金）；ISSF 12/01 祝贺美洲联合会新执委；SCI Foundation 12/03 发布保育纪录片并列出多家资助伙伴；MidwayUSA Foundation 12/01 为青少年射击队筹得 53.3 万美元；科威特射击俱乐部 12/03-05 办杯赛、华沙 Hunting Expo 12/11-13 聚焦光学；Bersa 自有红绿点产品线上市、Savage 九款 22 Creedmoor 到货；新增联发科 x Ayar Labs 与保泰精密两条台湾地区跨领域定位事实，均不冒充同品类背书；Sabatti / Prins Hendrik / HS Produkt / Shooting Farm 本轮未检得独立公开动态",
+      "kpi": [
+        {
+          "k": "新增动态",
+          "v": "18",
+          "d": "每条均在对象卡内附真实 URL、日期与来源；检索窗口为 2026-11-04 至 12-04",
+          "tone": "green"
+        },
+        {
+          "k": "重点对象",
+          "v": "46",
+          "d": "继承 37 个并新增 CAT、MidwayUSA Foundation、科威特射击俱乐部、华沙 Hunting Expo、Bersa B-Optics、Savage Arms、联发科 x Ayar Labs、保泰精密、长三角光电模拟射击九类对象",
+          "tone": "blue"
+        },
+        {
+          "k": "带 URL 新动态",
+          "v": "18/18",
+          "d": "含 ISSF 官网、新华社、PR Newswire、MidwayUSA 官方、Kuwait Times、Ptak Warsaw Expo 官网、The Outdoor Wire、MediaTek 官网与中央社",
+          "tone": "green"
+        },
+        {
+          "k": "定位证据",
+          "v": "21（+2）",
+          "d": "继承 19 条并新增联发科 x Ayar Labs、保泰精密两条，均明确为跨领域结构案例，不是枪用光学同品类背书",
+          "tone": "blue"
+        },
+        {
+          "k": "新增时间窗",
+          "v": "6",
+          "d": "罗马世界杯总决赛 12/3-8、科威特杯 12/3-5、华沙 Hunting Expo 12/11-13、ISSF 选举 12/14、SHOT Show 2027 1/19-22、长三角光电赛已结束只做复盘",
+          "tone": "amber"
+        },
+        {
+          "k": "归属与升级",
+          "v": "5",
+          "d": "新增 5 条去重提醒与 5 条待所有者决策升级项；发现线上 days[] 缺 12-01 至 12-03 条目；本任务未发邮件、未改队列",
+          "tone": "amber"
+        }
+      ],
+      "positioning": {
+        "stance": "GUNBASE 按中国台湾地区品牌（Taiwan-based）定位，不是内地品牌。分析以国际对中国台湾地区制造与台湾地区品牌的既有信任、合作经验为出发点，但诚实结论是：产地标签不构成强信任状，对外叙事必须用可验证的品类内证据支撑。",
+        "verdict": "NIM 2025 调查中 Made in Taiwan 信任度 33%，仅比 Made in China 31% 高 2 个百分点，远低于德国 66%、日本 63%。因此不能写『来自台湾所以品质更好』；可用的是同品类、可核实的国际奖项、材料来源、冠军共创与渠道合作。 11-27 新增两条均为跨领域结构案例（台荷光子三年 MOU、台湾地区产学合作特优奖），11-28 再增一条跨领域国际研发奖（资策会 2026 R&D 100）；三者仍不是同品类射击光学奖项或 GUNBASE 自身背书。 11-29 新增一条经济部 IPO Awards 事实：2025 年国际大厂对台采购预估 3258 亿美元、22 家外商获奖，属跨领域供应链合作规模，不是射击光学同品类背书，也不改变产地信任度 33% 的诚实结论。 11-30 再增两条台湾地区跨领域事实：UFORCE 与 AerosoarX 11/04 签供应链 MOU，明确是「探索／评估」替代料源；东友科技 11/05 以光学镜头制造与精密机构能力取得运输无人机标案品项。两者都属于无人载具与防务供应链，不是射击光学同品类奖项、不是 GUNBASE 自身背书，也不改变 Made in Taiwan 信任度 33% 的诚实结论。 12-04 再增两条台湾地区跨领域事实：联发科与 Ayar Labs 于 12/02 在台积电 COUPE 平台完成光引擎设计定案（AI 数据中心光互连），保泰精密 12/02 经中央社财经讯息平台称其 EUV Pellicle 技术取得半导体大厂订单（公司投稿式讯息，客户与金额未披露）。两者均不是射击光学同品类奖项、不是 GUNBASE 自身背书，也不改变 NIM 2025 Made in Taiwan 信任度 33% 的诚实结论；对外身份仍写 Taiwan-based / based in Taiwan，不与国家并列。",
+        "evidence": [
+          {
+            "date": "2025-03",
+            "title": "国际 Made in 信任排名：台湾地区 33%、德国 66%、日本 63%",
+            "fact": "纽伦堡市场决策研究所（NIM）2025 年 3 月对 10 国 20,000 人调查，把产地列入最信任前两位的比例：德国 66%、瑞士 64%、日本 63%、法国/意大利/英国 57%、美国/欧盟 55%、台湾地区 33%、中国内地 31%、墨西哥 28%、印度 27%。",
+            "implication": "诚实结论：产地标签不够硬。对外话术必须以具体技术、第三方奖项、合作方姓名支撑，否则台湾制造反而容易被联想到低价代工。",
+            "src": "Visual Capitalist（引 NIM 2025-03 调查）",
+            "url": "visualcapitalist.com/ranked-the-worlds-most-trusted-made-in-labels",
+            "v": "verified"
+          },
+          {
+            "date": "2025-10",
+            "title": "英国实地体验后对中国台湾地区产品观感显著转正",
+            "fact": "TAITRA 与 TITA 在伦敦 Westfield White City 办 Taiwan Select 快闪展，25 个台湾精品品牌参展：95% 参观者对中国台湾地区产品观感变好、93% 未来可能购买、91% 愿意推荐、70% 看重创新与品质。",
+            "implication": "支持既有『体验日』主线：让对方上手摸产品比在邮件里讲产地更能改变认知。注意这是展会访客自选样本，存在选择偏差，不能当成全英民意。",
+            "src": "Business Mondays / Z News Service",
+            "url": "businessmondays.co.uk/?p=113875",
+            "v": "verified"
+          },
+          {
+            "date": "2025",
+            "title": "中国台湾地区国际品牌价值连续 6 年破百亿美元",
+            "fact": "台经院推动、Interbrand（ISO 10668 认证）鉴价的 2025 台湾最佳国际品牌价值：前 25 名总值 151.49 亿美元，年增 2.7%；华硕 12 度居首，联发科成长 45%。",
+            "implication": "说明中国台湾地区已有成熟的国际品牌经营体系，GUNBASE 可把『台湾地区精密制造与品牌体系』作为背景，但具体信任仍要落到自家产品参数与第三方证据。",
+            "src": "经济部产业发展署 MIT 网站 / China Times",
+            "url": "keid.nat.gov.tw/branding-taiwan/news/pressRelease_more?id=44c0b41d34f64d4ebeeda7e0b07b2f66",
+            "v": "verified"
+          },
+          {
+            "date": "2026",
+            "title": "同品类样板：Integrix 以台湾地区研发制造拿下美国年度光学奖",
+            "fact": "Leapers 旗下 INTEGRIX 高端光学线 2023 年推出，自有光学与机械设计、加工、组装、测试，采用日本 Ohara 与德国 Schott 镜片、标称 92% 透光率；iXF 4.5x28 被 American Rifleman 选为 2026 Golden Bullseye Optic of the Year，并与 Service Rifle 冠军 Nick Till 共同开发。Leapers 2018 年在台湾设 ISO 9001 工厂、2012 年在德国设 UTG Europe 配送中心。",
+            "implication": "与 GUNBASE 最贴近的可验证路径：台湾地区工程制造 + 德日光学材料 + 冠军共创 + 美国专业媒体奖项 + 欧洲本地配送。我方『精度 + 体验』叙事可直接对齐这个结构。",
+            "src": "Gun Trade World / Shooting Sports USA",
+            "url": "guntradeworld.com/leapers-35-years-of-manufacturing-investment",
+            "v": "verified"
+          },
+          {
+            "date": "2024 ~ 2025",
+            "title": "欧洲战术内容创作者参观台湾产线后转为经销商",
+            "fact": "斯洛文尼亚 Polenar Tactical 两位创办人参观 UTG 台湾产线后融资进货，成为 UTG 与 INTEGRIX 欧洲经销商；报道称其对 Ohara / Schott 镜片、铝合金一体加工与无尘室组装印象深刻。",
+            "implication": "给出具体的伙伴获取路径：先让专业内容创作者或教练看产线与品控，再谈经销或联合活动，比直接发产品目录有效。",
+            "src": "方格子（Polenar Tactical 参访纪实）",
+            "url": "vocus.cc/article/69aed5f4fd89780001914c14",
+            "v": "verified"
+          },
+          {
+            "date": "1980s 起",
+            "title": "中国台湾地区光学产业的国际技术合作历史",
+            "fact": "亚洲光学 1980 年成立于台中，1982 年与日本 SEKON 技术合作生产光学镜片、代工 Ricoh 镜头，并在美国 TASCO 技术移转下生产猎枪用瞄准镜。",
+            "implication": "可作为『台湾地区光学不是从零开始』的产业史背景；来源为百科类条目，正式对外提案前应找一手企业史料再引用。",
+            "src": "百度百科 / aVenture 公司资料",
+            "url": "baike.baidu.com/view/3282353.htm",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-19",
+            "title": "台湾地区精密光学厂玉晶光与 3M 达成战略合作，切入 AI 基础设施光学",
+            "fact": "中央社报道，中国台湾地区光学镜头厂玉晶光（3406）与 3M 集团战略合作，共同推进 3M 扩束光学技术（EBO）方案的研发、制造与产能扩充；董事长陈天庆称这是从消费性电子光学延伸至高速运算与 AI 基础设施光学的里程碑，产能预计 2026 年第 4 季至 2027 年依客户需求放量。报道未涉及枪用光学、射击赛事或 GUNBASE。",
+            "implication": "新增一条可核实的『台湾地区精密光学制造进入国际大厂长期合作』事实，支持我方以制造与协同能力参与合作的叙事；但它不是同品类光学奖项或射击渠道背书，严禁写成枪用光学获国际认可。",
+            "src": "中央社 CNA（2026-11-19 18:31）",
+            "url": "https://www.cna.com.tw/news/afe/202611190325.aspx",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-19",
+            "title": "3M 公告拟投资约 4.7% 股权，把中国台湾地区玉晶光选为 EBO 制造伙伴",
+            "fact": "3M 公告与 Genius Electronic Optical（GSEO，玉晶光，台证 3406）合作推进 Expanded Beam Optical 技术开发与制造，并预计以私募新股方式取得约 4.7% 普通股，交易预计 2026 年第四季完成（须满足惯例交割条件）。公告写明双方角色：3M 提供 EBO 技术、光互连专业、材料科学与客户关系；GSEO 提供精密光学制造能力与产能规模，用于 EBO 光纤连接器、共封装光学等。",
+            "implication": "可用于说明台湾地区精密光学厂进入国际大厂的长期合作结构：技术方 + 制造方 + 股权投资。仍属跨领域光通信事实，不是枪用光学奖项、射击渠道或 GUNBASE 自身资质，严禁借其名义背书。",
+            "src": "3M 公告（AMPP / CoatingsPro 转载，2026-11-19）",
+            "url": "https://content.ampp.org/coatingspro/magazine-article/16519/3M-Announces-Collaboration-with-GSEO-to-Advance",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-17",
+            "title": "台荷 QSPAD 项目：中国台湾地区光学厂与荷兰量子硬件公司获双边计划支持",
+            "fact": "QuiX Quantum 与台湾地区伙伴光程研创（Artilux）、光循科技（Brillink）获 2026 年荷兰 TechBridge 计划支持，由荷兰企业署 RVO 与台湾经济部产业发展署共同推动；项目 QSPAD 为期 36 个月（2027-01 至 2029-12），开发接近室温运作的片上集成单光子侦测器，用于降低光量子运算对低温冷却的依赖。",
+            "implication": "新增一条可核实的台湾地区精密光学厂参与 36 个月国际合作项目的事实，支持『以明确技术角色参与长期合作』的叙事；属量子光子学，不是同品类射击光学背书。",
+            "src": "全域财经（引美通社 / QuiX Quantum 公告，2026-11-17）",
+            "url": "https://biz.111.com.tw/archives/265033",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-17",
+            "title": "同品类样板补充：Leapers 台湾地区产线、测试场与 2027 光学目录",
+            "fact": "Gun Trade World 11 月 17 日报道：Leapers 创立于 1992 年，现有 500 多款产品、13 个品类、4 个全球据点与超过 30 万平方英尺制造配送空间；2018 年在台湾地区设 ISO 9001 制造厂，具备 CNC、射出成型、光学制造组装与无尘室；2021 年启用额定可承受 .50 口径的 100 码室内靶场，另有 600 码室外场；2027 目录的 INTEGRIX 含 iX8 低倍变焦、iX6 中距与远距、iXF 固定倍率。报道另述 2012 年设立 UTG Europe 欧洲配送中心。",
+            "implication": "同品类可核实的是制造与测试结构，不是 GUNBASE 自身资质或奖项。可用于提醒我方：对外证据链应落到具体产线、测试条件与产品目录，而不是产地口号；不能借此宣称我方与其同厂或获同样奖项。",
+            "src": "Gun Trade World（2026-11-17）",
+            "url": "https://www.guntradeworld.com/leapers-35-years-of-manufacturing-investment/",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-20",
+            "title": "台湾地区 KINKO 光学红外镜头营收占比升至 70%，连续三年扩产",
+            "fact": "BigGo Finance 整理的 2026-11-20 法说会：KINKO OPTICAL（6209.TW）前三季合并营收 41.64 亿新台币，年增 71%；红外热成像镜头营收占比由 2025 年 56% 升至 2026 年 70%；2025 与 2026 年分别投入 3 亿与 3.5 亿新台币扩产，2027 年拟再投 4 亿。资料为法说会转录整理，不是公司审计财报原文。",
+            "implication": "可核实的是台湾地区精密光学厂的产能与技术投入，应用以红外、车用、AR 与 CPO 为主，未涉及枪用瞄准镜或射击渠道；只能作为产业能力背景，不能当同品类背书或 GUNBASE 供应关系。",
+            "src": "BigGo Finance（整理 KINKO 2026-11-20 法说会）",
+            "url": "https://finance.biggo.com/quote/6209.TW/earnings-call/TW_6209.TW_2026-11-20",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-04",
+            "title": "台湾光电协会、工研院与荷兰 PhotonDelta 签三年 MOU",
+            "fact": "经济日报报道，TOSIA 理事长李允立 11 月 2 至 6 日率团访荷，台湾光电暨化合物半导体产业协会（TOSIA）、工研院（ITRI）与荷兰 PhotonDelta 签署三年合作备忘录，由经济部产发署副署长陈国轩与将接任 PhotonDelta 监事会主席的 Frans Schepers 见证；同行的 TAIWAN SESSION 在 PIC Summit 展示光通讯与矽光子成果，工研院另与立碁电子、千才科技、荷兰 PHIX 推进高速矽光子光收发模组联合研发。",
+            "implication": "新增一条可核实的「台湾地区产业协会 + 研究机构 + 欧洲产业平台」三年期合作结构，可支撑我方以明确技术角色参与长期合作的叙事。该案属光通讯与矽光子，不是枪用光学奖项、射击渠道或 GUNBASE 自身资质，严禁借其名义背书。",
+            "src": "经济日报（2026-11-04 11:58）",
+            "url": "https://money.udn.com/money/story/5621/9856066",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-02",
+            "title": "亚洲大学与佳凌科技获国科会产学合作「特优奖」",
+            "fact": "亚洲大学半导体学士学程页面记载，副校长黄俊杰教授与佳凌科技执行国科会产学合作计划「超音波喷涂制备亲水薄膜于车载镜头玻璃」，在 2026 年 11 月 2 日国科会工程处 115 年度产学合作计划成果发表暨绩效考评会议获民生化材领域「特优奖」；网页发布日为 2026-11-03。",
+            "implication": "可核实的是台湾地区学界与光学厂的具体联合研发项目及获奖等级；奖项由国科会颁发、属产学合作与车载光学薄膜，既非国际赛事奖项也非射击光学渠道背书。只能作为研发协作结构参考，不能写成 GUNBASE 获奖或产品性能证明。",
+            "src": "亚洲大学半导体学士学程（2026-11-02 获奖 / 11-03 发布）",
+            "url": "https://semi.asia.edu.tw/zh_tw/more_announcement/Asia-University-and-CALIN-Technology-Win-NSTC-Industry-Academia-Collaboration-Outstanding-Award-for-Automotive-Optical-Thin-Film-Research-27950925",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-25",
+            "title": "资策会两项技术获 2026 R&D 100 Awards",
+            "fact": "工商时报 2026 年 11 月 25 日报道，资策会「IntelliGlass 智慧眼镜多模态人本互动最佳化平台」与「Vision Shepherd 数位导师」双获 2026 年全球百大科技研发奖（R&D 100 Awards）；IntelliGlass 与 HTC、台东大学共同研发，Vision Shepherd 与鸿腾精密自动化部门合作，报道并给出培训时间缩短 40%、工作站产出效率提升 15% 至 20% 的资策会口径数据。",
+            "implication": "可核实的是台湾地区研发机构获得国际奖项并进入产业应用；技术领域为智慧眼镜与制造 AI，既非枪用光学也非 GUNBASE 自身资质。只能作为跨领域能力背景，不能把该奖写成同品类射击光学背书，更不能暗示我方与之合作。",
+            "src": "工商时报（2026-11-25）",
+            "url": "https://www.ctee.com.tw/news/20261125700175-430104",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-11 / 报道 2026-11-13",
+            "title": "经济部 IPO Awards：国际大厂对台采购首破 3000 亿美元",
+            "fact": "工商时报 11 月 13 日报道，经济部 11 月 11 日办 2026 电子资讯国际伙伴绩优厂商颁奖，表扬 ASML、NVIDIA、Apple 等 22 家国际指标企业；2026 年国际大厂对台采购金额预估 3258 亿美元，年增 24%。首次获奖的日本佳能半导体导入无汞 LED 光源使曝光设备照明节能逾 65%，KLA 在新竹设全球最大技术训练中心。",
+            "implication": "可用的是可核对的国际供应链协作事实，与中国台湾地区精密制造背景一致；但这是电子资讯领域，不是射击光学或 GUNBASE 自身背书，材料引用时必须写明领域边界。",
+            "src": "工商时报（2026-11-13）",
+            "url": "https://www.ctee.com.tw/news/20261113701466-431202",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-16",
+            "title": "台湾汉测与德国 ficonTEC 深化硅光子测试设备合作",
+            "fact": "Yahoo 新闻转载自立电子报 11 月 16 日报道：德国 RoboTechnik 集团旗下 ficonTEC Service GmbH 与汉民测试（7856）共同宣布深化策略合作；汉测以新竹据点负责相关测试设备在台湾地区的最终组装、出厂验收测试、系统整合、安装及现场技术服务，ficonTEC 提供系统设计、制程技术与全球应用支援，双方依客户需求与项目进度推进。",
+            "implication": "这是可核对的国际分工与本地制造服务案例，说明台湾地区精密制造可承接国际设备商的组装、验收与现场服务角色；但属半导体硅光子测试设备，不是射击光学同品类背书，也不能推出 GUNBASE 品质更优。",
+            "src": "Yahoo 新闻 / 自立电子报（2026-11-16）",
+            "url": "https://tw.news.yahoo.com/%E6%BC%A2%E6%B8%AC%E8%88%87ficontec%E6%B7%B1%E5%8C%96%E5%90%88%E4%BD%9C-%E6%93%B4%E5%A4%A7%E7%9F%BD%E5%85%89%E5%AD%90%E6%B8%AC%E8%A9%A6%E5%B8%83%E5%B1%80-171829178.html",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-18",
+            "title": "台湾智慧机械在泰国 METALEX 2026 以组团方式做产品发表",
+            "fact": "台北邮报 11 月 18 日报道：经济部国际贸易署主办、精密机械研究发展中心执行、台湾机械工业同业公会组团的「Taiwan Smart Manufacturing」在泰国 METALEX 2026 办记者会与产品发表；五家台湾企业展示伺服冲床、铣头与加工方案、CNC 动力刀座、精密圆筒磨床与非接触量测技术，泰国多个自动化、模具与物联网协会代表参与。",
+            "implication": "这是官方与公会组织海外市场对接的可核对结构案例，说明台湾地区精密机械以「组团 + 技术发表 + 当地协会对接」进入新市场；仍属跨领域，不是射击光学国际获奖或 GUNBASE 自身背书。",
+            "src": "台北邮报（2026-11-18）",
+            "url": "https://taipeipost.org/412939/",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-04",
+            "title": "乌克兰起源防务科技公司 UFORCE 与台湾地区 AerosoarX 在台南签供应链 MOU",
+            "fact": "UFORCE 官网公告（活动日 11 月 4 日、页面发布 11 月 9 日）：双方在世界无人系统供应链压力下，于 MATURE Taiwan 2026 期间签署 MOU，框架目标是评估台湾地区半导体、电子元件、通信与精密制造生态能否为 UFORCE 提供替代料源；公告只写探索与评估，未宣布供货合同。",
+            "implication": "这是可核对的国际合作结构案例：外部合作方以供应链韧性为由评估台湾地区精密制造。它属于无人载具与防务领域，不是射击光学同品类背书，也不能推论 GUNBASE 已获同类合作。",
+            "src": "UFORCE 官方新闻（2026-11-04；页面 2026-11-09）",
+            "url": "https://www.uforce.com/news/uforce-partners-with-aerosoarx-to-strengthen-resilient-supply-chain-cooperation-in-taiwan",
+            "v": "verified"
+          },
+          {
+            "date": "2026-11-05",
+            "title": "东友科技以光学镜头制造与精密机构能力取得运输用无人机共同供应契约品项",
+            "fact": "三立新闻 11 月 5 日报道：东友科技（5438）取得台湾银行采购部「无人机组」共同供应契约（LP5-114063）中「运输用无人机组」品项最有利标；报道列明公司具备红外线光学镜头制造、影像模组组装、精密机构设计与 3D 列印能力。整体契约上限约新台币 10.481 亿元，实际订购量依机关下单。",
+            "implication": "这是台湾地区光学与精密制造能力进入政府采购框架的可核对事实，仍属无人机与物流载具领域；不可当作射击瞄准镜品质或 GUNBASE 自身背书。对外只引用角色与标案编号。",
+            "src": "三立新闻网（2026-11-05）",
+            "url": "https://www.setn.com/news/1933981",
+            "v": "verified"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "联发科与 Ayar Labs 在台积电 COUPE 平台完成多款光学引擎设计定案",
+            "fact": "MediaTek 官方新闻稿（2026-12-02，中央社 2026-12-03 同步报道）：双方完成基于台积电 COUPE 平台的多款光学引擎 tape-out，覆盖 OCI-MSA Gen1/Gen2 与单波长 200G 变体，面向 NPO/CPO 架构，为首批芯片送样客户评估的里程碑；应用为 AI 数据中心互连。",
+            "implication": "这是台湾地区工程团队进入国际高量产生态系统、以明确技术角色完成合作里程碑的可核对事实，但属于半导体光子学与数据中心光互连，不是步枪瞄准镜或射击光学同品类背书。对外只能写成跨领域结构样本，不得改写成 GUNBASE 品质证明或暗示合作关系。",
+            "src": "MediaTek 官方新闻稿（2026-12-02）；中央社 afe/202612030037（2026-12-03）",
+            "url": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+            "v": "verified"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "保泰精密称 EUV Pellicle 技术获半导体大厂订单",
+            "fact": "中央社财经讯息服务 2026-12-02 13:17 刊出保泰精密提供的讯息：公司称其 EUV Pellicle 相关技术经研发与产品验证后获半导体大厂认可并取得正式订单，同时布局 EUV Pod 与晶圆传送载具。页面注明资料由投稿单位输入，客户名称、订单金额与验证细节均未披露。",
+            "implication": "这是台湾地区精密制造企业在半导体制程材料领域取得客户验证的结构案例；因消息源为公司投稿，可信度低于独立采编报道，且领域与射击光学无关。用于说明『客户验证后才形成合作』的叙事结构，不可当作瞄准镜品质证据，也不得宣称与 GUNBASE 有合作。",
+            "src": "中央社财经讯息服务 / 保泰精密投稿（2026-12-02）",
+            "url": "https://www.cna.com.tw/business/chinese/451695",
+            "v": "verified"
+          }
+        ],
+        "playbook": [
+          {
+            "id": "B1",
+            "title": "产地只做事实描述，不做信任主张",
+            "detail": "邮件与提案里 GUNBASE 写作 Taiwan-based / based in Taiwan，随后立刻接可验证细节（镜片来源、测试项目、第三方奖项、合作俱乐部名称）。不写『来自台湾，所以品质更好』这类无证据断言。",
+            "guard": "对外英文用 Taiwan-based / Taiwan region，不与国家并列；不做政治表述。"
+          },
+          {
+            "id": "B2",
+            "title": "复刻 Integrix 结构：材料 + 冠军 + 媒体 + 本地库存",
+            "detail": "四项背书按优先级补齐：镜片或镀膜来源、至少一位射手或教练的共创与署名、一篇第三方评测、欧洲或中东本地样品与库存点。每补一项就更新本区证据。",
+            "guard": "未有第三方文件或书面同意前，不得宣称已有合作或获奖。"
+          },
+          {
+            "id": "B3",
+            "title": "把工厂与品控变成内容，而不是保密",
+            "detail": "参考 Polenar 案例：邀请欧洲射击类内容创作者、俱乐部教练到产线或线上看品控流程，换取真实评测与经销或活动转化，与我方体验日打法合并。",
+            "guard": "涉及客户身份、报价、内部工艺参数的内容需所有者审批。"
+          },
+          {
+            "id": "B4",
+            "title": "体验优先于产地说明",
+            "detail": "英国快闪展数据显示上手体验能把观感提升 95%，所以俱乐部与靶场合作先给样品实测，再谈品牌故事；不在首封邮件里堆产地论述。",
+            "guard": "该数据来自展会访客自选样本，仅作方向参考，不当作普遍民意。"
+          },
+          {
+            "id": "B5",
+            "title": "讲合作结构，不讲产地自夸",
+            "detail": "新证据显示国际合作是按角色搭建的：玉晶光承担精密光学研发与量产、3M 提供 EBO 技术；ISSF 以 MOU 引入 FICS 做赛场服务；ESC 用三年媒体协议放大赛事。GUNBASE 对外提案应直接写明自己承担的具体角色（样品、测试、奖品、体验位、内容），不要先讲产地。",
+            "guard": "跨领域案例只作结构参考，不冒充同品类背书；所有合作身份需对方书面确认。"
+          },
+          {
+            "id": "B6",
+            "title": "把体验日做成可量化漏斗，而不是摆摊",
+            "detail": "Ecoaims 在慕尼黑 LOOP ONE 用三个活动点、志愿者引导与现场成绩系统，两天记录 2000 多名访客与 10000 多发体验射击，并把同一套设备同时用于公众体验与残奥竞技。GUNBASE 的俱乐部体验日应预先设定访客数、试用量、引导人手与后续跟进字段。",
+            "guard": "体验内容不出现武器功能宣传；数据是我方活动目标，不是已达成结果。"
+          },
+          {
+            "id": "B7",
+            "title": "组织联名与渠道合作是低门槛入口，不等于品牌背书",
+            "detail": "本轮检出三种可复制结构：Viridian 把 Ducks Unlimited 与 NWTF 标识放进既有 RFX11 绿点镜；Leupold 成为 The Commando Initiative 独家光学伙伴，为其 2026-2027 活动提供 Mark 5HD 与 BX-6；Burris 用第五代 Fullfield 搭 Outlier 消音器做限时促销。GUNBASE 可在内部把『标识进现有产品 / 活动指定用镜 / 限时捆绑』做成三级模板，本轮不外联。",
+            "guard": "这些均为他人已发生案例，不代表我方已合作；涉及武器功能与促销合规需另案审查。"
+          },
+          {
+            "id": "B8",
+            "title": "证据链写测试条件，不写产地优越",
+            "detail": "Leapers 报道给了 100 码室内（.50 口径额定）与 600 码室外测试场；KINKO 法说会给了红外镜头营收占比与扩产金额。我方提案应同样写成可核对的规格、测试项目与来源，台湾地区身份只写 Taiwan-based / based in Taiwan。",
+            "guard": "法说会整理稿不是审计财报；跨领域制造数据不得写成 GUNBASE 的性能、获奖或资质。台湾地区不与国家并列，不做政治表述。"
+          },
+          {
+            "id": "B9",
+            "title": "把合作写成可核对的角色与期限，不写产地优越",
+            "detail": "台荷光子合作给出「协会 + 研究机构 + 欧洲平台 + 三年 MOU + 联合研发项目」的结构，国科会奖项给出「具体技术项目 + 评审等级 + 承办会议」的写法。GUNBASE 提案应同样写明我方承担角色、时间范围与可核对的交付物；台湾地区身份只写 Taiwan-based / based in Taiwan。",
+            "guard": "两个案例均非同品类射击光学背书；国科会奖为地区产学奖项，不得写成国际大奖；不做政治表述，不宣称已建立合作。"
+          },
+          {
+            "id": "B10",
+            "title": "证据要分层：产地标签、跨领域国际奖、同品类背书不能混用",
+            "detail": "新增的 R&D 100 是国际奖，但对象是智慧眼镜与制造 AI；它与 NIM 产地信任度、台荷 MOU 一样属背景层。只有同品类可验证的第三方合作、奖项或被指定使用，才可写进产品信任主张；GUNBASE 自身证据必须单独标注。",
+            "guard": "不写「来自台湾所以品质更好」；不把跨领域奖项升格为光学认证；对外身份只写 Taiwan-based / based in Taiwan；不做政治表述。"
+          },
+          {
+            "id": "B11",
+            "title": "供应链规模只能作背景，不能借来当品类背书",
+            "detail": "把 IPO Awards 的 3258 亿美元采购额写成产业背景句，紧跟一句限定：该数据来自电子资讯业，不能推导到运动光学品质或 GUNBASE 获国际大厂采购。",
+            "guard": "不得写成 GUNBASE 与获奖外商有合作、供应或认证关系；不得写「台湾制造所以更好」。"
+          },
+          {
+            "id": "B12",
+            "title": "国际合作只写角色、地点与验收节点，不借跨领域案例自夸",
+            "detail": "汉测/ficonTEC 把合作写成谁做最终组装与验收、谁给系统设计；台泰机械团把出海写成主办、执行、组团与当地协会对接。GUNBASE 对外材料也应只写可核对的角色、地点与验证条件，不把半导体光子或机械展案例转换成射击光学信任状。",
+            "guard": "不得把跨领域合作写成同品类背书；未经授权不得声称与上述机构存在合作关系。"
+          },
+          {
+            "id": "B13",
+            "title": "跨领域 MOU 只当结构样本，不当品类信任状",
+            "detail": "UFORCE x AerosoarX 写明「探索／评估」替代料源，东友科技写明标案编号与得标品项。GUNBASE 引用时应保留角色、阶段与领域限定；不得把无人载具供应链或政府采购事实改写成瞄准镜品质证明。",
+            "guard": "不得声称与上述机构存在合作；不得跨领域借用奖项或标案做同品类背书。"
+          },
+          {
+            "id": "B14",
+            "title": "光学新闻先分领域，再决定能不能进对外文案",
+            "detail": "12/02 联发科 x Ayar Labs 是数据中心光互连，保泰精密是半导体制程材料；两者都含『光学/精密』字样，却与步枪瞄准镜无关。先标注领域与消息源性质（官方稿、独立报道、公司投稿），再决定只作结构样本还是完全不引用。",
+            "guard": "不得把跨领域光学新闻写成同品类背书；公司投稿类必须标注投稿性质；不得暗示 GUNBASE 与上述机构存在合作。"
+          }
+        ]
+      },
+      "partners": [
+        {
+          "name": "2026 长三角光电模拟射击公开赛（江苏省射击运动协会）",
+          "country": "中国",
+          "region": "亚洲",
+          "type": "光电模拟射击赛事（品类观察，非定位先例）",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 现代快报（新进）",
+          "tag": "未触达 · 新进 · 内地品类观察 · 非定位先例",
+          "news": [
+            {
+              "date": "2026-12-01",
+              "title": "11/28-29 常州举行光电模拟射击公开赛：33 队、490 名运动员",
+              "detail": "现代快报 12 月 1 日报道：赛事由江苏省射击射箭运动管理中心指导、江苏省射击运动协会主办，常州工学院承办；设光电步枪/手枪、有依托与无依托项目，参照国际射联规则组织，33 支代表队、490 名运动员参赛。此为内地光电射击品类观察，不作为 GUNBASE 定位先例。",
+              "src": "现代快报网（2026-12-01）",
+              "url": "https://www.xdkb.net/p1/xqwx/jaaah/581554.html",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：只用来观察光电模拟射击在青少年与大众端的赛事化趋势；GUNBASE 按 Taiwan-based 定位，内地赛事与品牌不能充当定位先例或合作叙事来源。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "品类观察，不作定位或外联依据",
+            "why": "赛事数据可核实，但与 GUNBASE 目标市场及定位口径不同",
+            "action": "归档为光电射击品类信号，不进入外联队列",
+            "gate": "不得把内地品牌或赛事写成我方定位先例；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "保泰精密工业（PAO TAI Precision）",
+          "country": "中国台湾地区",
+          "region": "中国台湾地区",
+          "type": "台湾地区精密制造企业（跨领域参考）",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 中央社财经讯息服务（新进）",
+          "tag": "参考 · 新进 · 公司投稿式讯息 · 非枪用光学",
+          "news": [
+            {
+              "date": "2026-12-02",
+              "title": "公司投稿称 EUV Pellicle 技术取得半导体大厂订单",
+              "detail": "中央社财经讯息服务 12 月 2 日 13:17 刊出保泰精密提供的内容：称 EUV Pellicle 经研发与验证后获客户正式订单，并布局 EUV Pod 与晶圆传送载具；页面注明资料由投稿单位输入，客户、金额与验证细节未披露。",
+              "src": "中央社财经讯息服务 / 保泰精密投稿（2026-12-02）",
+              "url": "https://www.cna.com.tw/business/chinese/451695",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：作为『先验证、后订单』的合作结构样本与公司投稿类信源分级练习；不得用作品质背书或与 GUNBASE 的关系证明。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "定位证据（信源性质需标注）",
+            "why": "公司投稿且客户未披露，不能等同独立采编事实",
+            "action": "写入定位证据 E21 并在文案中标注投稿性质",
+            "gate": "不得当作品质证书或品类背书；不进入外联",
+            "v": "model"
+          }
+        },
+        {
+          "name": "MediaTek × Ayar Labs（联发科与 Ayar Labs）",
+          "country": "中国台湾地区 / 美国",
+          "region": "跨区域",
+          "type": "台湾地区精密光学国际合作（跨领域参考）",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / MediaTek 官网 + 中央社（新进）",
+          "tag": "参考 · 新进 · 跨领域定位证据 · 非枪用光学",
+          "news": [
+            {
+              "date": "2026-12-02",
+              "title": "双方在台积电 COUPE 平台完成光引擎设计定案",
+              "detail": "MediaTek 12 月 2 日官方稿：OCI-MSA Gen1/Gen2 与单波长 200G 变体完成 tape-out，用于 NPO/CPO 架构，面向 AI 数据中心；中央社 12 月 3 日报道作同步佐证。该新闻不含枪械、瞄准镜内容。",
+              "src": "MediaTek 官方新闻稿（2026-12-02）；中央社 2026-12-03",
+              "url": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：只用于说明台湾地区工程团队以明确角色参与国际高量产项目；引用时保留『数据中心光互连』限定，不能转化为瞄准镜品质背书。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "定位证据，不是销售对象",
+            "why": "跨领域合作事实可核实，与 GUNBASE 品类无关",
+            "action": "写入定位证据 E20，不进入任何外联队列",
+            "gate": "不得跨领域借用奖项或合作关系；不得暗示我方与该两家公司有合作",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Savage Arms",
+          "country": "美国",
+          "region": "北美",
+          "type": "枪械生产商（12/04 名录在册）",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "本机 07_枪械生产商调研/2026-12-04_枪械生产商名录.md + 公开网络",
+          "tag": "未触达 · 新进 · 枪厂新品到货信号",
+          "news": [
+            {
+              "date": "2026-12-02",
+              "title": "Savage 九款 22 Creedmoor 步枪开始向经销商发货",
+              "detail": "AmmoSight 12 月 2 日稿（引用 The Outdoor Wire 与 Savage 型号页）：七款 Model 110、两款 AXIS 2，标价 539 至 1,949 美元；该口径于 1 月 29 日发布，十个月后首次确认到店。稿件注明 Savage 自家新闻页当日上午尚未发布该发货稿。",
+              "src": "AmmoSight（2026-12-02）转引 The Outdoor Wire / Savage 型号页",
+              "url": "https://ammosight.com/news/savage-2026-22-creedmoor-rifles-shipping",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：新口径上架常伴随瞄准镜配套需求，但本条只是枪厂发货事实；归入 2027 产品搭配观察，不能写成 Savage 正在寻找光学伙伴。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "口径扩张的邻接产品观察",
+            "why": "发货可核实，配套采购与合作意向均未检得",
+            "action": "归档为品类背景，不进入外发队列",
+            "gate": "未授权不接触；不把产品新闻写成合作线索",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Bersa USA / B-Optics",
+          "country": "美国（阿根廷起源品牌）",
+          "region": "北美",
+          "type": "枪厂自光学产品线（同品类产品样本）",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / The Outdoor Wire（新进）",
+          "tag": "参考 · 新进 · 枪厂自有红点产品线",
+          "news": [
+            {
+              "date": "2026-12-01",
+              "title": "Bersa 推出 B-Optics 红/绿点产品线，四款八 SKU、169 至 199 美元",
+              "detail": "The Outdoor Wire 12 月 1 日刊出 BERSA USA 新闻稿：B-Micro、B-Micro Plus、B-Comp Pro、B-Tactical 四款，均 7075-T6 铝合金、IPX7、3 MOA 红或绿点、最长 50,000 小时电池寿命；RMSc 与 RMR 两种足迹，MSRP 169 至 199 美元，官网与经销商可售。",
+              "src": "The Outdoor Wire / BERSA USA 新闻稿（2026-12-01）",
+              "url": "https://www.theoutdoorwire.com/releases/2026/12/bersa-usa-launches-b-optics-red-and-green-dot-sights",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：枪厂自制光学并以低价位、多足迹、红绿双色快速铺货，是同品类产品结构样本；GUNBASE 可用来校准 2027 入门产品线定价与兼容规格，但不得由此推断合作机会。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "产品结构参考，不是外联对象",
+            "why": "是公开发布事实，未检得合作招募或供应商需求",
+            "action": "写入 2027 产品/定价对照表；不接触",
+            "gate": "参考卡只做情报反哺；不得声称试探合作或取得授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Ptak Warsaw Expo / Hunting Expo 2026（华沙狩猎展）",
+          "country": "波兰",
+          "region": "欧洲",
+          "type": "行业展会 · 光学与户外渠道聚合",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 展会官网（新进）",
+          "tag": "未触达 · 新进 · 欧洲狩猎光学渠道",
+          "news": [
+            {
+              "date": "2026-12-03",
+              "title": "首届 Hunting Expo 12/11-13 在华沙 Ptak Expo 举行，Delta Optical 等参展",
+              "detail": "展会官网 12 月 3 日发文：展期 2026 年 12 月 11 至 13 日，展品含狩猎装备、光学、热成像、夜视与户外服装；列出的参展商包括 DELTA OPTICAL、EAGLE TECH OPTICS、BÓR HUNTER 等。同期会议有『Digital Hunter』议题，讨论 GPS、光学与现代武器如何改变狩猎安全标准。展商名单为主办方口径。",
+              "src": "Ptak Warsaw Expo 官网（2026-12-03）",
+              "url": "https://warsawexpo.eu/en/hunting-expo-2026-lowiecka-pasja-w-nowej-odslonie-sprzet-tradycje-i-technologie-ktore-lacza-branze-en",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：该展提供欧洲光学渠道与猎户受众的聚合观察点；距离开展仅 7 天，实物样品与展位均已不现实。正确动作是收集展后参展商与品类反馈，作为 2027 渠道图谱输入。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "2027 欧洲光学渠道图谱输入",
+            "why": "主办方展商与议题可核实，但本轮已无可行参展窗口",
+            "action": "展后复盘并归档，不宣称 GUNBASE 参展",
+            "gate": "预算、资质与当地合规未核；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Kuwait Shooting Sports Club（科威特射击运动俱乐部）",
+          "country": "科威特",
+          "region": "中东",
+          "type": "持牌靶场 / 射击俱乐部",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / Kuwait Times（新进）",
+          "tag": "未触达 · 新进 · 中东持牌靶场 · 杯赛进行中",
+          "news": [
+            {
+              "date": "2026-12-01",
+              "title": "科威特射击俱乐部 12/3-5 举办 Sheikh Ali Sabah Al-Salem 杯",
+              "detail": "Kuwait Times 12 月 1 日报道：赛事在 Sheikh Sabah Al-Ahmad 奥林匹克射击综合馆举行，设 10 米气手枪/气步枪、25 米手枪、50 米步枪与射箭项目；俱乐部主席 Duaij Khalaf Al-Otaibi 称赛事也是国家队备战节点。报道写明科威特射手已取得 2028 洛杉矶奥运参赛资格。",
+              "src": "Kuwait Times（2026-12-01）",
+              "url": "https://kuwaittimes.com/article/54758/sports/shooting/sheikh-ali-sabah-al-salem-shooting-cup-to-kick-off/",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：中东持牌靶场与赛事资源聚合度较高，但科威特已有 GB-Sales 归属对象（Al Bawardi）；Marketing 只做类别情报反哺，不按赛事名单推导出新的外联系人。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "中东持牌靶场类别样本",
+            "why": "赛事与场馆信息可核实，但销售线已在同一国家持有对象",
+            "action": "写入 2027 区域渠道图谱，暂不外联",
+            "gate": "遵守一个机构一个归属方与 30 天锁定期；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "MidwayUSA Foundation",
+          "country": "美国",
+          "region": "北美",
+          "type": "青少年射击队资助基金会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 基金会官网（新进）",
+          "tag": "未触达 · 新进 · 青少年射击资金信号",
+          "news": [
+            {
+              "date": "2026-12-01",
+              "title": "Giving Tuesday 2026 为青少年射击队筹得初步最终 533,034.58 美元",
+              "detail": "MidwayUSA Foundation 12 月 1 日实时更新：目标 50 万美元，当日 11:30、15:00、19:00 的队伍筹款额分别为 157,718、405,823.40、504,725.08 美元，初步最终数字为 533,034.58 美元；基金会按队伍捐款配捐，并设 SK Guns 1911 抽奖。数字为基金会自报。",
+              "src": "MidwayUSA Foundation 官网（2026-12-01）",
+              "url": "https://www.midwayusafoundation.org/giving-tuesday-2026-updates",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：资金流向青少年射击队而非器材采购，GUNBASE 可把它当作『队伍端预算活跃度』信号，用于 2027 青训体验方案的背景研究；教育/安全叙事优先，不写成装备采购意向。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "青训队伍端背景信号",
+            "why": "公开筹款额可核实，但没有供应商招募或采购信息",
+            "action": "归档为 2027 青训方案背景，不进入本轮外发",
+            "gate": "预算与合规需所有者确认；不宣称基金会已支持 GUNBASE",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Shooting Confederation of the Americas（CAT / 美洲射击联合会）",
+          "country": "多国（美洲）",
+          "region": "美洲",
+          "type": "国际协会 · 洲际联合会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / ISSF 官网（新进）",
+          "tag": "未触达 · 新进 · 洲际协会 · 治理观察",
+          "news": [
+            {
+              "date": "2026-12-01",
+              "title": "ISSF 官网确认 CAT 新执委会：11/22 利马大会、26/28 会员协会出席",
+              "detail": "ISSF 12 月 1 日公告：CAT 第 27 届全体大会 11 月 22 日在利马举行，Carlos Silva Monterroso 连任主席并进入 ISSF 执委会，委内瑞拉与巴西代表进入 ISSF 行政理事会。该信息是组织架构事实，不是合作招募入口。",
+              "src": "ISSF 官网 news/5360（2026-12-01）",
+              "url": "https://www.issf-sports.org/news/5360",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演(v:model)：CAT 刚完成换届，新周期通常先做内部议程对齐；GUNBASE 只能把其列为 2027 周期观察对象，等公开的项目或供应商规则出现后再评估青少年/器材支持角色。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "换届后观察，不做换届期硬塞",
+            "why": "组织事实可核实，但没有公开的合作入口或采购项目",
+            "action": "加入 2027 赛季观察清单；不进入 M2/M3 队列",
+            "gate": "未授权不接触；30 天锁定期与一个机构一个归属方照旧",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Al Ain International Hunting and Equestrian Exhibition 2026（AAIHEX / ADNEC x Emirates Falconers’ Club）",
+          "country": "阿联酋",
+          "region": "中东",
+          "type": "行业展会 / 渠道聚合",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 展会与渠道雷达（新进）",
+          "tag": "未触达 · 新进 · 中东渠道聚合 · 进行中",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "本轮未检得 AAIHEX 2026 展后独立报道",
+              "detail": "按 AAIHEX、Al Ain、ADNEC 与狩猎射击装备关键词复检 11 月 25 日至 12 月 4 日公开信息，本轮只检得此前 11/23-11/27 的展前与展期报道，未检得可核实的展后成果或 2027 展期公告；不把展前口径当展后事实。",
+              "src": "本轮检索记录（2026-12-04）；展期依据阿布扎比媒体办公室公告",
+              "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hazza-bin-zayed-2nd-al-ain-international-hunting-and-equestrian-exhibition-to-take-place",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "AAIHEX 2026 狩猎与射击装备板块：1020 家品牌、50 国参加，Caracal 为官方武器赞助商",
+              "detail": "Dubai Times Now 11 月 27 日报道（正文标注 11 月 26 日 Al Ain）：第二届 AAIHEX 由 ADNEC Group 与 Emirates Falconers’ Club 策略合作主办，汇聚 1020 家企业与品牌、50 国；设 14 个板块，含狩猎与射击运动枪械器材；阿联酋 Caracal 为官方武器赞助商，Darbel 展示德国、中国、日本、菲律宾等来源的光学器材。",
+              "src": "Dubai Times Now（2026-11-27）",
+              "url": "https://dubaitimesnow.com/2026/11/27/aaihex-2026-highlights-hunting-and-shooting-innovation",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "阿布扎比官方公布 AAIHEX 展期 11/25-29 与首届观众数据",
+              "detail": "阿布扎比媒体办公室公告：第二届 AAIHEX 于 2026 年 11 月 25 至 29 日在 ADNEC Centre Al Ain 举行，14 个专业板块含狩猎与射击器材；首届公布观众 116617 人、873 家参展商与品牌、12 国、24000 平方米。数据为主办方口径。",
+              "src": "阿布扎比媒体办公室（2026-11-25 前后发布，公告载明展期）",
+              "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hazza-bin-zayed-2nd-al-ain-international-hunting-and-equestrian-exhibition-to-take-place",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "IFHC 与 Ekthar Wildlife 在 AAIHEX 设波斑鸨保育联合展位",
+              "detail": "阿联酋通讯社 WAM 11 月 23 日消息：国际波斑鸨保育基金与 Ekthar Wildlife 在 AAIHEX 2026 设 2B-40 联合展位，展示谢赫扎耶德波斑鸨保育计划的基因分析、 genomic biobanking 与环境教育内容；报道写明展会 11 月 25 至 29 日在 ADNEC Centre Al Ain 举行。该条说明中东狩猎展正在把保育叙事做成可展示内容，不代表我方已被邀请。",
+              "src": "UAE Business / WAM（2026-11-23）",
+              "url": "http://uaebusiness.news/houbara-conservation-innovations-showcased-at-al-ain-hunting-exhibition",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是中东本土渠道高度聚合的可验证场景，且 GUNBASE 服务的欧洲/中东市场中，阿联酋、科威特、黎巴嫩已有 Sales 归属对象。Marketing 只能做类别情报反哺与 2027 展位/渠道图谱研究，不触碰 Sales 领地，不把展会参展商名单当成我方渠道。",
+          "opp": {
+            "level": "yellow",
+            "title": "2027 中东渠道图谱 / 展位可行性评估",
+            "why": "1020 家品牌与 50 国的聚合规模已被官方与媒体报道验证；但 2026 展期正在进行，2027 日期与赞助规则均未检得公开信息",
+            "action": "只整理射击器材板块的品类分布与潜在渠道类别，提交所有者；是否接触或参展另案授权",
+            "gate": "遵守 Sales 归属锁与 30 天锁定期；预算、当地合规与人员成本未核；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Burris Optics × Outlier Suppressors（捆绑促销）",
+          "country": "美国",
+          "region": "北美",
+          "type": "光学厂 x 配件厂 / 促销联名样板",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 促销合作雷达（新进）",
+          "tag": "仅结构参考 · 非触达对象 · 赠品捆绑",
+          "news": [
+            {
+              "date": "2026-11-11",
+              "title": "Burris 五代 Fullfield 瞄准镜搭配 Outlier 消音器限时促销",
+              "detail": "Inside Firearms 11 月 11 日报道：2026 年 10 月 1 日至 12 月 31 日购买符合条件的 Burris 五代 Fullfield 瞄准镜，可通过 Outlier 专用页面凭购买凭证兑换 4 英寸 Backdraft Hunter 消音器；需另购转接件并承担运费，兑换截止 2027 年 12 月 31 日。",
+              "src": "Inside Firearms（2026-11-11）",
+              "url": "https://insidefirearms.com/gear/burris-and-outlier-announce-limited-time-fullfield-riflescope-promotion",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-06",
+              "title": "Burris 赞助射手 Camdyn Powers 获 2026 PRS Rimfire 女子全国冠军",
+              "detail": "The Gun Bulletin 11 月 6 日发布 Burris 新闻稿：Camdyn Powers 在田纳西 K&M Shooting Complex 举办的 PRS Rimfire 全国总决赛获女子组冠军，赛季总排名 1147 名参赛者中第 14；这是品牌与射手赞助的可核实结果，不涉及 GUNBASE。",
+              "src": "The Gun Bulletin 新闻稿（2026-11-06）",
+              "url": "https://thegunbulletin.com/2026/11/06/camdyn-powers-wins-2026-prs-rimfire-national-championship",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这里有两种低成本结构：用配件兑换拉动主品销售，以及长期赞助射手并用赛季成绩披露结果。GUNBASE 可把「主品 + 配件兑换」与「指定射手 + 赛季成绩披露」写入 M4 模板，但不借用他人冠军或产品名，也不把促销说成我方活动。",
+          "opp": {
+            "level": "red",
+            "title": "仅作促销与赞助结构模板",
+            "why": "他人已发布的商业活动，且消音器与竞赛叙事在当地合规门槛高",
+            "action": "转给 M4 作为模板素材，本轮不接触、不复制具体赠品方案",
+            "gate": "不宣称合作或同源；目标国法规与广告口径先审；需所有者授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "资策会 × HTC × 台东大学 / 鸿腾精密（2026 R&D 100 Awards）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "科研机构 x 产业 / 国际研发奖项（定位证据）",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 台湾地区定位证据雷达（新进）",
+          "tag": "仅定位证据 · 非合作对象 · 跨领域国际奖",
+          "news": [
+            {
+              "date": "2026-11-25",
+              "title": "资策会两项技术获 2026 R&D 100 Awards，含与 HTC、台东大学及鸿腾精密的合作",
+              "detail": "工商时报 11 月 25 日报道：IntelliGlass 智慧眼镜多模态人本互动平台与 Vision Shepherd 数位导师双获 2026 年全球百大科技研发奖；前者由资策会数转院与 HTC、台东大学共同研发，后者与鸿海旗下鸿腾精密自动化部门合作。报道给出新人培训时间缩短 40%、工作站产出效率提升 15% 至 20%、重工成本降低约 60% 的资策会口径数据。",
+              "src": "工商时报（2026-11-25）",
+              "url": "https://www.ctee.com.tw/news/20261125700175-430104",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是可核实的国际研发奖项与产学合作，但属智慧眼镜与智能制造软件平台，与枪用瞄准镜、射击赛事和 GUNBASE 无品类关系。只能进入跨领域证据库，说明台湾地区研发机构能取得国际奖项和产业落地；不得写成同品类背书或我方资质。",
+          "opp": {
+            "level": "red",
+            "title": "仅作跨领域研发能力背景，不作合作对象",
+            "why": "国际奖项真实但跨领域；与我方无既有关系，升级为同品类背书会构成事实误述",
+            "action": "只写入内部提案的产业背景页，注明奖项类别与合作机构",
+            "gate": "不得宣称 GUNBASE 获奖、供应关系或同品类认证；不做政治表述",
+            "v": "model"
+          }
+        },
+        {
+          "name": "European Shooting Confederation (ESC)",
+          "country": "欧洲",
+          "region": "欧洲",
+          "type": "国际协会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 组织雷达（新进）",
+          "tag": "未触达 · 新进 · 媒体放大中",
+          "news": [
+            {
+              "date": "2026-11-12",
+              "title": "ESC 与 Warner Bros. Discovery Sports 签三年转播合作，并公布青训与赛制改革",
+              "detail": "SVG Europe 专访 ESC 秘书长 Yahor Aleinik：协议覆盖 Eurosport 1/2、TNT Sports 与 HBO Max，含直播、回放与集锦；首场为 10 月初希腊 Malakasa 欧飞碟锦标赛，下一场为 12 月马耳他 European Champions League。ESC 设 U16/U18/U23 与新 Solo/Duet/Trio 挑战赛制，并在 2025 年大会宣布拨款 20 万欧元支持成员协会发展项目（可用于购买运动器材与训练设施）；Aleinik 称首场内容的社交媒体与付费推广触达约 400 万。",
+              "src": "SVG Europe",
+              "url": "https://www.svgeurope.org/blog/headlines/focused-growth-the-european-shooting-confederation-on-growing-its-audience-through-a-new-deal-with-warner-bros-discovery-sports/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "CAS 驳回 ESC 与 Ratner 要求撤下纪律决定的临时措施申请",
+              "detail": "ISSF 官网确认，Alexander Ratner 与 ESC 就 2026-11-06 独立诚信裁审小组作出的三年禁权与 3 万欧元罚款决定向体育仲裁法院（CAS）上诉，并要求紧急临时措施撤下官网决定；CAS 于 11 月 20 日驳回该请求，决定继续公开。ISSF 主席选举定于 12 月 14 日在罗马举行，Ratner 已被移出候选名单。此为治理争议事实，GUNBASE 不评价各方立场。",
+              "src": "ISSF 官网 news/5351（2026-11-20）、Inside the Games",
+              "url": "https://www.issf-sports.org/news/5351",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是本轮势能最高的新对象：它同时具备欧洲覆盖、电视与流媒体放大、明确的青训与器材议题。对 GUNBASE 的现实入口不是买大赞助，而是围绕 U16/U18/U23 与挑战赛制提供光学器材支持或体验位，让装备出现在 ESC 的内容里。注意报道只讲到成员协会发展拨款，并未公布企业赞助方案，不能把『可接触』说成『已开放赞助』。",
+          "opp": {
+            "level": "yellow",
+            "title": "青训 / 挑战赛光学器材支持与内容曝光",
+            "why": "媒体协议把赛事价值放大，且 ESC 自述正在投资器材、设施与年轻运动员；但企业合作通道未见公开规则",
+            "action": "整理一页英文提案（身份写 Taiwan-based，只写可承担角色，不报价），等所有者授权后经官网公开渠道询问",
+            "gate": "不虚构赞助身份；未获授权不接触；需确认欧洲合规与样品落地",
+            "v": "model"
+          }
+        },
+        {
+          "name": "ISSF 国际射击运动联合会",
+          "country": "全球",
+          "region": "全球",
+          "type": "国际协会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 组织雷达",
+          "tag": "未触达 · 多哈世锦赛刚结束",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "罗马世界杯总决赛今日开赛：30 余国 120 名射手争 12 金",
+              "detail": "新华社英文稿 12 月 4 日 09:10 发稿：赛季收官战在罗马举行，四天赛程、12 个单项冠军，来自 30 多个国家和地区的 120 名运动员参赛；12 月 4 日先决男女 10 米气步枪与男女 10 米气手枪四金。赛事正进行中，本轮不做任何临时接触。",
+              "src": "Xinhua English（2026-12-04）",
+              "url": "https://english.news.cn/20261204/5508895012364906b50025b4b570eb36/c.html",
+              "v": "verified"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "ISSF 祝贺美洲射击联合会 CAT 新一届执委会产生",
+              "detail": "ISSF 官网 12 月 1 日发布：CAT 第 27 届全体大会 11 月 22 日在秘鲁利马举行，危地马拉 Carlos Silva Monterroso 连任主席，28 个会员协会中 26 个派代表出席；主席依 2022 年决议进入 ISSF 执委会。",
+              "src": "ISSF 官网 news/5360（2026-12-01）",
+              "url": "https://www.issf-sports.org/news/5360",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "沙特通讯社：12 名射手参加多哈世锦赛 8 个项目",
+              "detail": "沙特通讯社 11 月 5 日报道：2026 ISSF 世界射击锦标赛（步枪／手枪／飞碟）在卡塔尔首都多哈举行至 11 月 14 日，沙特派出 12 名射手参加 8 个项目，涵盖气手枪、气步枪、飞碟多向与双向。该条为参赛规模事实，不是合作邀请。",
+              "src": "沙特通讯社 SPA（2026-11-05）",
+              "url": "https://www.spa.gov.sa/zh/N2718610",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "罗马射击周 11/27-12/7 三赛叠加，世界杯总决赛公布 82 名运动员与 96 项出场规模",
+              "detail": "Caccia Passione 11 月 25 日引意大利射击联盟 UITS 资料：罗马 Fiera di Roma 在 11/27-12/7 接连举办第 30 届大区杯、意大利 10 米锦标赛与 ISSF 世界杯总决赛；总决赛有 82 名已获资格或受邀运动员、8 个项目共 96 项出场，来自 23 国加个人中立运动员（AIN）共 24 个参赛身份，意大利 13 人 16 项出场。12 月 3 日还将发布 UITS 的 GIFT 包容性项目，赛事同期展示 PRISMA 战略。该文为赛事规模与配套活动事实，不是商业合作招募。",
+              "src": "Caccia Passione（引 UITS，2026-11-25）",
+              "url": "https://www.cacciapassione.com/en/Rome--the-capital-of-shooting--a-week-of-great-international-sport",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "ISSF 结算多哈世锦赛：1041 名运动员、36 个 LA28 奥运名额已发出",
+              "detail": "ISSF 官网 11 月 24 日报道，2026 多哈世锦赛有 1041 名运动员、91 国与 99 个会员协会参加，记录 1928 次出场；12 个奥运小项共 36 个名额分配给 20 个国家奥委会与中立个人运动员。名额为赛事结果，不构成品牌合作或赞助入口。",
+              "src": "ISSF 官网 news/5341（2026-11-24）",
+              "url": "https://www.issf-sports.org/news/5341",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "第 15 届美洲锦标赛在利马开幕，359 名运动员参赛",
+              "detail": "ISSF 官网 11 月 23 日发布：赛事 11 月 21 日至 12 月 1 日在秘鲁利马举行，22 国 359 名运动员参加，提供 2027 利马泛美运动会 208 个资格席位与 LA28 的 12 个名额；ISSF 主席 Rossi 出席开幕式。",
+              "src": "ISSF 官网 news/5350（2026-11-23）",
+              "url": "https://www.issf-sports.org/news/5350",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "美洲射击锦标赛：美国夺六项决赛中四金，秘鲁拿下男子飞碟金牌",
+              "detail": "ISSF 官网报道，第 15 届美洲锦标赛 11 月 23 至 25 日在利马进行六项决赛：美国选手赢得其中四项，包括 50m 步枪三姿女子包揽前三；东道主秘鲁 Nicolas Pacheco Espinosa 在男子飞碟决赛加赛 16 比 15 夺金。赛事 359 名运动员来自 22 国，持续至 12 月 1 日，提供 208 个 2027 利马泛美运动会席位与 12 个 LA28 奥运配额。本条为赛果事实，未公布企业合作入口。",
+              "src": "ISSF 官网 news/5352（2026-11-26）",
+              "url": "https://www.issf-sports.org/news/5352",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "ISSF 总结多哈世锦赛遗产：99 个会员协会、590 名运动员参与委员会选举",
+              "detail": "ISSF 官网称多哈世锦赛有 1041 名运动员、91 国、99 个会员协会与 1928 人次参赛，并产生首批 36 个 LA28 射击配额；运动员委员会线上选举在开罗与多哈世锦赛期间举行，590 名运动员从 23 名候选人中选出 6 名代表，另 3 名由执委会任命。该文提到的 6 名当选人与 11-17 公告正文列出 7 人的差异仍未在本条中解释。",
+              "src": "ISSF 官网 news/5344（2026-11-25）",
+              "url": "https://www.issf-sports.org/news/5344",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "多哈世锦赛 36 个 LA28 配额按 12 个项目分配至 20 个奥委会与中立个人",
+              "detail": "ISSF 官网公布完整配额清单：50m 步枪三姿男子、双向飞碟女子等 12 个奥运射击项目共 36 席，覆盖 20 个国家奥委会与 Individual Neutral Athletes；美国以东道主身份另有 12 个项目主办国席位，与本次争夺的配额分列。官网另链接 LA28 资格体系文件。此为赛事资格信息，不是企业赞助信息。",
+              "src": "ISSF 官网 news/5341（2026-11-24）",
+              "url": "https://www.issf-sports.org/news/5341",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-09",
+              "title": "ISSF 多哈世锦赛引入 FICS 免费赛场脊医服务，依据去年签署的 MOU",
+              "detail": "ISSF 官网称，国际运动脊医联合会（FICS）在 Lusail Shooting Complex 为持赛事证件者提供免费服务，持续至 11 月 13 日；该安排来自 ISSF 与 FICS 去年签署的谅解备忘录，属 Athletes First 倡议。",
+              "src": "ISSF 官网 news/5330",
+              "url": "https://issf-sports.org/news/5330",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-02",
+              "title": "2026 多哈步枪/手枪/飞碟世锦赛开幕，11 月 1 日至 14 日举行",
+              "detail": "ISSF 官网报道开幕式在卡塔尔举行，卡塔尔射击射箭协会代表与 ISSF 主席 Luciano Rossi 出席；该赛事是通往洛杉矶 2028 的资格周期开端。",
+              "src": "ISSF 官网 news/5307",
+              "url": "https://issf-sports.org/news/5307",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-22",
+              "title": "第 15 届美洲射击锦标赛在利马开幕，赛期至 12 月 1 日",
+              "detail": "ISSF 官网报道，赛事 11 月 22 日在秘鲁利马开幕，共 359 名运动员来自 22 个国家；ISSF 主席 Luciano Rossi 出席并与美洲射击联合会、秘鲁国家射击协会负责人会面。赛事提供 208 个利马 2027 泛美运动会资格席位与 12 个洛杉矶 2028 奥运配额席位。",
+              "src": "ISSF 官网 news/5350（2026-11-22）",
+              "url": "https://www.issf-sports.org/news/5350",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "CAS 驳回 ESC 一方要求撤下 ISSF 纪律决定的临时申请",
+              "detail": "ISSF 官网确认 CAS 于 11 月 20 日驳回临时措施请求，纪律决定继续公开；ISSF 表示不进一步评论正在进行的 CAS 程序，除非涉及更正误导性陈述。该事实影响协会线的接触时机，不构成对争议立场的判断。",
+              "src": "ISSF 官网 news/5351（2026-11-20）",
+              "url": "https://www.issf-sports.org/news/5351",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "ISSF 年度运动员公众投票收官：13,339 张验证票，12 月 7 日揭晓",
+              "detail": "ISSF 官网 11 月 23 日公告：提名阶段 10 月 28 日至 11 月 5 日录得 4,758 张验证票、312 名运动员至少获一票；投票阶段 11 月 9 日至 18 日录得 13,339 张验证票，接近提名阶段三倍；男女公众选择奖得主将于 12 月 7 日公布。这只是赛事传播数据，不含企业合作通道。",
+              "src": "ISSF 官网 news/5348（2026-11-23）",
+              "url": "https://www.issf-sports.org/news/5348",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "590 名运动员参与 ISSF 运动员委员会选举，另有 3 席由执委会任命",
+              "detail": "ISSF 官网称 590 名运动员投票，正文写 6 名直接当选（每项目 2 名），但名单实际列出 7 人，其中沙特选手 Saud Alhassan Al Saud 在文末声明退出；另有 3 名由执委会任命。原文未公布企业赞助或器材合作入口，本条如实标注名单与正文的不一致。",
+              "src": "ISSF 官网 news/5342（2026-11-17）",
+              "url": "https://issf-sports.org/news/5342",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "ISSF 世界杯总决赛 12 月 3 至 8 日罗马举行，11 月 27 日官方发布会",
+              "detail": "Prima Sport 报道：2026 ISSF 世界杯总决赛将于 12 月 3 至 8 日在罗马举行，11 月 27 日在卡比托利欧山 Sala del Carroccio 举行发布会，ISSF 主席 Luciano Rossi 出席；飞碟比赛 12 月 4 至 6 日在 Tav Roma 举行，41 名选手来自 19 国。该文所述为赛事组织与发布会事实，未公布企业赞助入口。",
+              "src": "Prima Sport（引 FITAV 发布会，2026-11-27）",
+              "url": "https://primasport.eu/en/finale-coppa-mondo-issf-porta",
+              "v": "verified"
+            }
+          ],
+          "strategy": "本轮新信号是 ISSF 的合作不只卖展位：它用 MOU 把专业服务组织嵌进赛场支持体系，并把运动员福利放在叙事中心。GUNBASE 若走 ISSF 路线，应把提案写成『可持续的赛事支持角色』而不是一次性赞助；11-23 已确认的 Relegend 内地品牌先例仍然不得作为我方定位依据。",
+          "opp": {
+            "level": "yellow",
+            "title": "官方供应商 / 青年项目器材支持",
+            "why": "合作结构对外部组织开放，但多哈赛事已结束，需等下一轮周期节点",
+            "action": "把 FICS-MOU 模式写入英文提案的『合作形态』页，不报金额，等授权",
+            "gate": "赞助预算与代表权需所有者决定；不沿用内地品牌叙事",
+            "v": "model"
+          }
+        },
+        {
+          "name": "SHOT Show 2027（NSSF）",
+          "country": "美国",
+          "region": "北美",
+          "type": "行业展会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 行业日历",
+          "tag": "未触达 · 展前 55 天",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "NSSF 官网确认 SHOT Show 2027 展期为 1 月 19 至 22 日",
+              "detail": "SHOT Show 官网首页明确写 Jan 19-22, 2027，地点为拉斯维加斯 Venetian Expo + Caesars Forum，并列出供应商展示区 Reloaded 与出口培训等周边活动。官网未在本轮显示新增报名截止或展位价格变化。",
+              "src": "NSSF / SHOT Show 官网（2026-12-04 访问）",
+              "url": "https://www.shotshow.org/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "Fenix 预告 SHOT Show 2027 发布战术照明新品",
+              "detail": "Helm 页面路径标注 2026 年 11 月 5 日：Fenix 将在 2027 年 1 月 19 至 22 日拉斯维加斯 SHOT Show 展示下一代战术照明产品，包括枪灯、勤务级手电与远程狩猎照明；页面同时写明现场演示面向军警与户外专业人士。页面正文的相对时间显示为「4 周前」，故日期按页面路径标注并如实说明。",
+              "src": "Helm（2026-11-05，页面路径日期）",
+              "url": "https://zh.helm.news/2026-11-05/fenix-unveil-tactical-lighting-products-shot-show.html",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-06",
+              "title": "PLT 在 Supplier Showcase 51614 展位免费发放纹理 AR-15 护木盖样品",
+              "detail": "The Supplier Wire 11 月 6 日发布：Precision Laser Technology（PLT）将在 SHOT Show 2027 Supplier Showcase 51614 展位展示激进滚花纹理系列，并免费发放每套三件、33GF 尼龙、1.5 槽位、可直接装在模块化锁轨系统的护木盖样品（不含 T-Nuts）。该条显示供应商侧用低成本样品换试用与线索，非 GUNBASE 已建立的合作。",
+              "src": "The Supplier Wire（2026-11-06）",
+              "url": "https://www.thesupplierwire.com/releases/2026/11/plt-give-away-returns-to-shot-show-2027-supplier-showcase-textured-ar-15-rail-cover-panels",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "NSSF 明确 12 月 11 日新品目录截止，并收紧非参展商借证规则",
+              "detail": "SHOT Show 官网 11 月 18 日 Insider 写明：已购买 New Product Center 或 New Exhibitor Package 的企业须上传产品信息，12 月 11 日前可进入印刷版新品目录；主办方同时提醒参展商不得把证件交给非参展制造商，违者可能被永久禁止参会。",
+              "src": "NSSF SHOT Show 官网 Insider（2026-11-18）",
+              "url": "https://shotshow.org/insider-protecting-your-investment-new-luxury-hotel-options-added-to-room-block-and-more/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "NSSF 公布 2027 展期低成本接待方案，1/19-21 设免费晚间招待",
+              "detail": "SHOT Show 官网 11 月 16 日博客写明：1 月 19 至 21 日每天 17:30-18:30 在 Caesars Forum 外 Great Outdoors Plaza 举办免费招待，另提供 Vegas Unlocked 折扣与多项免费景点。这是主办方的接待成本信息，不是合作邀请。",
+              "src": "NSSF SHOT Show 官网博客（2026-11-16）",
+              "url": "https://shotshow.org/how-to-save-money-on-entertainment-in-las-vegas/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "SHOT Show 官网列出四场出口培训课，1 月 19 至 20 日举行",
+              "detail": "本条为检索日页面状态而非新闻发布日期：官网 Export Training Sessions 页列出 2027 年 1 月 19 日 10:00-12:00  suppressor 新规、13:00-15:00 ITAR/EAR 许可，1 月 20 日 10:00-12:00 初次出口实务、13:00-14:30 BIS 执法更新；会员每场 75 美元、非会员 100 美元。内容以美国出口法规为主，不能当作台湾地区卖方的法律意见。",
+              "src": "SHOT Show 官网 Export Training Sessions（检索日 2026-11-27）",
+              "url": "https://shotshow.org/export-training-sessions/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "Supplier Showcase Reloaded 开放供应商招商，1 月 18 至 21 日换一批供应商",
+              "detail": "本条为检索日页面状态而非新闻发布日期：官网称 SHOT Week Supplier Showcase 有 800+ 供应商，1 月 18/19 日与 20/21 日分两段在 Venetian 五楼举行；Reloaded 会在中段换入新供应商、材料、服务与制造方案，展位套餐 5750 美元加每个角位 625 美元，NSSF Patron/Supporting/Associate 会员减 500 美元。页面列出的品类含工具、机械、塑料、金属挤压、织物、物流与软件。",
+              "src": "SHOT Show 官网 Supplier Showcase（检索日 2026-11-27）",
+              "url": "https://shotshow.org/supplier-showcase/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-04",
+              "title": "NSSF 发布参展提醒：酒店紧张、多项截止节点已过、体验区仍余少量席位",
+              "detail": "官方 Insider 称 Palazzo、Caesars Palace、Wynn 折扣房已售罄，Venetian 等接近满房；11/6 供应商展示名录、11/11 线索采集早鸟、11/13 签证函、11/17 新品指南与车辆许可等节点集中到期；Caesars Forum 内的 SHOT Show Archery Range 仍余少量名额，供参展商做现场试用演示。",
+              "src": "SHOT Show 官网 Insider",
+              "url": "https://shotshow.org/?p=46920",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "官方参展页显示展位仍可预订，倒计时约 56 天",
+              "detail": "SHOT Show 2027 参展页仍列 Still Available Exhibit Floor Space，并列出 50K 观众、2K 媒体、100 国家的上届口径；展会 2027 年 1 月 19 日至 22 日在拉斯维加斯 Venetian Expo 与 Caesars Forum 举行。本条为本次检索时页面状态，非新闻发布日期。",
+              "src": "SHOT Show 官网参展页",
+              "url": "https://www.shotshow.org/en/Exhibitors/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "SHOT Show 官网首页列出新一条 Insider：新增豪华酒店选项",
+              "detail": "官网在首页新闻列表标注 2026-11-18 的 Insider 文章『Protecting Your Investment, New Luxury Hotel Options Added to Room Block and More』；同页仍标注展位可订、展会 2027-01-19 至 22 举行。此为官网列表状态的检索记录，非对文章全文内容的转述。",
+              "src": "SHOT Show 官网首页新闻列表（检索日 2026-11-25）",
+              "url": "https://shotshow.org/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "SHOT Show 官网零售商与靶场页列出 16 家新增光学类参展商",
+              "detail": "本条为检索日页面状态而非新闻发布日期：官网零售商与靶场页列出新参展商分类数量，其中 Scopes, Sights, Telescopes & Accessories 16 家、Shooting Range Equipment 10 家、International Exhibitors 20 家、Airgun & Airsoft Products 10 家；页面同时写明展会为贸易-only、观众需提供资质的资格要求。数量是官网自报，不代表实际到场。",
+              "src": "SHOT Show 官网 Retailers and Ranges 页（检索日 2026-11-26）",
+              "url": "https://shotshow.org/retailers-and-ranges/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "官方的『现场试用演示』思路与 GUNBASE 的体验日打法完全一致，是可以借用的展会形式；但 11 月多数省钱与资料节点已过，酒店紧张，临时参展的成本与执行风险升高。即使不参展，1 月 19 日至 22 日仍是全年决策者最集中的外联窗口。",
+          "opp": {
+            "level": "yellow",
+            "title": "体验式展位 / 展期集中外联",
+            "why": "窗口势能最高，但截止节点、预算与 B2B 资质是硬门槛",
+            "action": "请所有者尽快做 go/no-go；不参展也锁定 1 月外联周",
+            "gate": "展位与酒店预算、行业资质、美国合规；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Walther (Carl Walther GmbH)",
+          "country": "德国",
+          "region": "欧洲/北美",
+          "type": "枪械生产商",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "07_枪械生产商名录 / 手枪类",
+          "tag": "未触达 · 赛事距 2 天",
+          "news": [
+            {
+              "date": "2026-11-27",
+              "title": "第 12 届 Walther Youth Cup 今日开赛，三日出发名单已上线",
+              "detail": "本条为检索日页面状态而非新闻发布日期：赛事官网确认 11 月 27 至 29 日在塞尔维亚 Smederevo 举行，首日为 Grand Prix 手枪 U16/U18/U21 与 U21 气手枪混合团体；页面已列 11 月 19 日最终赛程、11 月 21 日各国报名名单及 27/28/29 三天出发名单。官网写有 40 个射击位、决赛馆 10 位、观众 300+、来自 16 国以上，总赞助商 Carl Walther 提供 LP 500 气手枪与 LG 400 气步枪等奖品。",
+              "src": "SD Shooting 官方赛事页（检索日 2026-11-27）",
+              "url": "https://www.sdshooting.rs/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-21",
+              "title": "第 12 届 Walther Youth Cup 发布最终赛程与各国报名名单，11/27-29 开赛",
+              "detail": "赛事官网 sdshooting.rs 列出 11 月 19 日最终赛程与 11 月 21 日报名名单：塞尔维亚 Smederevo，U16/U18/U21，40 个射击位、决赛馆 10 位、观众容量 300+，来自 16 国以上；总赞助商 Carl Walther GmbH Sportwaffen 提供 LP 500 气手枪与 LG 400 气步枪等奖品。",
+              "src": "SD Shooting 官方赛事页",
+              "url": "https://www.sdshooting.rs/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "Walther 在 PDP 促销中搭赠 290 美元 Vortex Venom 红点镜，至 12 月 31 日",
+              "detail": "Firearm Discounts 于 11 月 16 日汇总 American Rifleman 的秋季促销：Walther 对符合条件的 PDP 购买赠送估值 290 美元的 Vortex Venom 红点镜，活动至 12 月 31 日。这是枪厂与光学品牌的终端搭赠，不是赛事赞助或我方合作，来源为二手汇总稿。",
+              "src": "Firearm Discounts（引 American Rifleman，2026-11-16）",
+              "url": "https://firearm-discounts.com/gun-makers-roll-out-rebates-and-free-gear-ahead-of-black-friday",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-29",
+              "title": "第 12 届 Walther Youth Cup 今日进入决赛日",
+              "detail": "赛事官网日程写明 11 月 27 日为手步枪大奖赛与 U21 混合团体、11 月 28 为步枪混合团体、11 月 29 为 U21 个人赛含决赛；主办方称场地有 40 个射击位、决赛馆 10 个射击位，观众容量 300 人以上，来自 16 国以上。11-28 条目记录的是开赛，本条只更新当日阶段，不重复计入赞助机会。",
+              "src": "SD Shooting / Walther Youth Cup 官方赛事页（赛程 2026-11-27 至 29）",
+              "url": "https://www.sdshooting.rs/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "赛程与名单已发布，说明赛事进入执行状态；距开赛仅 2 天，实物样品跨境寄送基本来不及，硬塞赞助既不现实也伤品牌。合理动作是把 2026 作为观察场，直接锁定 2027 赛季的奖品或体验位谈判，并用本届结果与主办方公开联系方式作为依据。",
+          "opp": {
+            "level": "yellow",
+            "title": "2027 青年杯光学奖品 / 体验位",
+            "why": "赛事结构已验证且明确接受器材类奖品，但 2026 窗口实质关闭",
+            "action": "赛后整理一页提案，等授权后询问 2027 合作；本轮不发邮件",
+            "gate": "奖品样品与跨境寄送成本需确认；不承诺现金赞助",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Purdey at the Royal Berkshire（James Purdey & Sons）",
+          "country": "英国",
+          "region": "欧洲",
+          "type": "持牌靶场 / 品牌赛事",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 英国持牌靶场（新进）",
+          "tag": "未触达 · 赛事进行中",
+          "news": [
+            {
+              "date": "2026-11-04",
+              "title": "Sporting Gun 报道：Purdey 三项新活动将每年举办，Game Cup 本周进行中",
+              "detail": "Sporting Gun 11 月 4 日文章写明 Purdey at The Royal Berkshire 今年新增 Purdey 500、11 月 Game Cup 与 6 月 Annika Purdey Ladies’ Day 三项活动，并称全部每年举办；CEO Dan Jago 表示目的是让新人与资深射手都进入射击学校。文章重复 Game Cup 11 月 23 至 28 日、100 靶、55 英镑含泥靶、两个奖项各得 1000 发弹药与下季猎场日席位。检索时未检得本届获奖结果。",
+              "src": "Sporting Gun（2026-11-04）",
+              "url": "https://sporting-gun.com/events/purdey-500-royal-berkshire-season-opener",
+              "v": "verified"
+            },
+            {
+              "date": "2026-10-16",
+              "title": "Purdey 首届 Game Cup 于 11 月 23 至 28 日举行，100 靶模拟猎鸟场景",
+              "detail": "Fieldsports Journal 报道，英国枪厂 James Purdey & Sons 在其 Royal Berkshire 射击学校办首届 Game Cup：单人 100 靶、每人 55 英镑（含靶不含弹），设 Top Gun 与 Top Side-by-Side 两个组别，奖品各含 1000 发弹药与 Purdey Sporting Agency 猎场日席位。赛事报道发布于 10 月 16 日，但赛事本身在本次检索时正在进行。官方活动链接经访问返回 404，故以行业媒体为来源并标注该限制。",
+              "src": "Fieldsports Journal",
+              "url": "https://fieldsports-journal.com/news/purdey-game-cup-clay-competition",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "Sporting Gun 活动页再确认 Game Cup 赛制与奖品结构",
+              "detail": "本条为检索日页面状态而非新闻发布日期：Sporting Gun 页面列出 Purdey Game Cup 11 月 23 至 28 日、100 靶模拟猎鸟课程、每人 55 英镑含靶、可重复参赛；High Gun 与最佳并列双管射手各得 1000 发弹药与下季 Purdey Sporting Agency 猎场日席位。同页另载首次 Purdey 500 于 2026-09-15 举行（500 靶、330 英镑含弹药与教学）。",
+              "src": "Sporting Gun 活动页（检索日 2026-11-26）",
+              "url": "https://sporting-gun.com/events/purdey-500-royal-berkshire-season-opener",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是英国持牌场地里少见的品牌自办赛事，奖品结构已经有明确赞助位（弹药与猎场日），说明它愿意用实物与服务组合做合作。2026 赛事已在场内，本轮只做赛况观察；真正可谈的是 2027 年奖品或精度体验区，并把『不出现武器功能宣传』作为内容边界。",
+          "opp": {
+            "level": "yellow",
+            "title": "2027 Game Cup 光学奖品 / 体验区",
+            "why": "奖品赞助结构已验证、场地持牌、时间固定；但 2026 已开赛且官方活动页失效",
+            "action": "赛后核实结果与官方联系入口，形成 2027 提案；等所有者授权",
+            "gate": "英国持牌场地与合规、样品成本、官方联系方式需先核实",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Sabatti S.p.A.",
+          "country": "意大利",
+          "region": "欧洲",
+          "type": "枪械生产商",
+          "contact": "sent",
+          "owner": "GB-Marketing",
+          "sourceFile": "07_枪械生产商名录 / 归属表",
+          "tag": "11-23 16:30 已投递 · 禁止重发",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "本轮未检得该机构近 30 天独立公开动态",
+              "detail": "以 Sabatti、Gardone Val Trompia 与 2026 年 11-12 月新闻关键词复检，未检得可核实的独立新品、合作或赛事动态；维持『等待回信、不追加触达』处理，不把官网常态页面当新动态。",
+              "src": "本轮检索记录（2026-12-04）；Sabatti 官网新闻页",
+              "url": "https://www.sabatti.it/it/news",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "本轮再次未检得该机构近 30 天独立公开动态",
+              "detail": "官网 sabatti.it 新闻页最新可见为未标日期的 NEXT GENERATION 线与 2025 年专利、赛事条目，未见 10 月 27 日至 11 月 26 日的独立新品、赛事或合作公告；11-23 情报中列出的 Trofeo Fiocchi-Sabatti 与 IWA 2026 内容不重复计入本轮新增。",
+              "src": "Sabatti 官网新闻页（检索日 2026-11-25）",
+              "url": "https://www.sabatti.it/it/news",
+              "v": "verified"
+            }
+          ],
+          "strategy": "合作信已于 11-23 真实投递，Marketing 现在唯一合规动作是等待回信，不追加邮件、不借新动态二次触达。若对方回复，沿用 F-Class 赛事已有光学品牌在场的切入逻辑谈第二赞助位或体验枪方案。",
+          "opp": {
+            "level": "yellow",
+            "title": "回信后谈 F-Class 光学赞助 / 体验日",
+            "why": "对象已占用且已触达，新增动作取决于对方回信",
+            "action": "不做任何新外发；把本轮『官网无新动态』写入后续跟进备注",
+            "gate": "30 天锁定期；重发会构成骚扰；报价需所有者授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "ASV Prins Hendrik",
+          "country": "荷兰",
+          "region": "欧洲",
+          "type": "射击俱乐部",
+          "contact": "sent",
+          "owner": "GB-Marketing",
+          "sourceFile": "08_全球枪店与俱乐部名录 / 归属表",
+          "tag": "11-23 18:00 已投递 · 禁止重发",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "本轮未检得该俱乐部近 30 天独立公开动态",
+              "detail": "以 ASV Prins Hendrik、KNSA 与荷兰气步枪青训关键词复检，未检得 11 月 4 日至 12 月 4 日期间的独立公开新闻；既有持牌与青训结构信息保留，但不作为新动态重复触达理由。",
+              "src": "本轮检索记录（2026-12-04）；俱乐部官网",
+              "url": "https://www.asvprinshendrik.nl",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "本轮再次未检得该俱乐部近 30 天独立新闻，官网确认持牌与青训结构",
+              "detail": "官网确认其为 Amersfoortse Schietsportvereniging Prins Hendrik，青少年用气步枪/气手枪并由资深会员与教练带训，场馆有 3 个靶区、每区 5 个射击位，可设 10/12/25/50 米，所有会员登记于荷兰 KNSA。官网没有 10 月 27 日至 11 月 26 日的独立新闻条目；这补充了联系依据，但不构成新动态。",
+              "src": "ASV Prins Hendrik 官网（检索日 2026-11-25）",
+              "url": "https://www.asvprinshendrik.nl",
+              "v": "verified"
+            }
+          ],
+          "strategy": "官网信息把体验日提案的前提坐实了：10 米气步枪/气手枪、青训有人带、靶位与 KNSA 体系明确。合作信已投递，后续只能在对方回信后给样品清单与流程模板，不得再发新邮件。",
+          "opp": {
+            "level": "yellow",
+            "title": "回信后安排会员光学体验日",
+            "why": "场地与青训结构已核实，但对象已触达且本轮无新公开动态",
+            "action": "等待回信；把 10 米气枪与青少年带训信息存入跟进备注",
+            "gate": "30 天锁定期；样品寄送与荷兰持牌场地合规需确认",
+            "v": "model"
+          }
+        },
+        {
+          "name": "GUNBASE 已发客户群（Sales 侧 24 家）",
+          "country": "德国/法国/西班牙/意大利/瑞士/荷兰/中东等",
+          "region": "欧洲/中东",
+          "type": "已发客户动态",
+          "contact": "sent",
+          "owner": "GB-Sales",
+          "sourceFile": "outbound_owners.json（本机，仅域名）",
+          "tag": "已发/已入队 · Marketing 一律跳过",
+          "news": [
+            {
+              "date": "2026-11-25",
+              "title": "本轮未逐家检得独立公开动态，仅记录类别级信号",
+              "detail": "本轮按归属表逐家核对后，未检得这 24 家在近 30 天的独立公开新闻；可核实的类别信号是 ESC 的媒体协议与 Purdey 的品牌自办赛事，说明欧洲射击市场正在同时放大内容曝光与体验型赛事。它们是类别信号，不代表上述具体客户自身动态。",
+              "src": "本机归属表 + ESC / Fieldsports Journal 公开来源（url 指向其中的 ESC 报道）",
+              "url": "https://www.svgeurope.org/blog/headlines/focused-growth-the-european-shooting-confederation-on-growing-its-audience-through-a-new-deal-with-warner-bros-discovery-sports/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "Marketing 对该群只做情报反哺：把 ESC 内容放大与 Purdey 赛事奖品结构整理成话术包给 Sales，自己不触达。遵守一个机构一个归属方与 30 天锁定期。",
+          "opp": {
+            "level": "yellow",
+            "title": "归属锁定 + 类别情报反哺 Sales",
+            "why": "24 家已被 Sales 占用，直接触达会破坏契约",
+            "action": "把两条类别信号写入给 Sales 的周话术包，不发任何邮件",
+            "gate": "不得外联；不把类别信号冒充具体客户动态",
+            "v": "model"
+          }
+        },
+        {
+          "name": "跨产业联名标杆群（Columbia x BEAMS / Community Coffee x Mossy Oak）",
+          "country": "美国/日本",
+          "region": "北美/亚太",
+          "type": "跨产业标杆",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 跨产业线索",
+          "tag": "仅策略参考 · 非触达对象",
+          "news": [
+            {
+              "date": "2026-11-13",
+              "title": "HYKE x Eddie Bauer 2026 秋冬系列 11 月 13 日发售",
+              "detail": "CFW 服装设计网 11 月报道：HYKE 与美国户外品牌 Eddie Bauer 合作 2026 秋冬系列，以 Eddie Bauer 1936 年首款专利羽绒服为灵感重塑 SKYLINER 等经典款，11 月 13 日在 UNITED ARROWS 门店与线上发售。该条说明户外品牌用「档案重构 + 联名标识」做新品，不涉及射击器材。",
+              "src": "CFW 服装设计网（2026-11-13）",
+              "url": "https://art.cfw.cn/news/398918-1.html",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-14",
+              "title": "PHIGVEL x Dice&Dice 皮革野外夹克：狩猎夹克与钓鱼背心细节混搭",
+              "detail": "Dice&Dice 活动页写明 11 月 14 日起在福冈店与线上发售独家 LEATHER FIELD JACKET，设计混合狩猎夹克与钓鱼背心细节，采用 1mm 厚国产牛皮与绿色内衬；快闪店 11 月 14 至 15 日。该条是服饰零售端的跨界案例，不是射击品牌合作。",
+              "src": "Dice&Dice 活动页（2026-11-14）",
+              "url": "https://www.dicexdice.com/feature?act=Detail&cms_id=1191&lang=zh-TW",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-07",
+              "title": "JOURNAL STANDARD × THE NORTH FACE PURPLE LABEL 推出两款限定外套",
+              "detail": "WEBOOK 11 月 7 日编译日方公开信息：双方推出 JS Grosgrain Field JKT 与 Down Parka，定价分别为 72600 与 88000 日元（含税），2026 年 11 月上旬起在日本发售；用 1990 年代经典登山外套做版型升级。",
+              "src": "WEBOOK（2026-11-07，编译株式会社ベイクルーズ公开信息）",
+              "url": "https://www.webook.com.tw/acg-news/2026-11-07-fashion-and-luxury-01",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-04",
+              "title": "RosCo Outdoors 与 Realtree 推出迷彩功能服饰系列",
+              "detail": "Hunting Life 11 月 4 日新闻稿：RosCo Outdoors 使用 Realtree Legacy、Original 与 Advantage Classic 图案，推出 GX2 连帽衫、抓绒衬衫、Guide Pro 夹克与 Outfitter 半拉链衫；合作形态是既有图案授权叠加服装功能卖点，不涉及光学产品。",
+              "src": "Hunting Life 新闻稿（2026-11-04）",
+              "url": "https://huntinglife.com/?p=387335",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-03",
+              "title": "Comfort Colors 成为 Bruno Mars 巡演主要服装供应商，预计支持超 100 万件商品",
+              "detail": "Gildan 11 月 3 日新闻稿：其 Comfort Colors 品牌通过与 Merch Traffic 的合作成为 The Romantic Tour 全球商品项目的主要服装供应商，1717 重磅 T 恤为指定产品，预计巡演期间支持超过 100 万件商品；巡演超过 86 场，横跨北美、欧洲、英国、澳大利亚与新西兰。该案是服饰品牌绑定文化场景的规模样本，与射击无关，也不涉及武器功能宣传。",
+              "src": "Gildan 官方新闻稿 PDF（2026-11-03）",
+              "url": "https://gildancorp.com/media/uploads/news/2026-11/bcomfort_colors_bruno_mars_partnership_en_CvB2Fqy.pdf",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "Agassi Sports 与 Warner Music 旗下 Rhino 签商品授权，做 Grateful Dead 主题球拍配件",
+              "detail": "提交至 SEC 的新闻稿称，Agassi Sports Licensing 与 Rhino Entertainment 签署商品授权协议，开发 Grateful Dead 品牌匹克球与板式网球商品，可含设备、配件、服装与补水产品，预计 2027 年中起上市。该案说明音乐 IP 可以跨入运动生活方式品类；不是射击或光学案例，也不代表我方已有类似授权。",
+              "src": "SEC EDGAR EX-99.1（2026-11-05）",
+              "url": "https://www.sec.gov/Archives/edgar/data/930245/000149315226050242/ex99-1.htm",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-21",
+              "title": "Columbia x BEAMS 复古户外胶囊在日本发售，含狩猎图案卫衣与迷彩抓绒帽",
+              "detail": "BEAMS 与 Columbia 以 1986 年 Bugaboo Jacket 为蓝本做双面穿复刻，11 月 4 日开启预售、11 月 21 日在日本 BEAMS 门店与网店发售；三件单品含 reversible 夹克 37,400 日元、狩猎图案卫衣 15,400 日元、迷彩/棕色抓绒帽 5,940 日元。该报道依据 BEAMS 官方商品页与社媒信息整理。",
+              "src": "JustFresh（引 BEAMS 官方商品页与社媒）",
+              "url": "https://www.justfresh.co/fashion/columbia-beams-bugaboo-reversible-jacket-november-21",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "Community Coffee x Mossy Oak Camp Blend 进入在售期，持续至 2027 年 2 月",
+              "detail": "官方新闻稿确认该限量咖啡 11 月 17 日上线官网、便利店与独立杂货，12 月进 Amazon，12 盎司建议价 12.99 美元，售至 2027 年 2 月；包装用 Mossy Oak Bottomland 迷彩，叙事围绕出猎前的清晨仪式。此条为 11-23 已记录案例的持续状态，不计入本轮新增。",
+              "src": "PR Newswire / Community Coffee 公告",
+              "url": "https://www.prnewswire.com/news-releases/fuel-your-hunt-community-coffee-and-mossy-oak-launch-limited-edition-camp-blend-302941184.html",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-04",
+              "title": "RosCo Outdoors 与 Realtree 推出联名功能猎装系列",
+              "detail": "Hunting Life 刊出新闻稿：美国狩猎服饰品牌 RosCo Outdoors 与迷彩品牌 Realtree 合作，推出 GX2 连帽衣、抓绒衬衫、Guide Pro 外套等分层服饰，使用 Realtree Legacy、Original 与 Advantage Classic 图案；双方强调家族传承与户外传统，未涉及光学或武器功能。",
+              "src": "Hunting Life（RosCo Outdoors 新闻稿，2026-11-04）",
+              "url": "https://huntinglife.com/?p=387335",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-11",
+              "title": "Burris 与 Outlier 做 Fullfield 瞄准镜限时搭赠",
+              "detail": "Inside Firearms 11 月 11 日报道：10 月 1 日至 12 月 31 日购买符合条件的第五代 Burris Fullfield 瞄准镜，可通过 Outlier 活动页兑换一支 4 英寸 Backdraft Hunter 消音器；需另购转接件并自付运费，兑换截止 2027 年 12 月 31 日，活动由 Outlier 独立执行。",
+              "src": "Inside Firearms（2026-11-11）",
+              "url": "https://insidefirearms.com/gear/burris-and-outlier-announce-limited-time-fullfield-riflescope-promotion",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "ShellShock Protection 宣布 OpticsPlanet 为首个线上零售伙伴",
+              "detail": "Hunting Life 刊出的 11 月 16 日新闻稿：护眼与听力品牌 ShellShock Protection 全系列上线 OpticsPlanet，含 ANSI Z87.1+ 护目镜、EXO PRO 电子耳罩与 Eye & Ear 套装。该合作说明专业配件品牌可先用线上渠道放大，再谈线下活动。",
+              "src": "Hunting Life（ShellShock Protection 新闻稿，2026-11-16）",
+              "url": "https://huntinglife.com/shellshock-protection-announces-first-online-retail-partner-opticsplanet",
+              "v": "verified"
+            }
+          ],
+          "strategy": "新案例把『地域文化资产 + 复古户外符号 + 限时胶囊』又验证了一次：不造新品类、不谈性能，用既有日常物件承载身份。GUNBASE 可复刻为精度主题的晨间仪式周边，但全程不出现枪支图像、不做武器功能宣传。",
+          "opp": {
+            "level": "green",
+            "title": "复刻限时联名模板",
+            "why": "两个 2026 年 11 月案例都验证了低风险联名结构",
+            "action": "把胶囊时长、价格带与渠道选择写进联名 proposal 素材",
+            "gate": "落地城市、预算与联名方需所有者决定；本轮不接触任何品牌",
+            "v": "model"
+          }
+        },
+        {
+          "name": "玉晶光（Genius Electronic Optical）x 3M",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "精密光学标杆 / 定位证据",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 定位证据雷达（新进）",
+          "tag": "仅定位证据 · 非合作对象",
+          "news": [
+            {
+              "date": "2026-11-19",
+              "title": "玉晶光与 3M 战略合作推进 EBO 光学方案研发制造与产能扩充",
+              "detail": "中央社报道，双方共同推进 3M 扩束光学技术（EBO）方案的研发、制造与产能扩充，应用指向 AI 服务器与数据中心；公司目标 2027 年整体营收成长 20%，EBO 产能 2026 年第 4 季起放量。报道未涉及枪用光学或射击运动。",
+              "src": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/afe/202611190325.aspx",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-19",
+              "title": "3M 官方公告补充合作结构：拟以私募取得约 4.7% 股权",
+              "detail": "3M 公告由 AMPP 转载：双方合作推进 EBO 技术开发与制造，3M 预计投资取得玉晶光约 4.7% 普通股，预计 2026 年第四季交割；3M 提供技术与客户，玉晶光提供精密光学制造与产能。此条补充 11:17 版中央社报道的合作结构，不是新增同品类背书。",
+              "src": "3M 公告 / AMPP CoatingsPro（2026-11-19）",
+              "url": "https://content.ampp.org/coatingspro/magazine-article/16519/3M-Announces-Collaboration-with-GSEO-to-Advance",
+              "v": "verified"
+            }
+          ],
+          "strategy": "此条只进入品牌定位证据库，用于说明台湾地区精密光学制造能进入国际长期技术合作；它是跨领域案例，不是同品类背书。GUNBASE 不因此宣称自己有 3M 或同等材料合作，也不把它写进对客户的资质描述。",
+          "opp": {
+            "level": "red",
+            "title": "仅作定位证据，不作合作对象",
+            "why": "跨领域龙头不是可触达伙伴，且借其背书会造成事实误述",
+            "action": "只在内部提案的产业背景页引用，并附来源与边界说明",
+            "gate": "不得宣称合作、供应关系或同品类获奖",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Safari Club International / SCI Foundation",
+          "country": "美国 / 全球",
+          "region": "全球/非洲",
+          "type": "国际协会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 组织雷达（新进）",
+          "tag": "未触达 · 新进 · 保育与可持续利用叙事",
+          "news": [
+            {
+              "date": "2026-12-03",
+              "title": "SCI Foundation 发布灰熊保育纪录片，列出多家资助与合作机构",
+              "detail": "PR Newswire 12 月 3 日稿：SCI Foundation 推广纪录片《Grizzly Bears Beyond the Horizon》，并配套一档 30 分钟青少年节目与四份高中教案；制作方 Discover MediaWorks，资助方含 SCI Foundation、Hunters Legacy Fund、Bear Trust International 等。这是内容与合作结构信号，不是器材采购信息。",
+              "src": "PR Newswire / SCI Foundation（2026-12-03）",
+              "url": "https://www.prnewswire.com/news-releases/as-federal-grizzly-decision-nears-sci-foundation-documentary-reveals-the-untold-story-of-the-grizzlys-comeback-302956281.html",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "户外媒体确认 SCI 2027 大会 1/20-23 在纳什维尔 Music City Center 举行",
+              "detail": "Sporting Classics Daily 11 月 5 日文章写明，SCI 下一届大会于 2027 年 1 月 20 至 23 日在美国田纳西州纳什维尔 Music City Center 举行，并描述展商、导猎商与保育组织的年度聚会属性。此为会期与地点事实；文章未公布 GUNBASE 可申请的赞助位、费用或合作招募。",
+              "src": "Sporting Classics Daily（2026-11-05）",
+              "url": "https://sportingclassicsdaily.com/why-i-never-miss-the-super-bowl-of-hunting",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "SCI 官网推出 SCI TV 独家狩猎节目合集",
+              "detail": "Safari Club 官网 11 月 24 日短文称 SCI TV 汇集独家狩猎节目，点名 Keith Warren、Kristy Titus 等户外人物及不同国家猎人，内容侧重人物与地点故事。该条显示 SCI 正把会员内容做成流媒体资产；文中未公布企业赞助、产品植入或合作招募规则。",
+              "src": "Safari Club 官网（2026-11-24）",
+              "url": "https://safariclub.org/outdoor-personalities-on-sci-tv/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-13",
+              "title": "SADC 与 SCI / SCIF 重申伙伴关系，落实 2026-2028 两项实施计划",
+              "detail": "南部非洲发展共同体（SADC）秘书处与 SCI、SCI Foundation 在南非比勒陀利亚 SCI 非洲办公室举行高层会晤，复核 2025 年 7 月签署的 MOU，并推动 CITES 与 SADC 反盗猎战略（LEAP 2022-2032）两项 2026-2028 实施计划；SCI/SCIF 承诺依计划提供技术与资金支持。此为 SADC 官方发布的事实，GUNBASE 不参与其政策立场。",
+              "src": "SADC 官网 latest-news（2026-11-13）",
+              "url": "https://www.sadc.int/latest-news/sadc-strengthens-partnership-safari-club-international-and-foundation-sci-and-scif",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "第 24 届非洲野生动物协商论坛在坦桑尼亚阿鲁沙开幕，SCIF 为共同主办方",
+              "detail": "SUCo-SA 页面写明 AWCF 于 11 月 16 至 20 日在阿鲁沙 Gran Meliá 酒店举行，由坦桑尼亚野生动物局与 SCI Foundation 共同主办，参与方包括政府、野生动物管理机构、狩猎产业、社区代表、美国鱼类及野生动物管理局与 IUCN 等。论坛议题含管制贸易、科学管理与社区受益；GUNBASE 不参与其政策立场。",
+              "src": "SUCo-SA（2026-11-16，页面写 opens today）",
+              "url": "https://suco-sa.org.za/africas-leading-wildlife-forum-comes-to-arusha-awcf-2026/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "SCI / SCI Foundation 参与 CITES 第 81 次常务委员会",
+              "detail": "SCI Foundation 11 月 17 日文章披露，SCI 与基金会参加 11 月 2 至 6 日在日内瓦举行的 CITES 第 81 次常委会，议题包括野生动物保护与生计、地方社区参与决策，以及象与犀等物种的可持续管理。 SCI 自 1970 年代起参与 CITES，并推动设立 CITES 与生计工作组。此为政策参与事实，不是商业合作招募。",
+              "src": "Safari Club International Foundation（2026-11-17）",
+              "url": "https://safariclubfoundation.org/sustainable-use-takes-center-stage-at-cites",
+              "v": "verified"
+            }
+          ],
+          "strategy": "SCI 的公开议程以保育、社区与执法合作为主，不是光学器材采购。GUNBASE 若研究这条线，只能围绕『测量与观察工具支持社区项目』这类边缘角色做提案，并回避战利品、濒危物种与武器功能叙事；在所有者授权前不接触。",
+          "opp": {
+            "level": "yellow",
+            "title": "观察性合作：保育项目的器材支持位",
+            "why": "合作结构由 MOU 与实施计划驱动，可验证且有多年周期；但与光学主业关联弱、议题敏感",
+            "action": "只做背景研究，不进入 M2 发信队列；若所有者要求推进，先出合规边界清单",
+            "gate": "不触碰濒危物种/战利品宣传；不做武器功能宣传；需所有者逐次授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Houston Safari Club Foundation（HSCF 2027 Worldwide Hunting Expo & Convention）",
+          "country": "美国",
+          "region": "北美",
+          "type": "展会 / 保育基金会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 展会日历（二次增量新进）",
+          "tag": "未触达 · 新进 · 保育型狩猎展 · 与 SCI 不同主体",
+          "news": [
+            {
+              "date": "2026-11-23",
+              "title": "HSCF 2027 世界狩猎博览会定档 1/15-17，早鸟宴席价 12/1 截止",
+              "detail": "Houston Safari Club Foundation 官网 11 月 23 日公告：2027 Worldwide Hunting Expo & Convention 于 2027 年 1 月 15 至 17 日在美国德州 The Woodlands Waterway Marriott Hotel & Convention Center 举行，早鸟宴席票价 12 月 1 日截止；活动含周五晚宴与现场拍卖、周六 Gazelles 午餐、无声与现场拍卖及 Gala，并开放展商与观众。公告未给出 GUNBASE 可申请的赞助位、费用或合作招募规则。",
+              "src": "Houston Safari Club Foundation 官网（2026-11-23）",
+              "url": "https://hscfdn.org/hscf-early-bird-pricing/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "HSCF 与 SCI 是不同主体、不同会期与城市。HSCF 的公开叙事以保育教育、青少年教育与拍卖筹款为主，光学器材只能作为观察工具的边缘角色；若所有者决定研究 2027 北美展会线，应先比较 HSCF、SCI 与 SHOT Show 的受众与合规边界，再决定是否询问展商资料，本轮不接触。",
+          "opp": {
+            "level": "yellow",
+            "title": "观察位：2027 北美保育型展会的受众与排期校准",
+            "why": "会期与早鸟节点可核实、展商与保育人群聚集明确；但与射击光学主业关联弱，且 1/15-17 与 SCI 1/20-23、SHOT 1/19-22 高度密集",
+            "action": "只写入 2027 展会日历与预算对比表；未获所有者授权不报名、不询问赞助、不发信",
+            "gate": "需所有者先拍板参展预算与目标受众；遵守一个机构一个归属方与 30 天锁定期",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Great British Shooting Show 2027（NEC Birmingham）",
+          "country": "英国",
+          "region": "欧洲",
+          "type": "行业展会",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 展会日历（新进）",
+          "tag": "未触达 · 新进 · 同品类光学冠名已验证",
+          "news": [
+            {
+              "date": "2026-11-04",
+              "title": "Sporting Gun 独立确认英国射击展 2027 年 2 月 12 至 14 日于 NEC 举行",
+              "detail": "Sporting Gun 11 月 4 日文章内页广告写明 British Shooting Show 2027 展期为 2 月 12 至 14 日、地点 NEC Birmingham，并称三天覆盖主要品牌与年度新品发布。该来源独立于展会官网，与 11 月 20 日 Nocpix 冠名报道的日期一致；未公布 GUNBASE 可申请的赞助位或费用。",
+              "src": "Sporting Gun（2026-11-04，展期广告）",
+              "url": "https://sporting-gun.com/events/purdey-500-royal-berkshire-season-opener",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "Nocpix 成为 2027 英国射击展冠名赞助商，主打上手体验",
+              "detail": "英国射击展官网 11 月 20 日发布 Nocpix 专访：该热成像与夜视光学品牌成为 2027 展冠名赞助商，称将在 NEC 展台让访客亲手操作 8K Omni 与 Nite Pro 系列，并配产品专家与用户大使；展会日期为 2027-02-12 至 14。官网赞助商页同时列出 IWA OutdoorClassics 为 show partner 并公开赞助咨询入口。",
+              "src": "Great British Shooting Show 官网 exhibitor spotlight（2026-11-20）/ sponsors 页",
+              "url": "https://britishshootingshow.com/exhibitors/nocpix/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是同品类光学品牌愿意为英国展付冠名费的可验证事实，直接支持我方『体验优先』打法；但 2027 冠名位已被占，且正展仅三个月。现实落点是 2027 的小规模体验位或奖项合作、以及 2028 的面积与赞助评估，不追冠名。",
+          "opp": {
+            "level": "yellow",
+            "title": "2027 体验位 / 2028 赞助位评估",
+            "why": "展期固定、光学品牌赞助意愿已被验证；但entry门槛与预算未知、2027 时间紧",
+            "action": "把展期写入时间窗；等所有者决定后再经官网公开渠道询问赞助选项，本轮不接触",
+            "gate": "英国持牌与合规、样品与人员成本、冠名位已占；未授权不接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Ecoaims / Biathlon4All（LOOP ONE 公众体验靶位）",
+          "country": "德国",
+          "region": "欧洲",
+          "type": "体验式激活标杆 / 潜在伙伴",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 体验式激活案例（新进）",
+          "tag": "未触达 · 新进 · 体验打法量化样板",
+          "news": [
+            {
+              "date": "2026-11-17",
+              "title": "慕尼黑 LOOP ONE 公众靶位两天记录 2000 多名访客与 10000 多发体验射击",
+              "detail": "Ecoaims 官方案例：在慕尼黑奥林匹克公园举办期间，LOOP ONE 把 Biathlon4All 体验设于园区三处，提供卧姿与立姿的激光与光学射击，由 Ruhpolding 青年志愿者引导；Ecoaims 站点两天记录 2000 多名访客、10000 多发体验射击，同时为残奥冬季两项赛事提供设备与现场成绩系统。",
+              "src": "Ecoaims 官网 news（2026-11-17）",
+              "url": "https://www.ecoaims.com/news/more-than-10000-shots-at-loop-one-what-a-busy-public-biathlon-range-looks-like",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这条案例把『观众变参与者』做成可量化动线：赛场旁设点、志愿者引导、同一设备兼做公众体验与正式比赛。GUNBASE 可把它转成俱乐部体验日的 SOP 与 KPI 模板，先在我方活动验证，再谈是否与其合作；不把它说成我方已合作对象。",
+          "opp": {
+            "level": "yellow",
+            "title": "体验日 SOP 复用 / 活动设备合作观察",
+            "why": "方法可验证且量化，但对方为电子靶与冬季两项设备商，与光学产品互补性尚未验证",
+            "action": "先把访客数、试用量、引导人数、跟进转化率写进体验日模板；是否接触另案授权",
+            "gate": "不宣称已合作；德国与当地活动合规；样品与活动成本待核",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Leapers / INTEGRIX（台湾地区制造产线）",
+          "country": "美国 / 中国台湾地区",
+          "region": "北美/亚太",
+          "type": "光学厂 / 同品类标杆",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 定位证据雷达（新进）",
+          "tag": "仅标杆参考 · 非触达对象 · 同品类制造样板",
+          "news": [
+            {
+              "date": "2026-11-17",
+              "title": "Gun Trade World：Leapers 迎 2027 年 35 周年，继续投入工程与制造",
+              "detail": "Gun Trade World 光学栏目 11 月 17 日刊文：Leapers 在迎接 2027 年成立 35 周年之际，持续投入工程、制造与更广的产品组合。文章描述的是长期制造投入；与既有 Integrix 同品类背书分开记录，不新增合作事实。",
+              "src": "Gun Trade World（2026-11-17）",
+              "url": "https://www.guntradeworld.com/leapers-35-years-of-manufacturing-investment/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "Gun Trade World 报道 Leapers 35 周年制造投资与 2027 INTEGRIX 目录",
+              "detail": "报道给出 2018 年台湾地区 ISO 9001 制造厂、无尘室光学组装、2021 年 100 码室内靶场（额定 .50 口径）与 600 码室外场，以及 2027 目录的 iX8 / iX6 / iXF 三条 INTEGRIX 线。报道未提及 GUNBASE，也未宣布新的冠军共创或奖项。",
+              "src": "Gun Trade World（2026-11-17）",
+              "url": "https://www.guntradeworld.com/leapers-35-years-of-manufacturing-investment/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是同品类最贴近的结构样板：台湾地区制造 + 德日材料 + 冠军共创 + 美国媒体奖项 + 欧洲配送。本轮新增的是测试基础设施与 2027 目录细节，适合转成我方证据清单模板；不把对方产线、奖项或客户写成我方资源。",
+          "opp": {
+            "level": "red",
+            "title": "仅作定位与证据模板，不作合作对象",
+            "why": "同品类头部品牌且并非我方已建立关系，借其资质会造成事实误述",
+            "action": "只在内部提案的产业背景页引用，附来源与边界说明",
+            "gate": "不得宣称合作、代工、同厂或同奖项；需所有者授权才可另案接触",
+            "v": "model"
+          }
+        },
+        {
+          "name": "KINKO OPTICAL（6209.TW）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "精密光学厂 / 定位证据",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 定位证据雷达（新进）",
+          "tag": "仅定位证据 · 非合作对象 · 跨领域",
+          "news": [
+            {
+              "date": "2026-11-20",
+              "title": "法说会整理稿：红外热成像镜头营收占比 70%，2027 年拟再投 4 亿新台币扩产",
+              "detail": "BigGo Finance 整理的 11 月 20 日法说会显示，前三季营收 41.64 亿新台币、年增 71%，红外镜头营收占比从 56% 升至 70%；扩产主要指向车用夜视 AEB 与红外市场，未涉及枪用瞄准镜、射击赛事或 GUNBASE。",
+              "src": "BigGo Finance（整理 KINKO 2026-11-20 法说会）",
+              "url": "https://finance.biggo.com/quote/6209.TW/earnings-call/TW_6209.TW_2026-11-20",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这家公司的价值是说明台湾地区精密光学产业在红外镀膜与单点超精密加工上有可核实投入；与 GUNBASE 的枪用光学没有已验证的品类或渠道关联，因此只进入定位证据库，不进入合作名单。",
+          "opp": {
+            "level": "red",
+            "title": "仅作产业能力背景，不作合作对象",
+            "why": "跨领域且无已建立关系；写成我方供应或技术背书会造成误述",
+            "action": "内部材料引用时注明为法说会整理稿，非审计财报",
+            "gate": "不得宣称合作、供应关系或同品类获奖",
+            "v": "model"
+          }
+        },
+        {
+          "name": "The Commando Initiative x Leupold",
+          "country": "美国",
+          "region": "北美",
+          "type": "非营利组织 x 光学品牌 / 指定用镜样板",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 组织合作雷达（新进）",
+          "tag": "仅策略参考 · 非触达对象 · 指定用镜结构",
+          "news": [
+            {
+              "date": "2026-11-17",
+              "title": "Leupold 成为 The Commando Initiative 独家光学伙伴，覆盖 2026-2027 活动",
+              "detail": "The Outdoor Wire 新闻稿称，非营利组织 TCI 为现役与退役特种作战人员及家庭提供狩猎、垂钓与户外活动的交通、住宿、燃料、肉类处理等支持，参与者不付费；创办人 Kurt Casey 选定 Leupold Mark 5HD 瞄准镜与 BX-6 Range HD 测距双筒用于 2026 与 2027 年活动。",
+              "src": "The Outdoor Wire（2026-11-17）",
+              "url": "https://www.theoutdoorwire.com/releases/2026/11/leupold-named-exclusive-optics-partner-of-the-commando-initiative",
+              "v": "verified"
+            }
+          ],
+          "strategy": "可借鉴的是『活动指定用镜 + 实物支持』的进入方式：由使用者选定型号，品牌承担器材角色。GUNBASE 尚未与 TCI 建立关系，也不借用其军事或美国特种作战叙事；这条只作为合作结构参考，不产生外联动作。",
+          "opp": {
+            "level": "red",
+            "title": "仅作结构参考，不作可触达对象",
+            "why": "非营利项目与身份叙事高度敏感，且我方无既有关系",
+            "action": "把指定用镜结构写入活动合作模板，本轮不接触",
+            "gate": "不借用军方身份、不做武器功能宣传、需所有者逐次授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Viridian x Ducks Unlimited / NWTF",
+          "country": "美国",
+          "region": "北美",
+          "type": "光学厂 x 保育组织 / 联名样板",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 联名案例雷达（新进）",
+          "tag": "仅策略参考 · 非触达对象 · 标识联名结构",
+          "news": [
+            {
+              "date": "2026-11-09",
+              "title": "Viridian 展示 RFX11 绿点镜的 Ducks Unlimited 与 NWTF 组织联名版",
+              "detail": "Hunting Wire 新闻稿称，Viridian 以既有 RFX11 绿点镜为基础，分别推出印有 Ducks Unlimited 标识（为 Springfield Armory Echelon 平台设计）与 National Wild Turkey Federation 标识的版本，并对外提供定制品牌与 OEM 合作；产品口径与电池续航等数据为厂商自述。",
+              "src": "Hunting Wire（2026-11-09）",
+              "url": "https://www.huntingwire.com/releases/2026/11/viridian-weapon-technologies-showcases-custom-optics-capabilities-with-ducks-unlimited-and-nwtf",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这条验证的是最低成本的联名形态：不研发新品类，只把组织身份放进现有产品，再叠加 OEM 服务。GUNBASE 可把『现有型号 + 合作方标识 + 限定渠道』作为 M4 创意合作的候选模板，但本轮不接触任何品牌或组织。",
+          "opp": {
+            "level": "red",
+            "title": "仅作联名模板，不作可触达对象",
+            "why": "他人已发布的联名案例，不能写成我方合作；枪用配件叙事需合规审查",
+            "action": "转给 M4 创意合作研究作模板素材，本轮不外联",
+            "gate": "不出现武器功能宣传；联名方与落地预算需所有者决定",
+            "v": "model"
+          }
+        },
+        {
+          "name": "TOSIA / 工研院 / PhotonDelta（台荷光子产业合作）",
+          "country": "中国台湾地区 / 荷兰",
+          "region": "亚太/欧洲",
+          "type": "产业协会与研究机构标杆",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 台湾地区精密制造国际合作（新进）",
+          "tag": "未触达 · 新进 · 标杆参考（非同品类）",
+          "news": [
+            {
+              "date": "2026-11-04",
+              "title": "三方签三年 MOU，并在 PIC Summit 办 TAIWAN SESSION",
+              "detail": "经济日报报道 TOSIA、工研院与荷兰 PhotonDelta 于 11 月 2 至 6 日访荷期间签署三年合作备忘录；报道同时列出工研院与立碁电子、千才科技、荷兰 PHIX 的矽光子光收发模组联合研发，以及立碁展示的 1.6T LPO 模组与 3.2T 目标。该合作为光通讯与矽光子领域事实，不涉及枪用光学、射击赛事或 GUNBASE。",
+              "src": "经济日报（2026-11-04）",
+              "url": "https://money.udn.com/money/story/5621/9856066",
+              "v": "verified"
+            }
+          ],
+          "strategy": "对我方的价值只有结构参考：协会、研究机构、欧洲平台各自承担明确角色，并以多年 MOU 与具体研发项目落地。若要把这套结构用于射击光学，必须由我方自行找到同品类伙伴与授权，不能把他人的 MOU 写成我方关系。",
+          "opp": {
+            "level": "yellow",
+            "title": "多年期联合研发结构参考",
+            "why": "合作结构可核实，但领域、伙伴与规模都与我方当前资源不匹配",
+            "action": "作为提案版式与角色分工参考，进入定位证据库；本轮不接触",
+            "gate": "未获所有者授权不外联；跨领域案例不得冒充同品类背书",
+            "v": "model"
+          }
+        },
+        {
+          "name": "亚洲大学 × 佳凌科技（产学合作获奖标杆）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "产学合作标杆",
+          "contact": "reference",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 台湾地区光学研发获奖（新进）",
+          "tag": "标杆参考 · 非同品类 · 地区产学奖项",
+          "news": [
+            {
+              "date": "2026-11-02",
+              "title": "车载镜头玻璃亲水薄膜项目获国科会产学合作特优奖",
+              "detail": "亚洲大学页面记载，黄俊杰教授团队与佳凌科技以「超音波喷涂制备亲水薄膜于车载镜头玻璃」项目，在 2026 年 11 月 2 日国科会工程处 115 年度产学合作计划成果发表暨绩效考评会议获民生化材领域特优奖，网页 11 月 3 日发布。奖项为台湾地区产学计划考评，不是国际比赛或射击产业奖项。",
+              "src": "亚洲大学半导体学士学程（2026-11-02 / 11-03）",
+              "url": "https://semi.asia.edu.tw/zh_tw/more_announcement/Asia-University-and-CALIN-Technology-Win-NSTC-Industry-Academia-Collaboration-Outstanding-Award-for-Automotive-Optical-Thin-Film-Research-27950925",
+              "v": "verified"
+            }
+          ],
+          "strategy": "可复用的是「具体技术项目 + 评审等级 + 会议日期」这种写法：若未来我方有第三方测评或联合研发结果，应按同样颗粒度列出，而不是笼统讲产地或经验。此对象仅作参考，不是潜在经销或赞助对象。",
+          "opp": {
+            "level": "yellow",
+            "title": "研发证据写法参考",
+            "why": "有可核实奖项与项目描述，但属车载光学与地区产学考评",
+            "action": "写入定位证据与提案模板，不做外联",
+            "gate": "不得写成国际奖项、GUNBASE 获奖或枪用光学性能证明",
+            "v": "model"
+          }
+        },
+        {
+          "name": "HAWKE Optics",
+          "country": "英国",
+          "region": "欧洲",
+          "type": "光学/瞄准镜制造商",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "07_枪械生产商调研 / 2026-11-28_枪械生产商名录.md",
+          "tag": "未触达 · 同品类光学厂 · 11 月两次新品发布",
+          "news": [
+            {
+              "date": "2026-11-03",
+              "title": "Frontier ED X Compact 15-35x56 观靶镜发布",
+              "detail": "Optics Wire 11 月 3 日新闻稿：Hawke 发布 Frontier ED X Compact 15-35x56 观靶镜，采用 ED 玻璃、System H7 光学系统与相位校正 BAK4 屋脊棱镜，长 10.4 英寸、重 35.4 盎司，支持手机拍摄附件与 Arca-Swiss 转接座，配无故障终身保修。",
+              "src": "Optics Wire（2026-11-03）",
+              "url": "https://opticswire.com/releases/2026/11/hawke-optics-releases-new-frontier-ed-x-compact-spotting-scope",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "Frontier Prism Sight 棱镜瞄准镜发布",
+              "detail": "Outdoor Wire 11 月 17 日新闻稿：Hawke 发布 Frontier Prism，采用 Mini ACOG 底脚、外露 1/2 MOA 调节、25 层镀膜、3.9 英寸出瞳距离、红绿照明含两档夜视设置，A.I.M. 模式宣称续航最高 5 万小时。",
+              "src": "The Outdoor Wire（2026-11-17）",
+              "url": "https://www.theoutdoorwire.com/releases/2026/11/get-on-target-with-the-instinctive-new-hawke-optics-frontier-prism-sight",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：其新品节奏说明轻量观靶与棱镜镜是 2026 欧洲光学热点；可把我方精度叙事定位为互补品类，不做竞品参数对比，等所有者授权后只经官网公开渠道询问渠道合作。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "同品类光学厂的渠道互补可能",
+            "why": "新品密集但未公开合作招募；我方身份与授权均未定",
+            "action": "把 11 月两款新品写入品类雷达，不写我方已接触或已获分销权",
+            "gate": "未授权不接触；不得宣称供应、代理或联合研发关系",
+            "v": "model"
+          }
+        },
+        {
+          "name": "German Precision Optics (GPO)",
+          "country": "德国",
+          "region": "欧洲",
+          "type": "光学/瞄准镜制造商",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "07_枪械生产商调研 / 2026-11-28_枪械生产商名录.md",
+          "tag": "未触达 · 2026 NRA Golden Bullseye 得主 · 促销中",
+          "news": [
+            {
+              "date": "2026-11-10",
+              "title": "GPO CENTURI 全系列 100 美元返利，11/15 至 12/31",
+              "detail": "Optics Wire 11 月 10 日新闻稿：GPO 对 CENTURI 量产型号推出 100 美元 Mastercard 邮寄返利，购买窗口 2026-11-15 至 12-31；稿中写明该系列获 NRA American Hunter 2026 Golden Bullseye Award 最佳步枪瞄准镜。此为竞品促销与获奖事实，不涉及 GUNBASE。",
+              "src": "Optics Wire（2026-11-10）",
+              "url": "https://opticswire.com/releases/2026/11/100-mastercard-rebate-on-all-gpo-centuri-riflescope-production-models",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：同品类奖项+返利组合说明北美中端市场把第三方奖项与渠道激励捆在一起；我方若做资质材料，应优先积累可核验评测，而非自建奖项话术。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "奖项与渠道激励的结构参考",
+            "why": "已验证奖项主体为竞品，不是台湾地区品牌或 GUNBASE",
+            "action": "写入竞品动作清单，不复制其获奖宣称",
+            "gate": "不得写成我方获奖、经销或合作；不引用未经核验的奖项名称",
+            "v": "model"
+          }
+        },
+        {
+          "name": "经济部 IPO Awards 2026（22 家国际指标厂商）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "政府/产业奖项",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "联网公开检索 / 工商时报 2026-11-13",
+          "tag": "仅定位证据 · 跨领域 · 非合作对象",
+          "news": [
+            {
+              "date": "2026-11-13",
+              "title": "2026 IPO Awards 表扬 22 家外商，对台采购预估 3258 亿美元",
+              "detail": "工商时报 11 月 13 日报道：经济部 11 月 11 日举办 IPO Awards，ASML、NVIDIA、Apple 等 22 家国际企业获奖；对台采购金额预估 3258 亿美元、年增 24%，首度突破 3000 亿美元。报道另提日本佳能半导体节能照明与 KLA 新竹训练中心。",
+              "src": "工商时报（2026-11-13）",
+              "url": "https://www.ctee.com.tw/news/20261113701466-431202",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：只作为精密制造与供应链协作的产业背景，放入定位证据时须标注电子资讯领域，不能推导到运动光学品质。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "red",
+            "title": "仅作定位背景",
+            "why": "跨领域奖项，无我方参与，也不是同品类背书",
+            "action": "在定位段引用时保持领域限定",
+            "gate": "不得宣称 GUNBASE 获奖或与获奖外商有合作",
+            "v": "model"
+          }
+        },
+        {
+          "name": "OVERLOAD Airsoft & Milsim Event 2027（OVL 2027, 罗马尼亚）",
+          "country": "罗马尼亚",
+          "region": "欧洲",
+          "type": "airsoft 活动/赛事",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "联网公开检索 / overload.com.ro",
+          "tag": "未触达 · airsoft 赞助与供应商通道",
+          "news": [
+            {
+              "date": "2026-11-12",
+              "title": "OVL 2027 公布报名日历：12/7 起收邀请申请，2027/1/30-2/15 付款",
+              "detail": "OVERLOAD 官网新闻页 11 月 12 日条目写明：12 月 7 日至 1 月 15 日接受邀请申请，12 月 7 日至 1 月 25 日接收队员名单，2027 年 1 月 30 日至 2 月 15 日为付款期。页面同时列 11 月 3 日已公告 Alpha Echo（Hikmicro 授权供应商）与 Guerilla Tactic Shop 为官方合作伙伴。此为活动方公开日程，不是 GUNBASE 已报名或已合作。",
+              "src": "OVERLOAD 官网新闻页（2026-11-12；页面 11-13 更新）",
+              "url": "https://www.overload.com.ro/en/news/",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-03",
+              "title": "OVL 2027 公布两家官方合作伙伴：Alpha Echo 与 Guerilla Tactic Shop",
+              "detail": "OVERLOAD 官网新闻页 11 月 3 日两条公告：Alpha Echo 成为 OVERLOAD Airsoft & Milsim Event 2027 官方合作伙伴，页面称其为 Hikmicro 授权供应商；Guerilla Tactic Shop 作为长期合作 airsoft 店回归 OVL 2027。官网 11 月 12 日另公布 12 月 7 日起接受邀请申请。该活动是 airsoft/ milsim 场景，不是射击协会或光学奖项。",
+              "src": "OVERLOAD 官网新闻页（2026-11-03 / 11-12）",
+              "url": "https://www.overload.com.ro/en/news/",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：airsoft 活动用「授权供应商 + 长期合作店」两级结构搭渠道，门槛低于协会赞助；若所有者决定开发台湾地区 airsoft 通路，可把它当提案模板，本轮不接触。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "airsoft 场景的供应商位模板",
+            "why": "合作方为 Hikmicro 授权商与本地店，未见公开招募条款",
+            "action": "把两级合作形态写入模板库，等所有者授权后再问公开合作入口",
+            "gate": "未授权不接触；不得写成我方已成为该活动合作伙伴",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Sarsilmaz Silah Sanayi A.S.",
+          "country": "土耳其",
+          "region": "中东/欧洲",
+          "type": "枪械制造商",
+          "contact": "sent",
+          "owner": "GB-Marketing",
+          "sourceFile": "AI-GB-Team 指令板 2026-11-28 22:55（G-48 依据）",
+          "tag": "11-28 已投递 · 禁止重发 · 30 天锁定",
+          "news": [
+            {
+              "date": "2026-11-28",
+              "title": "已投递事实：本轮未检得该机构近 30 天独立公开动态",
+              "detail": "指令板 2026-11-28 22:55 记录当日 Marketing 真实投递含 sarsilmaz 域名对象；本轮联网检索未检得该机构最近 30 天独立新品、赛事或合作公告。本条只记录归属与已投递状态，不新增联系动作，真实邮箱不写入本文件。",
+              "src": "AI-GB-Team 指令板（2026-11-28 22:55）+ 公开联网检索（2026-11-29）",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：对象已占用且已触达，新增动作只取决于对方回信；不进入本轮提案名单。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "回信后再谈渠道",
+            "why": "30 天锁定期内重复触达构成骚扰",
+            "action": "不做任何新外发；把无新动态写入后续跟进备注",
+            "gate": "30 天锁定期；报价需所有者授权",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Poligon Metropol（指令板所列伊斯坦布尔靶场对象）",
+          "country": "土耳其",
+          "region": "中东/欧洲",
+          "type": "靶场/射击俱乐部",
+          "contact": "sent",
+          "owner": "GB-Marketing",
+          "sourceFile": "AI-GB-Team 指令板 2026-11-28 22:55（G-48 依据）",
+          "tag": "11-28 已投递 · 禁止重发 · 30 天锁定",
+          "news": [
+            {
+              "date": "2026-11-28",
+              "title": "已投递事实：本轮未检得该机构近 30 天独立公开动态",
+              "detail": "指令板 2026-11-28 22:55 记录当日 Marketing 真实投递含 poligonmetropol 域名对象；本轮联网检索未检得可核实的该机构独立新闻。名称按指令板记录，主体信息待回信核对，不与伊斯坦布尔其他射击场混同。",
+              "src": "AI-GB-Team 指令板（2026-11-28 22:55）+ 公开联网检索（2026-11-29）",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：已投递对象只做回信等待，不再用公开新闻补写接触理由。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "回信后确认主体与体验日可行性",
+            "why": "主体名称尚未经官网独立核实",
+            "action": "等待回信后再核对机构全称与场地资质",
+            "gate": "30 天锁定期；不得重发",
+            "v": "model"
+          }
+        },
+        {
+          "name": "HS Produkt d.o.o.",
+          "country": "克罗地亚",
+          "region": "欧洲",
+          "type": "枪械制造商",
+          "contact": "queued",
+          "owner": "GB-Marketing",
+          "sourceFile": "AI-GB-Team 指令板 2026-11-28 22:55（D-29）",
+          "tag": "11-30 落点 · 待批 · 不得自行外发",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "本轮未检得 HS Produkt 独立公开动态",
+              "detail": "以 HS Produkt、Croatia、SHOT Show 2027 与 December 2026 组合检索，未检得该枪厂的独立公开新闻；此前入队/已接触状态以本机指令板与归属表为准，本轮不改状态、不代批、不触达。",
+              "src": "本轮检索记录（2026-12-04）；归属与指令状态依据本机指令板",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-28",
+              "title": "顺延落点 11-30；本轮未检得独立公开动态",
+              "detail": "指令板 D-29 写明 11 月 27 日顺延的 HS Produkt 落点 11 月 30 日，须在 11 月 29 日并入同一批批准。本轮联网检索未检得该机构最近 30 天独立新品或合作公告。本任务为纯情报发布，不代批、不投递。",
+              "src": "AI-GB-Team 指令板（2026-11-28 22:55，D-29）+ 公开联网检索（2026-11-29）",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：落点由所有者批准决定；在批准前只保留在对象池，不写任何已完成接触的表述。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "yellow",
+            "title": "待批落点，批准后按净空窗发送",
+            "why": "审批权在所有者，本线不得代批",
+            "action": "把 11-30 落点写入批准提醒，不自行触达",
+            "gate": "未批准不发；30 天锁定期照旧",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Shooting Farm（指令板列名，主体待核）",
+          "country": "未核实",
+          "region": "未核实",
+          "type": "靶场/射击俱乐部",
+          "contact": "queued",
+          "owner": "GB-Marketing",
+          "sourceFile": "AI-GB-Team 指令板 2026-11-28 22:55（D-29）",
+          "tag": "11-30 落点 · 待批 · 主体待核",
+          "news": [
+            {
+              "date": "2026-12-04",
+              "title": "本轮仍未检得可核实主体与独立公开动态",
+              "detail": "按 Shooting Farm 名称、匈牙利与靶场关键词复检，仍未检得可核实官网或独立新闻；对象主体未核前不得进入外发队列，本轮只保留待核标签。",
+              "src": "本轮检索记录（2026-12-04）；状态依据本机指令板",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-28",
+              "title": "顺延落点 11-30；本轮未检得可核实的独立公开动态",
+              "detail": "指令板 D-29 写明 Shooting Farm 与 HS Produkt 同批顺延至 11 月 30 日。本轮联网检索未检得可与指令板列名一一对应的独立新闻，因此不把其他同名或近似靶场的新闻算到该对象头上。",
+              "src": "AI-GB-Team 指令板（2026-11-28 22:55，D-29）+ 公开联网检索（2026-11-29）",
+              "url": "https://raw.githubusercontent.com/RyanChen7051/ai-gb-hub/main/shared/reports/gb-directives.md",
+              "v": "verified"
+            }
+          ],
+          "strategy": {
+            "detail": "推演：主体未核实前不得进入发信队列；需要所有者或 Sales 侧提供官网依据后再判断。",
+            "v": "model"
+          },
+          "opp": {
+            "level": "red",
+            "title": "主体待核，暂不推进",
+            "why": "缺少可核实官网与归属依据",
+            "action": "只留在待批清单，不编造接触依据",
+            "gate": "未核实主体不得外发",
+            "v": "model"
+          }
+        },
+        {
+          "name": "2026「凤凰杯」国际飞碟射击邀请赛（四川省射击射箭运动管理中心 x 意大利飞碟射击协会）",
+          "country": "中国内地",
+          "region": "亚洲",
+          "type": "国际赛事 IP / 飞碟射击",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 赛事新闻（新进）",
+          "tag": "未触达 · 未分配 · 新进 · ISSF 赛事日历",
+          "news": [
+            {
+              "date": "2026-11-23",
+              "title": "首届凤凰杯 11/20 开赛：10 国 23 队 108 人，已纳入 ISSF 官方赛事日历",
+              "detail": "中国青年网转人民政协网 11 月 23 日报道：赛事 11 月 20 日在四川省射击射箭运动管理中心开赛，来自中国、意大利、希腊、韩国、英国、马来西亚、新加坡、菲律宾等 10 个国家和地区的 23 支代表队、108 名运动员参加；已纳入 ISSF 官方赛事日历，今后每两年一届。报道同时写明 2025 年 9 月四川省射击射箭运动管理中心与意大利飞碟射击协会签署战略合作协议，为赛事落地提供支撑。",
+              "src": "中国青年网 / 人民政协网（2026-11-23）",
+              "url": "https://news.youth.cn/hotnews_41880/202611/t20261123_16980167.htm",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "央视赛前预告：11/19-24 举行，张山任推广大使",
+              "detail": "央视网 11 月 18 日预告：2026 凤凰杯国际飞碟射击邀请赛于 11 月 19 至 24 日在成都凤凰山举行，由四川省射击射箭运动管理中心等单位主办，已纳入 ISSF 官方赛事日历、每两年一届；奥运冠军张山担任推广大使。此条为赛前口径，赛前海外运动员约 50 人，与 11 月 23 日赛后 10 国 23 队 108 人的总数口径不同。",
+              "src": "央视网（2026-11-18）",
+              "url": "https://big5.cctv.com/gate/big5/v.cctv.cn/2026/11/18/ARTIrF7flrQLR4Co0e02OgwF261118.shtml",
+              "v": "verified"
+            }
+          ],
+          "strategy": "这是可研究的赛事型对象，赛制、国际参赛面与中意协会合作基础可核对；主办地在中国内地，与 GUNBASE 的 Taiwan-based 身份无关，不能写成我方已进入 ISSF 体系。2026 首届已办，先做赛果与器材清单归档。",
+          "opp": {
+            "level": "yellow",
+            "title": "下届飞碟赛事的器材/体验位观察",
+            "why": "赛事已纳入 ISSF 日历且两年一届，有中意协会合作基础；但首届已结束，下届日期未公布，且对象未分配。",
+            "action": "归档赛果与公开器材信息；等所有者决定是否把下届列入研究名单，不在本轮触达。",
+            "gate": "需确认下一届日期、主办方公开合作入口与合规边界；不得用 GUNBASE 台湾地区身份套用内地赛事叙事。",
+            "v": "model"
+          }
+        },
+        {
+          "name": "Primary Arms Optics",
+          "country": "美国",
+          "region": "北美",
+          "type": "光学厂 / 组织新闻",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "Gun Trade World / 光学栏目（新进）",
+          "tag": "未触达 · 未分配 · 组织变动 · 品控信号",
+          "news": [
+            {
+              "date": "2026-11-18",
+              "title": "提拔 Carson Heck 为制造与质量总监",
+              "detail": "Gun Trade World 11 月 18 日报道：Carson Heck 2020 年以产品工程师加入，将负责休斯敦光学公司的制造、质量检验、维修与产品运营。该条是组织架构事实，不是合作邀请或渠道招募。",
+              "src": "Gun Trade World（2026-11-18）",
+              "url": "https://www.guntradeworld.com/primary-arms-optics-promotes-carson-heck/",
+              "v": "verified"
+            }
+          ],
+          "strategy": "把制造、质检、维修与产品运营并入同一管理岗位，说明其内部把质量闭环当成运营主线；GUNBASE 可把它作为质量叙事对标样本，不推断合作意愿。",
+          "opp": {
+            "level": "yellow",
+            "title": "品控叙事对标素材",
+            "why": "可核对的组织调整给了一个具体的质量体系观察点，但没有公开合作入口。",
+            "action": "内部写进 QC 内容选题库；不主动触达，等所有者决定是否列入研究对象。",
+            "gate": "未分配对象；无公开合作意向证据。",
+            "v": "model"
+          }
+        },
+        {
+          "name": "EOTech x Unity Tactical（HHS UNITY I 套装）与 Gun Digest 11 月新品池",
+          "country": "美国",
+          "region": "北美",
+          "type": "同品类组合 / 新品与定价",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / Gun Digest 11 月号（新进）",
+          "tag": "标杆参考 · 同品类组合 · 非我方合作",
+          "news": [
+            {
+              "date": "2026-11-07",
+              "title": "Gun Digest 11 月号七款新品：套装化、绿点与座具并行",
+              "detail": "Gun and Tactical 11 月 7 日转述 Gun Digest 11 月号：EOTech 与 Unity Tactical 的 HHS UNITY I 把 EXPS3-0 全息镜、G33 3 倍放大镜与 Unity 座具打包，放大镜可收至视线下方，建议零售价 1599 美元；同批还有 Vortex Venom Enclosed 绿点版 289.99 美元、ZeroTech Thrive HD 1x22 红点 199 美元、GPO SetBack 3 英寸悬臂座 89.99 美元。",
+              "src": "Gun and Tactical / Gun Digest（2026-11-07）",
+              "url": "https://gunandtactical.com/guns-and-gear/new-guns-and-gear-november-2026",
+              "v": "verified"
+            }
+          ],
+          "strategy": "北美零售端把全息、放大镜和座具按「整套可用」打包，价格带也公开透明；GUNBASE 若做同品类组合，应先定义兼容座具、测试条件与内容边界，而不是先谈品牌联名。",
+          "opp": {
+            "level": "yellow",
+            "title": "套装化与座具兼容参照",
+            "why": "新品与定价可核对，能直接用于产品定义；但双方均未公开合作招募。",
+            "action": "整理为产品组合与兼容性清单，供 RD / NPI 内部评审；不做外部接触。",
+            "gate": "无授权不得复制外观或标识；未核实的兼容数据不能写入对外材料。",
+            "v": "model"
+          }
+        },
+        {
+          "name": "UFORCE x AerosoarX（MATURE Taiwan 供应链 MOU）",
+          "country": "乌克兰 / 中国台湾地区",
+          "region": "欧洲 / 亚太",
+          "type": "国际防务科技合作 / 供应链 MOU",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "UFORCE 官网 / 定位证据（新进）",
+          "tag": "标杆参考 · 跨领域定位证据 · 非射击光学",
+          "news": [
+            {
+              "date": "2026-11-04",
+              "title": "UFORCE 与 Taiwan-based AerosoarX 签 MOU，评估台湾地区替代料源",
+              "detail": "UFORCE 官网公告：双方 11 月 4 日在台南 MATURE Taiwan 2026 期间签署 MOU，框架是评估台湾地区半导体、电子元件、通信与精密制造生态能否支持无人系统关键零部件的替代来源与韧性供应链；公告未宣布供货合同或金额。",
+              "src": "UFORCE 官方新闻（2026-11-04）",
+              "url": "https://www.uforce.com/news/uforce-partners-with-aerosoarx-to-strengthen-resilient-supply-chain-cooperation-in-taiwan",
+              "v": "verified"
+            }
+          ],
+          "strategy": "只作为品牌定位证据：外部合作方以供应链韧性为理由评估台湾地区精密制造。不能写成射击光学合作，也不能写成 GUNBASE 已与 UFORCE 或 AerosoarX 建立关系。",
+          "opp": {
+            "level": "yellow",
+            "title": "合作结构写作模板",
+            "why": "官方公告把角色、场地、阶段写得很清楚，适合给 GUNBASE 对外材料做结构参照。",
+            "action": "在定位证据页引用角色与阶段；不触达、不借名。",
+            "gate": "跨领域；不得转成同品类背书。",
+            "v": "model"
+          }
+        },
+        {
+          "name": "东友科技 x 雷虎科技（台湾银行无人机共同供应契约）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "精密光学制造 / 政府标案",
+          "contact": "reference",
+          "owner": "参考",
+          "sourceFile": "公开网络 / 三立新闻与联合新闻网（新进）",
+          "tag": "标杆参考 · 跨领域定位证据 · 非射击光学",
+          "news": [
+            {
+              "date": "2026-11-05",
+              "title": "东友科技以光学镜头与精密机构能力取得运输用无人机品项最有利标",
+              "detail": "三立新闻 11 月 5 日报道：东友科技取得台湾银行采购部共同供应契约 LP5-114063 中「运输用无人机组」品项；报道列明其红外线光学镜头制造、影像模组组装、精密机构设计与 3D 列印能力。契约整体上限约新台币 10.481 亿元，实际订购量依机关下单。",
+              "src": "三立新闻网（2026-11-05）",
+              "url": "https://www.setn.com/news/1933981",
+              "v": "verified"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "雷虎科技六大品项全数得标，总额约新台币 10.481 亿元",
+              "detail": "联合新闻网 11 月 5 日报道：雷虎科技在 LP5-114063 共同供应契约中六品项全数得标，为 15 家投标、10 家得标厂商中唯一全数入选者；决标金额是各机关可订购上限，实际数量与金额依下单情形。报道还提到其精密制造经验与 Blue UAS 认证。",
+              "src": "联合新闻网（2026-11-05）",
+              "url": "https://udn.com/news/story/7240/9860302",
+              "v": "verified"
+            }
+          ],
+          "strategy": "可作为「台湾地区光学与精密制造进入政府采购框架」的可核对结构事实；领域是无人机，不是射击瞄具，不能用来证明 GUNBASE 品质或渠道。",
+          "opp": {
+            "level": "yellow",
+            "title": "制造能力叙事参照",
+            "why": "标案编号、得标品项与能力描述可核对，适合写清「能力如何被验证」；与瞄准镜品类无直接合作入口。",
+            "action": "仅归档为定位证据与内容结构参考。",
+            "gate": "跨领域；不得声称 GUNBASE 参与标案或与两家公司有合作。",
+            "v": "model"
+          }
+        },
+        {
+          "name": "TASTI 2026 台湾太空国际年会暨产业博览会（国家太空中心 x 台南市政府）",
+          "country": "中国台湾地区",
+          "region": "亚太",
+          "type": "产业展 / 精密制造与卫星光学对接",
+          "contact": "uncontacted",
+          "owner": "未分配",
+          "sourceFile": "公开网络 / 中央社（新进）",
+          "tag": "未触达 · 未分配 · 跨领域 · 卫星光学供应链",
+          "news": [
+            {
+              "date": "2026-11-08",
+              "title": "TASTI 2026 开幕，产业博览会集结 112 家国内外厂商",
+              "detail": "中央社 11 月 8 日报道：2026 台湾太空国际年会暨产业博览会在大台南会展中心登场，产业博览会集结 112 家国内外参展厂商；国家太空中心展出五款主力卫星 1 比 1 模型，涵盖光学遥测、合成孔径雷达、卫星通讯与气象观测。中心主任吴宗信称台湾拥有半导体、资通讯及精密制造等产业优势。",
+              "src": "中央社（2026-11-08）",
+              "url": "https://www.cna.com.tw/news/afe/202611080174.aspx",
+              "v": "verified"
+            }
+          ],
+          "strategy": "卫星光学与射击瞄准镜不是同一品类；此处只用于说明台湾地区精密制造的国际展会组织方式，不作为 GUNBASE 技术或品质背书。",
+          "opp": {
+            "level": "yellow",
+            "title": "产业展组织方式观察",
+            "why": "有明确展商规模与官方表述，但没有瞄准镜渠道入口。",
+            "action": "归档为背景事实，不列入近期触达名单。",
+            "gate": "跨领域；不得把卫星光学能力写成瞄准镜能力。",
+            "v": "model"
+          }
+        }
+      ],
+      "plays": [
+        {
+          "id": "P1",
+          "title": "两条正在发生的时间窗，一条马上关上",
+          "level": "核心",
+          "detail": "Purdey Game Cup 11/23-28 正在进行，Walther Youth Cup 11/27-29 仅剩 2 天，12 月 ESC European Champions League 在马耳他。实物样品已赶不上前两场，正确动作是观察赛果、锁定 2027 赞助位；12 月 ESC 线也不做临时硬塞，先做提案。",
+          "basis": "Fieldsports Journal 2026-10-16 / SD Shooting 官方赛事页 2026-11-21 / SVG Europe 2026-11-12"
+        },
+        {
+          "id": "P2",
+          "title": "合作价值正在被媒体放大，但入口仍要从小到大",
+          "level": "核心",
+          "detail": "ESC 用三年协议把赛事送上 Eurosport 与 HBO Max，首场推广已报约 400 万触达；ISSF 用 MOU 把 FICS 赛场服务纳入 Athletes First。两者都说明外部伙伴有位置，但公开的都不是『买赞助』入口。GUNBASE 应从器材支持、体验位、内容素材这类可承担角色切入。",
+          "basis": "SVG Europe 2026-11-12 / ISSF news/5330 2026-11-09"
+        },
+        {
+          "id": "P3",
+          "title": "产地只做事实描述，同品类证据才做信任主张",
+          "level": "核心",
+          "detail": "新证据是台湾地区精密光学厂玉晶光与 3M 的 EBO 合作，证明的是制造与协同能力，不是枪用光学获奖。沿用 11-23 的判断：NIM 调查中 Made in Taiwan 信任度 33%，仅高于内地 31%，远低于德国 66% 与日本 63%；对外只写 Taiwan-based，随后接可验证的具体角色与第三方法实。",
+          "basis": "中央社 2026-11-19 / Visual Capitalist 引 NIM 2025-03 / 11-23 定位证据库"
+        },
+        {
+          "id": "P4",
+          "title": "联名卖的是仪式与符号，不是参数",
+          "level": "重点",
+          "detail": "Community Coffee x Mossy Oak 售至 2027 年 2 月，Columbia x BEAMS 用 1986 年经典款做限时胶囊。两者的共同点是既有的日常仪式、可识别的地域或复古符号、明确限时窗口，且都不需要新品类研发。",
+          "basis": "PR Newswire 2026-11-17 / JustFresh 引 BEAMS 官方信息 2026-11-21"
+        },
+        {
+          "id": "P5",
+          "title": "归属与诚信优先于凑数",
+          "level": "铁律",
+          "detail": "26 家已发或已入队对象仍在 30 天锁定期内，Marketing 只做类别反哺；本轮新增的 4 个对象全部标未分配，未经所有者授权不接触。Sabatti 与 Prins Hendrik 官网本轮没有新动态，不为了制造『新进展』而改写旧新闻。",
+          "basis": "outbound_owners.json（本机）/ 指令板 D-03 / 各对象官网检索结果"
+        },
+        {
+          "id": "P6",
+          "title": "同品类赞助与体验位都有真实价格标签，别只谈情怀",
+          "level": "核心",
+          "detail": "Nocpix 拿下 2027 英国射击展冠名，并明确以『让访客亲手操作 8K』为展台核心；Ecoaims 在慕尼黑用两天 2000 多人、10000 多发证明公众靶位可量化。GUNBASE 的提案必须同时写清承担角色、体验动线与可量化指标，而不是只讲品牌故事。",
+          "basis": "Great British Shooting Show 官网 2026-11-20 / Ecoaims 官网 2026-11-17"
+        },
+        {
+          "id": "P7",
+          "title": "协会线出现治理风险，12 月 14 日前暂缓 ESC 接触",
+          "level": "重点",
+          "detail": "ISSF 官网 11 月 20 日确认 CAS 驳回 ESC 与 Ratner 的临时措施申请，纪律决定继续公开，主席选举定于 12 月 14 日在罗马。GUNBASE 不评价争议立场，但该窗口内接触 ESC 容易卷入内部政治，建议把协会线资源转往赛事支持型对象，选举后复核。",
+          "basis": "ISSF 官网 news/5351 2026-11-20 / Inside the Games 2026-11 报道"
+        },
+        {
+          "id": "P8",
+          "title": "合作入口有三级形态：标识联名、指定用镜、限时捆绑",
+          "level": "核心",
+          "detail": "Viridian 把组织标识放进既有 RFX11，Leupold 做活动指定用镜，Burris 与 Outlier 做限时搭赠。三者都不需要 GUNBASE 新产品研发，但都需要对方身份、合规边界与实物成本；先做模板，不先发信。",
+          "basis": "Hunting Wire 2026-11-09 / The Outdoor Wire 2026-11-17 / Inside Firearms 2026-11-11"
+        },
+        {
+          "id": "P9",
+          "title": "协会线的可参与位在运动员与公众项目，不在赞助牌",
+          "level": "重点",
+          "detail": "ISSF 公众投票录得 13,339 张验证票、12 月 7 日揭晓；同期运动员委员会选举有 590 人投票并有 3 席由执委会任命。信号是协会擅长用公开参与做动员，而非公开挂出器材采购入口。GUNBASE 仍应在 12 月 14 日前对 ESC / ISSF 线保持暂缓。",
+          "basis": "ISSF news/5348 2026-11-23 / ISSF news/5342 2026-11-17 / ISSF news/5351 2026-11-20"
+        },
+        {
+          "id": "P10",
+          "title": "把 LA28 资格周期当多年窗口，不追单场赞助",
+          "level": "重点",
+          "detail": "ISSF 11 月 24 日确认多哈世锦赛产生首批 36 个 LA28 配额，11 月 26 日美洲赛仍有 12 个配额与 208 个泛美席位在 12 月 1 日前争夺；12 月 7 日公众选择奖揭晓、12 月 14 日主席选举。对 GUNBASE 而言，这是至少跨 2027 至 2028 的资格周期，不是一次性赛事赞助；当前治理敏感期应只观察、不接触。",
+          "basis": "ISSF 官网 news/5341、5352、5348、5351（2026-11-20 至 11-26）"
+        },
+        {
+          "id": "P11",
+          "title": "SHOT 周把供应链与出口合规拆成两个低成本入口",
+          "level": "观察",
+          "detail": "SHOT Show 官网列出 1 月 18 至 21 日 Supplier Showcase Reloaded（800+ 供应商、换批次、非零售买家干扰）与 1 月 19 至 20 日四场出口培训（会员 75 美元/场）。对台湾地区卖方，美国法规课只作市场进入知识，不构成法律意见；供应链日则提供不租主展位也能观察材料、物流与软件伙伴的路径。是否派人/参展需所有者拍板。",
+          "basis": "SHOT Show 官网 Supplier Showcase 与 Export Training Sessions（检索日 2026-11-27）"
+        },
+        {
+          "id": "P12",
+          "title": "中东渠道聚合规模已验证，但先画归属图而不是发信",
+          "level": "核心",
+          "detail": "AAIHEX 官方与媒体给出 1020 家品牌、50 国与 14 个板块，其中含狩猎与射击器材；阿联酋、科威特、黎巴嫩的已发对象归属 Sales。正确动作是做 2027 渠道图谱与品类分布，等所有者决定预算与归属后再谈接触，不把展会名单直接转成 Marketing 队列。",
+          "basis": "阿布扎比媒体办公室 2026-11-25 / Dubai Times Now 2026-11-27 / outbound_owners.json（本机）"
+        },
+        {
+          "id": "P13",
+          "title": "12 月 11 日是 SHOT 2027 新品目录的实际决策点",
+          "level": "核心",
+          "detail": "NSSF 在 11 月 18 日 Insider 明确印刷版新品目录 12 月 11 日截止，并收紧非参展商借证规则。若所有者决定参展，参展资格、展位、新品资料与当地合规须在该日前一并拍板；若不做，也要明确写出不参展的替代动作，而不是让窗口自然过去。",
+          "basis": "NSSF SHOT Show Insider 2026-11-18 / 官网博客 2026-11-16"
+        },
+        {
+          "id": "P14",
+          "title": "同品类光学的新品密度比产地叙事更有说服力",
+          "level": "战术",
+          "detail": "Hawke 在 11 月 3 日与 17 日连续发布观靶镜与棱镜镜，GPO 用获奖+返利推 CENTURI。对我方可执行的是把产品能力写成可核对规格与第三方评测，而不是把产地当卖点。",
+          "basis": "Optics Wire 2026-11-03 / The Outdoor Wire 2026-11-17 / Optics Wire 2026-11-10"
+        },
+        {
+          "id": "P15",
+          "title": "airsoft 通道的两级合作结构值得抄形态不抄品牌",
+          "level": "战术",
+          "detail": "OVL 2027 用授权供应商与长期合作店两类角色搭活动渠道。若后续做台湾地区 airsoft 通路，可先按「供应商位 + 店家体验位」做提案骨架；本轮只做模板，不接触。",
+          "basis": "OVERLOAD 官网新闻页 2026-11-03 / 11-12"
+        },
+        {
+          "id": "P16",
+          "title": "用 2027 北美展会密集期反推提案排期，而不是临时追展",
+          "level": "战术",
+          "detail": "HSCF 早鸟 12/1 截止、SHOT Show 1/19-22、SCI 1/20-23、HSCF 1/15-17 四节点集中在 45 天内。若所有者决定走展会线，12 月上旬前需要定目标受众、预算与对象清单；本轮只做日历与冲突标注，不报名、不发信。",
+          "basis": "HSCF 官网 2026-11-23 / SHOT Show 官网 2026-11-18 / Sporting Classics Daily 2026-11-05"
+        },
+        {
+          "id": "P17",
+          "title": "用低成本样品与测试条件卡替代大额冠名",
+          "level": "战术",
+          "detail": "PLT 在 Supplier Showcase 用三件装样品换试用，OVL 2027 用授权供应商与店家两类角色搭渠道，Nocpix 用上手体验拿下英国展冠名。对我方可执行的最小动作是「规格卡 + 测试条件 + 样品位」，先验证线索质量，再谈赞助级别。",
+          "basis": "The Supplier Wire 2026-11-06 / OVERLOAD 官网 2026-11-03、11-12 / British Shooting Show 2026-11-20"
+        },
+        {
+          "id": "P18",
+          "title": "凤凰杯是可观察的赛事资产，但不是我方入口",
+          "level": "核心",
+          "detail": "首届已办完、纳入 ISSF 日历、两年一届，且有中意协会合作协议支撑。正确动作是归档参赛规模与器材信息，等下一届日期和公开合作入口出现再评估；本轮不触达，也不用台湾地区身份套用内地赛事叙事。",
+          "basis": "中国青年网 / 人民政协网 2026-11-23 / 央视网 2026-11-18"
+        },
+        {
+          "id": "P19",
+          "title": "SHOT Show 2027 的邻接品类可做低成本内容位",
+          "level": "观察",
+          "detail": "Fenix 已预告 1 月 19 至 22 日在 SHOT Show 发布枪灯与勤务照明。照明与瞄准镜同属\"配件生态\"但非竞品，适合研究同场内容措辞与演示形式；在没有展位与授权前，不做联名宣称。",
+          "basis": "Helm 页面路径日期 2026-11-05 / SHOT Show 2027 会期 2027-01-19 至 22"
+        },
+        {
+          "id": "P20",
+          "title": "把\"质量岗位\"与\"套装定价\"变成内部评审输入",
+          "level": "观察",
+          "detail": "Primary Arms 把制造、质检、维修、产品运营合并到一个总监；Gun Digest 把全息镜、放大镜与座具打包给出一个公开价格。两件事都不能推断合作，但可转成 QC 流程与产品组合的内部评审题。",
+          "basis": "Gun Trade World 2026-11-18 / Gun and Tactical 2026-11-07"
+        },
+        {
+          "id": "P21",
+          "title": "罗马赛场正在发生，别把赛事热度当接触许可",
+          "level": "核心",
+          "detail": "世界杯总决赛 12/3-8 在罗马进行，30 余国 120 名射手争 12 金。正确动作是记录赛果与器材曝光，不向赛事组织临时投递样品或赞助请求；ISSF 的公开合作入口仍是 MOU 式服务角色，而非临时展位。",
+          "basis": "ISSF 官网 2026-12-01 / Xinhua 2026-12-04 / ISSF news/5330 2026-11-09"
+        },
+        {
+          "id": "P22",
+          "title": "青训资金与内容型资助是两个不同入口",
+          "level": "核心",
+          "detail": "MidwayUSA Foundation 12/1 为青少年射击队筹得 533,034.58 美元，SCI Foundation 12/3 用纪录片加教案做保育教育。前者显示队伍端资金活跃，后者显示内容资产的合作结构；两者都不是器材采购公告，只做 2027 提案素材。",
+          "basis": "MidwayUSA Foundation 2026-12-01 / PR Newswire 2026-12-03"
+        },
+        {
+          "id": "P23",
+          "title": "12 月欧洲渠道窗口：看展不摆摊",
+          "level": "常规",
+          "detail": "华沙 Hunting Expo 12/11-13 列出 Delta Optical 等光学参展商，Bersa 12/1 上线 169 至 199 美元红绿点产品线，Savage 12/2 九款新口径到货。距离开展只剩 7 天，不做临时参展；把展商结构与入门价位带回 2027 产品/渠道评审。",
+          "basis": "Ptak Warsaw Expo 2026-12-03 / The Outdoor Wire 2026-12-01 / AmmoSight 2026-12-02"
+        },
+        {
+          "id": "P24",
+          "title": "12/04 两条新证据只进结构样本层",
+          "level": "核心",
+          "detail": "联发科 x Ayar Labs 属于 AI 数据中心光互连，保泰精密属于半导体制程材料且为公司投稿。它们能说明台湾地区团队的角色分工与客户验证流程，不能证明瞄准镜品质，更不能写成 GUNBASE 合作。",
+          "basis": "MediaTek 官方稿 2026-12-02 / 中央社 2026-12-03 / 中央社财经讯息服务 2026-12-02"
+        }
+      ],
+      "windows": [
+        {
+          "date": "2026-11-27 ~ 29",
+          "item": "Walther Youth Cup 第 12 届（塞尔维亚 Smederevo）",
+          "gap": "今日开赛",
+          "action": "2026 实物赞助窗口已关闭；只观察赛果并为 2027 赛季留联系依据",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-11-23 ~ 28",
+          "item": "Purdey Game Cup（英国 Royal Berkshire）",
+          "gap": "剩 1 天",
+          "action": "赛后核实结果，准备 2027 奖品/体验区提案；本轮不接触",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-01",
+          "item": "第 15 届美洲射击锦标赛收官（利马）",
+          "gap": "4 天",
+          "action": "跟踪 12 个 LA28 配额与 208 个泛美席位归属，作为 2027 外联素材",
+          "tone": "blue"
+        },
+        {
+          "date": "2026-12-07",
+          "item": "ISSF 年度运动员公众选择奖揭晓",
+          "gap": "10 天",
+          "action": "观察传播数据，不借获奖者名义做暗示性背书",
+          "tone": "green"
+        },
+        {
+          "date": "2026-12-14",
+          "item": "ISSF 主席选举（罗马）",
+          "gap": "17 天",
+          "action": "治理敏感期，ESC/ISSF 线继续冻结至选举后复核",
+          "tone": "red"
+        },
+        {
+          "date": "2027-01-18 ~ 21",
+          "item": "SHOT Week Supplier Showcase / Reloaded",
+          "gap": "52 天",
+          "action": "供应链伙伴观察；Reloaded 展位费用需预算决策",
+          "tone": "blue"
+        },
+        {
+          "date": "2027-01-19 ~ 20",
+          "item": "SHOT Show 出口培训四场",
+          "gap": "53 天",
+          "action": "作为美国市场合规知识入口；不构成台湾地区卖方法律意见",
+          "tone": "blue"
+        },
+        {
+          "date": "2027-01-19 ~ 22",
+          "item": "SHOT Show 2027（拉斯维加斯）",
+          "gap": "53 天",
+          "action": "所有者做 go/no-go；无论是否参展都锁定 1 月集中外联",
+          "tone": "amber"
+        },
+        {
+          "date": "2027-02-12 ~ 14",
+          "item": "British Shooting Show 2027（NEC Birmingham）",
+          "gap": "77 天",
+          "action": "Nocpix 冠名已占；评估 2027 小体验位与 2028 赞助",
+          "tone": "green"
+        },
+        {
+          "date": "2026-11-28 ~ 29",
+          "item": "AAIHEX 2026 最后两天（阿联酋 Al Ain，11/25-29）",
+          "gap": "正在进行",
+          "action": "只观察射击器材板块与渠道类别；2027 展期与赞助规则未公开，不做临时接触",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-01",
+          "item": "第 15 届美洲锦标赛收官（秘鲁利马，11/21-12/1）",
+          "gap": "3 天",
+          "action": "观察 208 个泛美资格与 12 个 LA28 名额的归属；2026 实物赞助窗口已过",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-11",
+          "item": "SHOT Show 2027 印刷版新品目录资料截止",
+          "gap": "13 天",
+          "action": "参展 go/no-go、展位与新品种子须在此日前拍板；未授权不报名、不上传资料",
+          "tone": "red"
+        },
+        {
+          "date": "2026-12-03 ~ 08",
+          "item": "ISSF 世界杯总决赛（罗马，11/27 已办发布会）",
+          "gap": "距开幕 4 天",
+          "action": "观察赛事内容与合作露出；不追临时赞助，留作 2027 提案依据",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-11-30",
+          "item": "HS Produkt / Shooting Farm 顺延落点",
+          "gap": "明日",
+          "action": "并入 11/29 同批批准；本任务不代批、不投递",
+          "tone": "red"
+        },
+        {
+          "date": "2026-12-01",
+          "item": "HSCF 2027 早鸟宴席价截止",
+          "gap": "2 天",
+          "action": "只作预算与受众校准节点；未获授权不购票、不报名、不询问赞助位",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-07",
+          "item": "OVL 2027 邀请申请开放（至 2027-01-15）",
+          "gap": "8 天",
+          "action": "若决定走 airsoft 通道，先准备「供应商位 + 店家体验位」提案骨架；本轮不触达",
+          "tone": "amber"
+        },
+        {
+          "date": "2027-01-15 ~ 17",
+          "item": "HSCF 2027 世界狩猎博览会（德州 The Woodlands）",
+          "gap": "47 天",
+          "action": "与 SCI / SHOT 同期密集，列入排期冲突检查；不代替所有者决定参展",
+          "tone": "blue"
+        },
+        {
+          "date": "2027-01-20 ~ 23",
+          "item": "SCI 2027 大会（纳什维尔 Music City Center）",
+          "gap": "52 天",
+          "action": "与 SHOT Show 1/19-22 重叠；若推进需先做受众与合规边界清单",
+          "tone": "blue"
+        },
+        {
+          "date": "2026-12-03 ~ 08",
+          "item": "ISSF 世界杯总决赛（意大利罗马）",
+          "gap": "3 天后开赛",
+          "action": "观察参赛名单、器材与媒体曝光；不临时塞赞助，延续 2027 提案准备",
+          "tone": "amber"
+        },
+        {
+          "date": "2027-01-19 ~ 22",
+          "item": "SHOT Show 2027（拉斯维加斯）与 Fenix 战术照明新品预告",
+          "gap": "约 50 天",
+          "action": "归档新品与演示形式，作为 2027 内容/IW 邻接品类观察点；无展位不宣称参与",
+          "tone": "blue"
+        },
+        {
+          "date": "2026-12-03 ~ 08",
+          "item": "ISSF 世界杯总决赛（意大利罗马）",
+          "gap": "今日进行中",
+          "action": "只观察赛果与器材曝光，锁定 2027 提案素材；不做临时赞助或投递",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-03 ~ 05",
+          "item": "Sheikh Ali Sabah Al-Salem 射击杯（科威特）",
+          "gap": "剩 1 天",
+          "action": "记录中东持牌靶场类别信号；科威特已有 Sales 归属对象，Marketing 不接触",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-11 ~ 13",
+          "item": "Hunting Expo 2026（波兰华沙 Ptak Expo）",
+          "gap": "7 天",
+          "action": "展后收集光学展商与价位结构，作为 2027 渠道图谱输入；不宣称参展",
+          "tone": "amber"
+        },
+        {
+          "date": "2026-12-14",
+          "item": "ISSF 主席选举（罗马）",
+          "gap": "10 天",
+          "action": "治理敏感期维持冻结观察，不借选举结果做合作表述",
+          "tone": "amber"
+        },
+        {
+          "date": "2027-01-19 ~ 22",
+          "item": "SHOT Show 2027（拉斯维加斯）",
+          "gap": "约 46 天",
+          "action": "官网日期已确认；请所有者就展位/外联周做 go/no-go，本轮不代批",
+          "tone": "blue"
+        },
+        {
+          "date": "2026-11-28 ~ 29（已结束）",
+          "item": "长三角光电模拟射击公开赛（常州）",
+          "gap": "已结束",
+          "action": "只作品类复盘；内地赛事不作为 GUNBASE 定位先例",
+          "tone": "blue"
+        }
+      ],
+      "dedupNotice": [
+        "Sabatti S.p.A. 与 ASV Prins Hendrik 本轮再次检索后仍写「本轮未检得该机构独立公开动态」；凤凰杯、Primary Arms、EOTech x Unity、UFORCE x AerosoarX、东友／雷虎与 TASTI 为本轮新对象，一个机构一个归属方，30 天锁定期不变。",
+        "归属表 33 条联系人中 31 条 owner=GB-Sales（16 sent／17 queued 口径见本机表），Marketing 一律跳过、只做类别情报反哺；第 32 条为 GB-Marketing 的 Sabatti 与 Prins Hendrik，第 33 条为退信记录。新增六个对象均为未触达／未分配或标杆参考，未写入任何真实邮箱。",
+        "本轮上下文 10:16 注入、10:20 完成并发布；调度 08:10，+130 分钟，按守门 +120 分钟口径属缺交（补跑）。generatedAt 与 dataNote 均如实记录，未倒填。",
+        "已读指令板 · 2026-11-29 22:05（当前生效版）：D-34（补齐海湾／以色列／埃及池，due 11-30 18:00）、D-35（09:30 前推批与四封争两个落点，due 11-30 09:30）与 G-74／G-75（Marketing M2／M3 零实发，11-30 08:30 硬截止）均属发信与队列线；本任务只研究与发布，不发邮件、不改队列、不代批。",
+        "已读指令板 · 2026-11-28 22:55（终局版）；G-48 要求核对 11-28 两封 IMAP INTERNALDATE 与队列一致性，G-49 要求日报写明逐封实际投递时刻与迟到原因；D-28（Date 头 -0000）与 D-29（09:30 前推批）属发信线动作，本任务纯情报发布，不执行、不代批。",
+        "本轮自动化上下文触发 09:29、实际完成 09:34；调度 08:10，按守门口径判延迟，不倒填、不伪称按时。",
+        "Sarsilmaz / Poligon Metropol 按指令板记为 11-28 已投递，HS Produkt / Shooting Farm 记为 11-30 待批落点；一个机构一个归属方、30 天锁定期照旧，真实邮箱不写入本文件。",
+        "已读指令板 · 2026-11-27 21:14（终局版）；D-24 要求 M1 在 08:10 准点发布，本轮系统触发 08:25、实际完成时间见 generatedAt，按守门口径判延迟并如实记录。",
+        "D-23（M2 两封邀约批准与投递）与 D-26（入队脚本接入归属表）属发信与队列任务，本任务按内容边界不发邮件、不改队列、不代批。",
+        "Sabatti S.p.A. 与 ASV Prins Hendrik 仍为 GB-Marketing 归属；本轮检索未检得两家机构近 30 天独立公开动态，不制造新由头、不重复触达。",
+        "ESC/ISSF 治理敏感期判断继承 11-27：11-20 CAS 决定与 12-14 选举前不接触 ESC；本轮 ISSF 新增的两条为赛事结果报道，不构成合作入口。",
+        "AAIHEX 中东线索只做类别情报；阿联酋、科威特、黎巴嫩已发对象归 GB-Sales，30 天锁定期内 Marketing 一律跳过。",
+        "Sabatti S.p.A.（GB-Marketing，11-23 16:30 已投递）与 ASV Prins Hendrik（GB-Marketing，11-23 18:00 已投递）严禁重发；两者官网本轮未检得近 30 天新动态，不制造新由头。",
+        "Sales 已发/已入队 24 家 + Marketing 已发 2 家，共 26 家在 30 天锁定期内；Marketing 只做类别情报反哺，不触达。",
+        "本轮新增的 ESC、ISSF、NSSF/SHOT Show、Walther、Purdey 均标 owner=未分配；按 D-03 需所有者批准后才可入队，本任务不发对外邮件、不改发送队列。",
+        "指令板 D-03 要求 18:00 前交付 ≥3 个真实协会/俱乐部/媒体对象（含官网 URL、联系依据、当地净空窗）；本条目的 ESC / ISSF / SHOT Show / Walther / Purdey / SCI / 英国射击展可供 M2 另线筛选，是否入队由所有者决定。",
+        "15 时新增的 SCI、英国射击展、Ecoaims 均标 owner=未分配、contact=uncontacted；本任务只研究、不改发送队列、不发对外邮件。",
+        "ESC / ISSF 线因 11-20 CAS 决定与 12-14 选举进入治理敏感期，建议 M2 另线暂缓把 ESC 列入本轮入队名单。",
+        "D-12（due 08:30）要求 Marketing 另线写出 2026-11-26.json 队列（≥3 个对象，含官网 URL、联系依据、当地净空窗、去重核对）；本任务 M1 只研究与发布，不写队列、不发邮件。SCI / 英国射击展 / Ecoaims 已在对象池内，ESC / ISSF 继续暂缓至 12-14 选举后。",
+        "今日新增 4 个对象均标 owner=参考、contact=reference，属标杆与定位证据，不进入外联队列；没有把 Leupold、Viridian、KINKO、Leapers 写成 GUNBASE 合作伙伴或供应链关系。",
+        "Sabatti 与 Prins Hendrik 官网本轮再次核对，10 月 27 日至 11 月 26 日无独立公开动态；不因 M2 连续缺交而编造新的触达由头。",
+        "D-06（台湾地区 airsoft 定位、发台湾邮件一律繁体）是发给 Sales 的指令；本 M1 只按品牌定位铁律处理 Taiwan-based 表述，不代 Sales 执行邮件语言规则。",
+        "本轮归属表复核仍为 26 家（GB-Sales 24 / GB-Marketing 2），状态 sent 18、queued 8；新增 2 个对象 owner=未分配，且仅为标杆参考，Marketing 不得触达。",
+        "Sabatti S.p.A. 与 ASV Prins Hendrik 于 11-27 再次检索，本轮未检得该机构独立公开动态；两封 11-26 已批准邀约仍零投递，按 D-19 须由所有者决定重发或作废，本任务不发邮件、不改队列。",
+        "ESC / ISSF 线因 11-20 CAS 决定与 12-14 主席选举处于治理敏感期，继续暂停接触；本轮仅记录 ISSF 官网赛果与大会数据，不评价争议立场。",
+        "已读指令板 · 2026-11-27 09:59；本条 M1 为补跑（非 08:10 定时执行），generatedAt 已如实标注实际时刻与迟到分钟数。",
+        "HSCF（1/15-17，德州 The Woodlands）与 SCI / SCI Foundation（1/20-23，纳什维尔）是不同主体、不同会期与城市，分别独立记录；两者均未命中本机 outbound_owners.json 的 32 条归属记录。",
+        "同日二次增量说明：首次 09:34 只在本地生成、未上线；本轮在同一 days[0] 原地补强并如实更新 generatedAt，不另建 11-29 卡片，历史 11-28/11-27/11-26/11-25/11-23 完整保留。",
+        "已读指令板 · 2026-11-30 21:08 (GMT+8)（含 12-01 14:56 守门段）；D-41 要求 12-01 08:10 前情报落盘，本轮 12-04 仍为恢复后补跑，未伪称按时。本任务只研究、不发邮件、不改队列、不代批。",
+        "本机归属表 updatedAt 2026-12-01 14:36：34 条联系人中 GB-Sales 32 条（含 12-01 新增 Ksmail）、GB-Marketing 2 条（Sabatti 与 ASV Prins Hendrik，状态 queued）。Marketing 一律跳过 Sales 领地，只做类别情报反哺；本轮新增 9 个对象均为 uncontacted/reference，未写任何真实邮箱。",
+        "截至本轮发布，线上 gb-market-intel.js days[] 只有 11-30/29/28/27/26/25/23 七日，未见 12-01、12-02、12-03 条目；而指令板 12-01 14:56 守门记当日 M1 准时。存在线上文件回退或未提交风险，已列为升级项，不在本任务里回补他人卡片。",
+        "Sabatti、ASV Prins Hendrik、HS Produkt、Shooting Farm 与 AAIHEX 展后本轮复检后均写『本轮未检得独立公开动态』，不编造、不把官网常态页当新动态。",
+        "中国内地赛事与品牌只能作品类观察，不得作为 GUNBASE（Taiwan-based）定位先例；对外身份写 Taiwan-based / based in Taiwan，不与国家并列、不做政治表述。"
+      ],
+      "escalations": [
+        {
+          "item": "D-35：09:30 前推批未由本任务代办，11-30 四封待批争两个落点",
+          "why": "批准权归所有者；本任务按内容边界只做研究，不得替 Marketing 推批或选落点",
+          "blocks": "11-30 Marketing 两封额度如何分配，以及 M2／M3 是否再次零投递",
+          "v": "model"
+        },
+        {
+          "item": "D-34：海湾／以色列／埃及对象池缺口需发信线在 18:00 前补齐",
+          "why": "本轮新增对象多为赛事与台湾地区跨领域样本，不能替代区域渠道池；不能把研究名单当发信名单",
+          "blocks": "后续区域邀约是否有足够可选对象",
+          "v": "model"
+        },
+        {
+          "item": "M1 本轮 +130 分钟：需所有者核查 08:10 定时触发未落盘原因",
+          "why": "上下文 10:16 才注入，实际 10:20 完成；按守门 +120 分钟口径属缺交，不能只写「已交付」",
+          "blocks": "21:00 打卡把本条判为按时还是补跑，以及前置告警何时安装",
+          "v": "model"
+        },
+        {
+          "item": "D-28：发信 Date 头 -0000 的脚本修正（due 今日 09:00）",
+          "why": "指令板要求改动前后各一行代码与一封实测对照；属发信线整改，本任务不能代改发信脚本",
+          "blocks": "发信时间戳可信度与 M3 打卡证据"
+        },
+        {
+          "item": "D-29：09:30 前推批与 11-30 落点并入同批批准",
+          "why": "批准权只在所有者；HS Produkt / Shooting Farm 不得由情报任务代批或自行外发",
+          "blocks": "11-30 两个落点能否兑现"
+        },
+        {
+          "item": "D-27：台账与 IMAP 差异需为 0，并预检 Q014-Q016",
+          "why": "指令板写明 11-28 22:50 已重建台账，Sales 只做增量校验不得覆盖；本任务只做归属留痕",
+          "blocks": "11-30 09:30 前的发信排期"
+        },
+        {
+          "item": "SHOT Show 2027 参展 go/no-go 与 12 月 11 日新品目录截止",
+          "why": "官方明确印刷目录截止日，展位与资料上传需要预先决定；费用、资质与样品成本超出 AI 决策范围",
+          "blocks": "1 月展会窗口与新品种子"
+        },
+        {
+          "item": "AAIHEX 2027 中东渠道位是否列入预算",
+          "why": "2026 展已聚合 1020 家品牌与 50 国，但 2027 展期、赞助与参展规则未见公开信息，且中东已发对象属 Sales",
+          "blocks": "中东渠道图谱转方案"
+        },
+        {
+          "item": "跨领域国际奖在资质材料中的使用边界",
+          "why": "资策会 R&D 100 可核实但属智慧眼镜与制造 AI，不是同品类射击光学背书",
+          "blocks": "品牌证据页措辞"
+        },
+        {
+          "item": "是否授权接触 ESC 的青训 / 挑战赛器材支持窗口",
+          "why": "媒体放大与 20 万欧元成员协会发展拨款同时存在，但企业合作通道未见公开规则",
+          "blocks": "欧洲协会线从情报转提案"
+        },
+        {
+          "item": "SHOT Show 2027 参展 go / no-go",
+          "why": "酒店紧张、11 月多项截止已过，展位与预算需立即决定",
+          "blocks": "1 月外联与体验式展位打法"
+        },
+        {
+          "item": "Purdey 2027 Game Cup 是否预留奖品 / 体验位预算",
+          "why": "2026 赛事已开赛，只有转 2027 才谈得动",
+          "blocks": "英国持牌靶场线"
+        },
+        {
+          "item": "D-03 的真实对象池是否批准入队（≥3 个）",
+          "why": "本任务只研究不触达；M2 另线须经所有者批准后才可发信，且不得重发 11-23 两封",
+          "blocks": "Marketing 今日 0/2 封邀约的后续推进"
+        },
+        {
+          "item": "ESC / ISSF 协会线是否暂缓接触至 12-14 选举后",
+          "why": "11-20 CAS 驳回临时申请，纪律决定继续公开；GUNBASE 不评价争议，但时机风险明确",
+          "blocks": "协会线提案与 M2 入队筛选"
+        },
+        {
+          "item": "SCI 与英国射击展是否进入下一轮提案名单",
+          "why": "SCI 有 2026-2028 实施计划、英国展有明确赞助咨询入口，但都未经授权且与我方主业关联强弱不同",
+          "blocks": "15 时新增两个对象的后续推进"
+        },
+        {
+          "item": "D-12 是否由 M2 另线在今日 08:30 前落盘 2026-11-26.json 队列（≥3 对象）",
+          "why": "对象池已有 17 个含 URL 的候选，连续两日 0 封入队不能再归因于无对象",
+          "blocks": "M2 / M3 邀约达成率"
+        },
+        {
+          "item": "是否把本轮三级合作模板转给 M4 创意合作研究",
+          "why": "Viridian 标识联名、Leupold 指定用镜、Burris 限时捆绑均为 11 月可核实的真实结构",
+          "blocks": "联名提案从情报转创意方案"
+        },
+        {
+          "item": "D-19：11-26 两封已批准邀约零投递，16:00 前定重发或作废",
+          "why": "两封 14:19:35 获批但 11-26/11-27 IMAP Sent 均为 0；重发须重查 7 天去重与当地净空窗， Marketing 无权自行决定",
+          "blocks": "M2/M3 连续性与客户体验"
+        },
+        {
+          "item": "D-18：明日 08:10 M1、08:30 M2（≥2 对象）、08:00 M4 三项须恢复",
+          "why": "指令板已把三项列为缺交，「对象不足」不再作为 M2 免责理由，情报线已有 19 个附 URL 候选",
+          "blocks": "Marketing 三项打卡达成率"
+        },
+        {
+          "item": "HSCF / SCI / SHOT 三展同期：2027 参展预算与目标受众需所有者拍板",
+          "why": "1/15-23 三个北美展会密集且 HSCF 早鸟 12/1 截止；本轮只能给日历与冲突标注，无权代报名或代询赞助",
+          "blocks": "M2/M3 对象池与预算分配；未拍板前一律不触达这三个新对象"
+        },
+        {
+          "item": "线上 M1 打卡依据以 generatedAt 为准，不能只看本机文件 mtime",
+          "why": "本机 11-29 卡片 09:34 已生成但线上仍是 11-28；同日二次触发直到本轮才发布，若按本机 mtime 会误判已按时上线",
+          "blocks": "Team 21:00 按 M1 打卡核对的公正性与证据一致性"
+        },
+        {
+          "item": "M1 12-04 补跑迟到：需所有者查 08:10 自动化未落盘原因",
+          "why": "上下文 10:12 注入，实际完成 2026-12-04 10:19，相对调度 +129 分钟；按守门 +120 分钟口径属缺交（恢复后补跑），不能只写『已交付』",
+          "blocks": "21:00 Team 按 generatedAt 打卡的判定，以及 D-41 时点前置要求能否闭环",
+          "v": "model"
+        },
+        {
+          "item": "线上 days[] 缺 12-01 至 12-03 三日条目",
+          "why": "本轮线上基底只有 11-30 及更早七日，与指令板 12-01 守门『M1 准时』证据不一致；本机文件同样只有七日",
+          "blocks": "M1 连续性与 21:00 打卡证据链；需要 Team 核查是否被旧提交覆盖",
+          "v": "model"
+        },
+        {
+          "item": "线上指令板版本旧于本机副本",
+          "why": "线上 raw gb-directives.md 仍停在 11-28 守门段，本机含 11-30 21:08 签发与 12-01 14:56 守门段；本轮按本机较新版本执行并如实记录",
+          "blocks": "三线对『当前生效指令』的一致理解，需 Team 统一发布",
+          "v": "model"
+        },
+        {
+          "item": "SHOT Show 2027 go/no-go 与 1/19-22 外联窗口",
+          "why": "官网已确认展期，但展位/酒店预算、行业资质与当地合规未拍板；11 月多个截止节点已过",
+          "blocks": "2027 年 1 月是否参展、是否只做展期集中外联",
+          "v": "model"
+        },
+        {
+          "item": "新增中东与青训线索是否授权进入下一轮外联研究",
+          "why": "科威特射击俱乐部与 MidwayUSA Foundation 均为公开可核实的类别信号，但前者所在国家已有 Sales 归属对象，后者没有供应商招募信息",
+          "blocks": "是否扩池、由谁持有，以及预算与合规边界；本轮不接触",
+          "v": "model"
+        }
+      ],
+      "dataNote": "今日新增 18 条动态，均附日期、来源与 URL；检索窗口 2026-11-04 至 12-04，来源包括 ISSF 官网 news/5360、新华社英文 12/04、PR Newswire 12/03、MidwayUSA Foundation 官网 12/01、Kuwait Times 12/01、Ptak Warsaw Expo 官网 12/03、The Outdoor Wire 12/01、AmmoSight 12/02、MediaTek 官网 12/02、中央社 12/02 与 12/03、现代快报 12/01。每条均在本轮实际打开核对；Bersa 与 Savage 分别以 The Outdoor Wire 原稿与转引稿标注，保泰精密标注为公司投稿式讯息，长三角光电赛明确为内地品类观察而非定位先例。 定位证据继承 19 条并新增 2 条：MediaTek x Ayar Labs 数据中心光互连设计定案、保泰精密 EUV Pellicle 公司投稿订单消息，均标为跨领域结构案例，不是枪用光学同品类背书，不改变 Made in Taiwan 33% 的诚实结论；新增打法 B14。 归属表、生产商与枪店俱乐部名录只在本机读取；GB-Sales 32 条一律跳过，真实邮箱未写入本文件或任何公开仓库。Sabatti、Prins Hendrik、HS Produkt、Shooting Farm 与 AAIHEX 展后均如实写本轮未检得独立公开动态。 已读指令板 · 2026-11-30 21:08（含 12-01 14:56 守门），D-41 时点要求继续生效；线上指令板比本机旧，已列升级。M1 调度 08:10，上下文 10:12 注入，本轮 2026-12-04 10:19 完成，按守门 +120 分钟口径属缺交（恢复后补跑），generatedAt 如实记录。线上 days[] 缺 12-01 至 12-03 条目，本轮不代补、不删除任何历史。"
+    },
+    {
       "date": "2026-11-30",
       "weekday": "周一",
       "generatedAt": "2026-11-30 10:20 (GMT+8) · 调度 08:10；自动化上下文 10:16 注入，实际检索、生成与发布完成于 10:20，相对调度 +130 分钟，按守门 +120 分钟口径属缺交（本条为恢复后补跑）；如实标注，不伪称按时，线上以本条 generatedAt 为准",
