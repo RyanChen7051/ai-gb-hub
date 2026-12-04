@@ -7,6 +7,90 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:31:22",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "待审",
+          "messageId": "",
+          "note": "两封非交易型合作信全文+双时区落点预览：Freischütz Haberskirch-Unterzell（DE）/ Capital Shooting Range Budapest（HU）。队列 approved=false，对外实发 0 封。Agent Mail 日配额剩余 48/50。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "周三",
+      "quotaUsed": 5,
+      "quotaTotal": 50,
+      "previewUsed": 0,
+      "entries": [
+        {
+          "time": "16:30:10",
+          "agent": "AI-GB-Sales",
+          "to": "obchod@kolimator.sk",
+          "subject": "Taktická optika pre TOFIN s.r.o. – 93 položiek",
+          "type": "开发信",
+          "mode": "云端 GitHub Actions（cloud worker）",
+          "status": "已发送",
+          "messageId": "<179620021454.2200.6464649637444213788@gunbase-optics.com>",
+          "note": "斯洛伐克 TOFIN s.r.o.；云端 sent_log Q001 与 IMAP Sent 双证一致。"
+        },
+        {
+          "time": "17:15:10",
+          "agent": "AI-GB-Marketing",
+          "to": "info@fsg-prien.de",
+          "subject": "Prien 1616, optics at 50 m",
+          "type": "合作信",
+          "mode": "云端 GitHub Actions（marketing_cloud）",
+          "status": "已发送",
+          "messageId": "<179620291871.2063.2990196420028819514@gunbase-optics.com>",
+          "note": "所有者 12-02 13:31 回复「发」批准；11-29 起草，正文未改。"
+        },
+        {
+          "time": "17:15:20",
+          "agent": "AI-GB-Sales",
+          "to": "kavur@kavur.hr",
+          "subject": "Optika za Kavur-Arma d.o.o.",
+          "type": "开发信",
+          "mode": "云端 GitHub Actions（cloud worker）",
+          "status": "已发送",
+          "messageId": "<179620292063.2194.13046184283248004426@gunbase-optics.com>",
+          "note": "克罗地亚 Kavur-Arma d.o.o.；云端 sent_log Q002 与 IMAP Sent 双证一致。"
+        },
+        {
+          "time": "18:00:10",
+          "agent": "AI-GB-Sales",
+          "to": "info@gabilondosport.com",
+          "subject": "Óptica para Gabilondo Sport",
+          "type": "开发信",
+          "mode": "云端 GitHub Actions（cloud worker）",
+          "status": "已发送",
+          "messageId": "<179620561638.2068.13475783744851170045@gunbase-optics.com>",
+          "note": "18:00:32 硬退信 550 5.1.1 User unknown；官网公开地址 armeriagabilondo@，已抑制旧地址，待所有者裁决是否改址重发。"
+        },
+        {
+          "time": "18:45:27",
+          "agent": "AI-GB-Marketing",
+          "to": "info@sv-westerpark.nl",
+          "subject": "Amsterdam 50 m line, ten stands",
+          "type": "合作信",
+          "mode": "云端 GitHub Actions（marketing_cloud）",
+          "status": "已发送",
+          "messageId": "<179620835408.2066.6214293567816850926@gunbase-optics.com>",
+          "note": "批准落点当地 13:45（北京 20:45），实际 18:45 发出，早 2 小时；plan_reached 日期/时刻口径待复核。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "weekday": "周二",
       "quotaUsed": 4,
