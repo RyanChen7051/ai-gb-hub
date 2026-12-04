@@ -108,8 +108,8 @@ window.GB_EMAIL_LOG = {
       "salesTarget": 6,
       "marketingTarget": 2,
       "ledgerSource": "IMAP Sent SINCE 04-Dec-2026 实读 0 封（Sales 侧）+ 本台账 6 条入队记录 + send_queue_state 队列实读（Q027-Q032 状态 queued）+ 今晨 08:38 followup_sender 24 条全部 GATE_BLOCKED G4_WINDOW（未出站）",
-      "ledgerCheckedAt": "2026-12-04 11:35 (GMT+8)",
-      "quotaNote": "截至 2026-12-04 11:35 (GMT+8) 对外实发 0 封，Sales 配额用量 0/6、账号 0/50；6 封跟进信已入队，等欧洲当地 08:30-09:30 窗口（北京 15:30-16:30）由每小时 tick 派发。入队不等于送达，不计入 quotaUsed。",
+      "ledgerCheckedAt": "2026-12-04 11:32 (GMT+8)",
+      "quotaNote": "截至 2026-12-04 11:32 (GMT+8) 对外实发 0 封，Sales 配额用量 0/6、账号 0/50；6 封跟进信已入队，等欧洲当地 08:30-09:30 窗口（北京 15:30-16:30）由每小时 tick 派发。入队不等于送达，不计入 quotaUsed。",
       "marketingNote": "两封已获所有者 08:35:17 批准（云端 approved=true、sent_log=[]），云端 pending 两条缺 planBj 待补；对外实发 0 封。",
       "salesNote": "AI-GB-Sales 2026-12-04：调度 09:00，本次 11:27 启动（+147 分钟），按判定口径属缺交，如实标注未伪称按时。当日实发 0 封、入队 6 封（Q027-Q032，用满 salesDailyMax=6，未超发）；原因：执行时点欧洲当地 04:29，六个目标全部在净空窗外，按硬约束不硬发；台湾唯一可选对象 Ksmail 受 7 天去重（12-01 已发，解锁 12-08），今日无 zh-TW 邮件可发。去重：owners 表 34 条逐条比对，5 条命中均为 GB-Sales 自持，无 Marketing 冲突。合规修补：今日 28 份 D7 正文中残留的「FOB / EXW terms and a 50% deposit」已全部清除。",
       "queuedToday": 6
