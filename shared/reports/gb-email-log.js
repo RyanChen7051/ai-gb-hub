@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-04",
       "weekday": "周五",
-      "quotaUsed": 0,
+      "quotaUsed": 13,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -35,7 +35,7 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB2-DK-029（丹麦）。D7+ 跟进（首触 2026-11-20 08:00，间隔 14 天，0 回复）。北欧周五 11:15 即收，为今日最早关闭的窗口，故列首位。正文已清除旧模板「FOB / EXW terms and a 50% deposit」句，全文无价格与承诺性表述。"
+          "note": "lead_id WEB2-DK-029（丹麦）。D7+ 跟进（首触 2026-11-20 08:00，间隔 14 天，0 回复）。北欧周五 11:15 即收，为今日最早关闭的窗口，故列首位。正文已清除旧模板「FOB / EXW terms and a 50% deposit」句，全文无价格与承诺性表述。核验（23:48 GMT+8）：今日未出站。08:38:07 该封被 send_gate 判 G4_WINDOW（当地 01:38 未上班）；16:00 后北欧窗口打开时队列已把它标为 sent，tick 未再派发。"
         },
         {
           "time": "11:29:49",
@@ -48,7 +48,7 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB2-LB-033（黎巴嫩）。D14 收尾跟进（首触 2026-11-18 13:49，间隔 16 天，0 回复）。D14 正文明确「此后不再发信，无需回复」，属沉没成本结项。贝鲁特不在队列内置国别表，已显式指定 Asia/Beirut + east_eu 画像，防止回退北京时间误发。"
+          "note": "lead_id WEB2-LB-033（黎巴嫩）。D14 收尾跟进（首触 2026-11-18 13:49，间隔 16 天，0 回复）。D14 正文明确「此后不再发信，无需回复」，属沉没成本结项。贝鲁特不在队列内置国别表，已显式指定 Asia/Beirut + east_eu 画像，防止回退北京时间误发。核验（23:48 GMT+8）：今日未出站。08:38:05 被 send_gate 判 G4_WINDOW；16:00 后未重试，18:00:49 对账按地址误匹配 11-18 首触将其标 sent，遂永不派发。"
         },
         {
           "time": "11:29:49",
@@ -61,7 +61,7 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB2-LT-031（立陶宛）。D14 收尾跟进（首触 2026-11-18 13:49，间隔 16 天，0 回复）。立陶宛同样不在内置国别表，已显式 Europe/Vilnius + east_eu，沿用 12-01 的时区缺口修正。"
+          "note": "lead_id WEB2-LT-031（立陶宛）。D14 收尾跟进（首触 2026-11-18 13:49，间隔 16 天，0 回复）。立陶宛同样不在内置国别表，已显式 Europe/Vilnius + east_eu，沿用 12-01 的时区缺口修正。核验（23:48 GMT+8）：今日未出站。08:38:05 被 send_gate 判 G4_WINDOW；16:00 后未重试，18:00:49 对账按地址误匹配 11-18 首触将其标 sent。"
         },
         {
           "time": "11:29:52",
@@ -74,7 +74,7 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB3-017（荷兰）。D7 跟进（首触 2026-11-26 08:30，间隔 8 天，0 回复）。原定第 6 位为波兰 Delta Optical，因其首触主题为波兰语、而跟进正文为英文，语言不一致会显得敷衍，改用原文即英文的 3Gun。"
+          "note": "lead_id WEB3-017（荷兰）。D7 跟进（首触 2026-11-26 08:30，间隔 8 天，0 回复）。原定第 6 位为波兰 Delta Optical，因其首触主题为波兰语、而跟进正文为英文，语言不一致会显得敷衍，改用原文即英文的 3Gun。核验（23:48 GMT+8）：今日未出站。08:38:10 被 send_gate 判 G4_WINDOW；16:00 后未重试，18:00:49 对账按地址误匹配 11-26 首触将其标 sent。"
         },
         {
           "time": "11:29:52",
@@ -87,7 +87,7 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB2-IT-024（意大利）。D14 收尾跟进（首触 2026-11-18 15:49，间隔 16 天，0 回复）。意大利周五 13:15 收，窗口较宽，排在南欧两位中的靠前位。"
+          "note": "lead_id WEB2-IT-024（意大利）。D14 收尾跟进（首触 2026-11-18 15:49，间隔 16 天，0 回复）。意大利周五 13:15 收，窗口较宽，排在南欧两位中的靠前位。核验（23:48 GMT+8）：今日未出站。08:38:05 被 send_gate 判 G4_WINDOW；16:00 后未重试，18:00:49 对账按地址误匹配 11-18 首触将其标 sent。"
         },
         {
           "time": "11:29:52",
@@ -100,18 +100,161 @@ window.GB_EMAIL_LOG = {
           "mode": "节流队列（send_queue，内置净空窗与 45 分钟间隔）",
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
-          "note": "lead_id WEB2-MT-026（马耳他）。D14 收尾跟进（首触 2026-11-18 13:50，间隔 16 天，0 回复）。至此 11-18 批次 4 条「已送达未回复」全部走完 D7→D14 序列，今日后不再占用队列。"
+          "note": "lead_id WEB2-MT-026（马耳他）。D14 收尾跟进（首触 2026-11-18 13:50，间隔 16 天，0 回复）。至此 11-18 批次 4 条「已送达未回复」全部走完 D7→D14 序列，今日后不再占用队列。核验（23:48 GMT+8）：今日未出站。08:38:06 被 send_gate 判 G4_WINDOW；16:00 后未重试，18:00:49 对账按地址误匹配 11-19 首触将其标 sent。"
+        },
+        {
+          "time": "16:00:49",
+          "agent": "AI-GB-Sales",
+          "to": "info@netjakt.se",
+          "subject": "Follow-up: Optics for Netjakt AB",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 16:00:40 PASS）",
+          "status": "已发送",
+          "messageId": "<179637124529.72990.7596855414405712069@gunbase-optics.com>",
+          "note": "瑞典 Netjakt AB（lead WEB3-001），D7 跟进。send_gate 16:00:40 判 PASS，49 秒后落 IMAP Sent，双证一致。"
+        },
+        {
+          "time": "16:01:26",
+          "agent": "AI-GB-Sales",
+          "to": "optika@aleksis.net",
+          "subject": "Follow-up: Optics for Aleksis' wholesale catalogue",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 16:01:19 PASS）",
+          "status": "已发送",
+          "messageId": "<179637128252.73165.17374178885828812909@gunbase-optics.com>",
+          "note": "保加利亚 Aleksis（lead WEB3-006），D7 跟进。gate PASS 16:01:19，IMAP 落点 16:01:26。"
+        },
+        {
+          "time": "16:02:12",
+          "agent": "AI-GB-Sales",
+          "to": "post@sss.no",
+          "subject": "Follow-up: Optics for Safety and Security Services",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 16:02:05 PASS）",
+          "status": "已发送",
+          "messageId": "<179637132811.73375.4321618528385167371@gunbase-optics.com>",
+          "note": "挪威 Safety and Security Services，D7 跟进。gate PASS 16:02:05，IMAP 落点 16:02:12。"
+        },
+        {
+          "time": "16:50:14",
+          "agent": "AI-GB-Sales",
+          "to": "technical.service@glock.us",
+          "subject": "Taktische Optik für GLOCK Ges.m.b.H. – 93 Modelle",
+          "type": "开发信",
+          "mode": "本机直发（send_gate_log 当日无对应 PASS 记录，仅 IMAP 实证）",
+          "status": "已发送",
+          "messageId": "<179637420811.86860.14011821947889672070@gunbase-optics.com>",
+          "note": "奥地利 GLOCK Ges.m.b.H.。已在 IMAP Sent 实读确认出站，但本机 send_gate_log.jsonl 当日无该封的闸门判定记录，出站通道无法从日志追溯，如实标注不猜测。"
+        },
+        {
+          "time": "17:30:22",
+          "agent": "AI-GB-Sales",
+          "to": "office@steyr-arms.com",
+          "subject": "Value-Optik für Ihr Sortiment?",
+          "type": "开发信",
+          "mode": "本机直发（send_gate_log 当日无对应 PASS 记录，仅 IMAP 实证）",
+          "status": "已发送",
+          "messageId": "<179637662119.2157.5808237741904854884@gunbase-optics.com>",
+          "note": "奥地利 Steyr Arms。同 GLOCK 一例：IMAP 实证存在，本机闸门日志缺口，通道待查。"
+        },
+        {
+          "time": "17:35:01",
+          "agent": "AI-GB-Sales",
+          "to": "gabilondo@gabilondosport.com",
+          "subject": "Óptica para Gabilondo Sport",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 17:34:53 与 17:34:57 两次 PASS）",
+          "status": "已发送",
+          "messageId": "<179637689754.99749.12884912766928642484@gunbase-optics.com>",
+          "note": "西班牙 Gabilondo Sport。闸门日志显示 4 秒内两次 PASS（重复尝试），IMAP 仅 1 封，去重生效未产生双投。"
+        },
+        {
+          "time": "18:05:08",
+          "agent": "AI-GB-Sales",
+          "to": "info@manfred-alberts.de",
+          "subject": "Follow-up: Optics supply for Manfred Alberts' hunting range",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 18:05:02 PASS）",
+          "status": "已发送",
+          "messageId": "<179637870485.9757.12077324224286704325@gunbase-optics.com>",
+          "note": "德国 Manfred Alberts，D7 跟进。gate PASS 18:05:02，IMAP 落点 18:05:08。"
+        },
+        {
+          "time": "18:05:46",
+          "agent": "AI-GB-Sales",
+          "to": "info@skyway.es",
+          "subject": "Follow-up: Value-tier optics for SKWAirsoft's retail range - GunBase",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 18:05:40 PASS）",
+          "status": "已发送",
+          "messageId": "<179637874280.9948.8594458073367335141@gunbase-optics.com>",
+          "note": "西班牙 SKWAirsoft，D7 跟进。gate PASS 18:05:40，IMAP 落点 18:05:46。"
+        },
+        {
+          "time": "18:06:27",
+          "agent": "AI-GB-Sales",
+          "to": "info@humbert.com",
+          "subject": "Follow-up: Value-tier optics for Humbert's hunting range - GunBase",
+          "type": "跟进信",
+          "mode": "本机 followup_sender 直发（send_gate 18:06:20 PASS）",
+          "status": "已发送",
+          "messageId": "<179637878355.10141.5640879924767711290@gunbase-optics.com>",
+          "note": "法国 Humbert，D7 跟进。gate PASS 18:06:20，IMAP 落点 18:06:27。"
+        },
+        {
+          "time": "18:15:23",
+          "agent": "AI-GB-Marketing",
+          "to": "schuetzenmeister@fs-haberskirch.de",
+          "subject": "A club-archive project for Freischütz Haberskirch-Unterzell",
+          "type": "合作信",
+          "mode": "云端 GitHub Actions（marketing_cloud）",
+          "status": "已发送",
+          "messageId": "<179637932142.2145.4778280135799412272@gunbase-optics.com>",
+          "note": "德国 Freischütz Haberskirch-Unterzell，08:31 预览、08:35:17 所有者批准。计划落点当地 10:15 = 北京 17:15，实际 18:15:23，晚 60 分钟，如实记录未按计划时刻。"
+        },
+        {
+          "time": "20:45:21",
+          "agent": "AI-GB-Marketing",
+          "to": "hello@capitalshooting.eu",
+          "subject": "Capital Shooting Range first-visit story, Budapest",
+          "type": "合作信",
+          "mode": "云端 GitHub Actions（marketing_cloud）",
+          "status": "已发送",
+          "messageId": "<179638831976.2070.5032380029665626561@gunbase-optics.com>",
+          "note": "匈牙利 Capital Shooting Range Budapest，08:35:17 批准。计划落点当地 13:45 = 北京 20:45，实际 20:45:21，与计划吻合。"
+        },
+        {
+          "time": "22:30:23",
+          "agent": "AI-GB-Sales",
+          "to": "support@silencershop.com",
+          "subject": "GunBase – red dots and scopes for Silencer Shop",
+          "type": "开发信",
+          "mode": "本机直发（send_gate_log 当日无对应 PASS 记录，仅 IMAP 实证）",
+          "status": "已发送",
+          "messageId": "<179639462197.2148.9523258503759639759@gunbase-optics.com>",
+          "note": "美国 Silencer Shop。IMAP 实证出站；本机闸门日志无对应记录，与 GLOCK/Steyr 同属通道缺口。"
+        },
+        {
+          "time": "23:15:19",
+          "agent": "AI-GB-Sales",
+          "to": "info@remington-arms.com",
+          "subject": "Optics for RemArms LLC (Remington)",
+          "type": "开发信",
+          "mode": "本机直发（send_gate_log 当日无对应 PASS 记录，仅 IMAP 实证）",
+          "status": "已发送",
+          "messageId": "<179639731803.2087.7519883326131223158@gunbase-optics.com>",
+          "note": "美国 RemArms LLC (Remington)。IMAP 实证出站；闸门日志缺口同上。"
         }
       ],
-      "salesSent": 0,
-      "marketingSent": 0,
+      "salesSent": 11,
+      "marketingSent": 2,
       "salesTarget": 6,
       "marketingTarget": 2,
-      "ledgerSource": "IMAP Sent SINCE 04-Dec-2026 实读 0 封（Sales 侧）+ 本台账 6 条入队记录 + send_queue_state 队列实读（Q027-Q032 状态 queued）+ 今晨 08:38 followup_sender 24 条全部 GATE_BLOCKED G4_WINDOW（未出站）",
-      "ledgerCheckedAt": "2026-12-04 11:32 (GMT+8)",
-      "quotaNote": "截至 2026-12-04 11:32 (GMT+8) 对外实发 0 封，Sales 配额用量 0/6、账号 0/50；6 封跟进信已入队，等欧洲当地 08:30-09:30 窗口（北京 15:30-16:30）由每小时 tick 派发。入队不等于送达，不计入 quotaUsed。",
-      "marketingNote": "两封已获所有者 08:35:17 批准（云端 approved=true、sent_log=[]），云端 pending 两条缺 planBj 待补；对外实发 0 封。",
-      "salesNote": "AI-GB-Sales 2026-12-04：调度 09:00，本次 11:27 启动（+147 分钟），按判定口径属缺交，如实标注未伪称按时。当日实发 0 封、入队 6 封（Q027-Q032，用满 salesDailyMax=6，未超发）；原因：执行时点欧洲当地 04:29，六个目标全部在净空窗外，按硬约束不硬发；台湾唯一可选对象 Ksmail 受 7 天去重（12-01 已发，解锁 12-08），今日无 zh-TW 邮件可发。去重：owners 表 34 条逐条比对，5 条命中均为 GB-Sales 自持，无 Marketing 冲突。合规修补：今日 28 份 D7 正文中残留的「FOB / EXW terms and a 50% deposit」已全部清除。",
+      "ledgerSource": "IMAP Sent SINCE 04-Dec-2026 实读 13 封（11 封 Sales + 2 封 Marketing），逐封按 TO + INTERNALDATE 核过；本台账当日 19 条 = 13 条实发 + 6 条未出站跟进，实发侧 13 = IMAP 13，差异 0。另按 TO 反查 IMAP（SINCE 01-Nov-2026）：6 个跟进目标最后一封分别为 11-18/11-19/11-26，今日无一封到达。send_queue_state 实读（_last_recon 2026-12-04 18:00:49）把 Q027-Q032 标 sent，但其 sent_at 为 11-18~11-26，早于 added_at（今日 11:29），属按地址误匹配，非今日出站。",
+      "ledgerCheckedAt": "2026-12-04 23:48 (GMT+8)",
+      "quotaNote": "quotaUsed=13 为 IMAP 实读的当日对外实发总数（11 Sales + 2 Marketing），未裁剪、未按 6 封上限回填。其中本日 Sales 专项 6 封跟进批次实发 0 封。13 封已同时超过 Sales 口径 6 封/日与 send_gate 全域名 10 封/日两条硬限，超发 7 封（对 6）／3 封（对 10），已列入 blockers 待裁，不淡化。",
+      "marketingNote": "两封已于 08:35:17 获所有者批准（云端 approved=true）。实际出站 2 封：fs-haberskirch.de 18:15:23（计划 17:15，晚 60 分钟）、capitalshooting.eu 20:45:21（计划 20:45，吻合）。当日 Marketing 侧实发 2/2，与 IMAP 一致。",
+      "salesNote": "AI-GB-Sales 2026-12-04 收尾核验（23:48 GMT+8，一次性核验非重发）：6 封跟进（Q027-Q032，丹麦/黎巴嫩/立陶宛/荷兰/意大利/马耳他）今日出站 0 封，全部未出站，台账保持「已入队·待当地净空窗派发」。IMAP Sent 实读当日 13 封，逐封按 TO 核对无一条命中这 6 个地址；按 TO 反查 11-01 起全部 Sent，6 个地址最后一封为 11-18~11-26，今日确无新投。失败原因两层：① 08:38 followup_sender 批量尝试时 six 封全被判 G4_WINDOW（当地 01:38-02:38 未上班），与 11:32 记录一致；② 16:00 后欧洲窗口打开（当地 09:00 起）本可补发，但 send_queue 18:00:49 的对账按「地址命中历史 Sent」把 Q027-Q032 直接标 sent（sent_at 落在 11 月，早于今日入队时刻），tick 因此视其为已完成，全天未再派发。此为对账逻辑缺陷，不是窗口问题，也不是额度问题。当日另有 11 封 Sales、2 封 Marketing 实际出站（netjakt/aleksis/sss.no/glock/steyr/gabilondo/manfred-alberts/skyway/humbert/silencershop/remington；fs-haberskirch/capitalshooting），已逐封回写真实时刻与 Message-ID，故台账封数 13 = IMAP 封数 13。self-check：台账实发 13 vs IMAP 13，差异 0；但 6 封批次完成度 0/6，差额 6 封，不美化。后续窗口：欧洲下周一（2026-12-07）当地 08:30-09:30 = 北京 15:30-16:30（丹麦 08:30→15:30；黎巴嫩/立陶宛 09:30→15:30；荷兰/意大利/马耳他 09:30→16:30），但须先把 Q027-Q032 状态复位为 queued，否则 tick 仍会跳过。",
       "queuedToday": 6
     },
     {
