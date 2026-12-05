@@ -14,7 +14,7 @@ window.GB_EMAIL_LOG = {
       "previewUsed": 1,
       "entries": [
         {
-          "time": "17:57",
+          "time": "17:54:47",
           "agent": "AI-GB-Marketing",
           "to": "sales@gunbase-optics.com",
           "subject": "[待审] 今日 2 封合作信",
