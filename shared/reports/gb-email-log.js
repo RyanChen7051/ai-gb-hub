@@ -7,6 +7,26 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "17:57",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "待审",
+          "messageId": "",
+          "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。今日 12-05 为周六，欧洲全部当地周末，落点顺延至 12-07 周一。队列 approved=false，对外实发 0 封。Agent Mail 日配额剩余 45/50。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "weekday": "周五",
       "quotaUsed": 13,
