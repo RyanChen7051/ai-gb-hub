@@ -14,7 +14,7 @@ window.GB_REPORTS = {
       date: "2026-12-05",
       weekday: "周六",
       publishedAt: "2026-12-05 00:57 (GMT+8) · 总管席日报兜底代补 · 延迟触发",
-      cycle: "Sales 总管席代补 · Marketing 17:57 自交",
+      cycle: "Sales 总管席代补 · Marketing 17:54:47 自交",
       sales: {
         agent: "AI GB-Sales", score: 0, scoreLabel: "未提交 · 总管席代补",
         headline: "真实发信 0 封；日报业务线未提交，总管席依真实证据代补",
@@ -32,14 +32,14 @@ window.GB_REPORTS = {
       },
       marketing: {
         agent: "AI-GB-Marketing",
-        submittedAt: "2026-12-05 17:57 (GMT+8) · 调度 08:30，17:49 触发、17:50 积压对账、17:53 正文落盘、17:57 预览发出，+564 分钟，按口径超 +120 分钟判缺交",
+        submittedAt: "2026-12-05 17:54:47 (GMT+8) · 调度 08:30，17:49 触发、17:50 积压对账、17:53 正文落盘、17:54:47 预览发出，+564 分钟，按口径超 +120 分钟判缺交",
         score: 0,
         scoreLabel: "0/100 = 内容项 86（两封事实 12-05 官网逐条复抓、MX 双 PASS --no-cache、owners 35 条与三库邮箱零命中、主题 6/5 词、正文 131/140 词、无签名无价格无地理标签）× 时间项 0（+564 分钟，判缺交）",
         headline: "积压 0 封，今日新选两封（Shooting-Inn Aarau West 瑞士 / Celeritas Shooting Club 匈牙利），事实与 MX 当日复验通过、approved=false 待批；对外实发 0 封。落点因 12-05 当地周末顺延至 12-07 周一当地 10:15 / 13:45（北京 17:15 / 20:45）。",
         kpi: [
           { k: "对外实发", v: "0", d: "IMAP Sent Marketing 签名实测", tone: "amber" },
           { k: "入队", v: "2", d: "queue/2026-12-05.json · approved=false", tone: "blue" },
-          { k: "预览", v: "1", d: "17:57 sales@ · 不计对外", tone: "purple" },
+          { k: "预览", v: "1", d: "17:54:47 sales@ · 不计对外", tone: "purple" },
           { k: "积压", v: "0", d: "mkt_backlog 待排 0 / 已闭环 6", tone: "green" },
           { k: "去重命中", v: "0", d: "owners 35 条 + 台账/日报/情报 grep", tone: "green" }
         ],
@@ -51,7 +51,7 @@ window.GB_REPORTS = {
           "事实复抓（12-05 17:52-17:53 官网）：Shooting-Inn /kurse/ 课程阶梯 Tryout-Basic-Basic 2.0-Movement-Moving Targets-Steel Targets-Stages、首页 static+dynamic 靶道与 IPSC 能力中心自述、/infrastruktur/ 7000 焦耳安全地面与可调 LED 照明；Celeritas 首页「Soroksáron, 2006 óta」、299 valódi fegyver、Egyedi csomag max. 24 fő、地址 1239 Budapest Grassalkovich út 294。",
           "MX 双 PASS（shootinginn-ch02b.mail.protection.outlook.com / celeritas-sch.com，--no-cache）；owners 35 条 email+domain、gb-email-log.js 115 邮箱、gb-reports.js 45 邮箱、gb-market-intel.js 域名级 grep 对两目标零命中；两邮箱均在机构官网页面公开（/kurse/ 与 /hu/kapcsolat/）。",
           "名录瑕疵已留痕：08 名录 2026-12-05 期 #2196 将 Shooting-Inn 的国家字段标为「法国」，其官网地址 Köllikerstrasse 32, 5036 Oberentfelden、电话 +41 62 521 32 00、页面自述「im Aargau」，实为瑞士，队列按 CH 处理。",
-          "17:57 预览发 sales@gunbase-optics.com「[待审] 今日 2 封合作信」，Agent Mail 日配额剩余 45/50；对外实发 0 封，云端未推送（approved=false）。",
+          "17:54:47 预览发 sales@gunbase-optics.com「[待审] 今日 2 封合作信」，Agent Mail 日配额剩余 45/50；对外实发 0 封，云端未推送（approved=false）。",
           "D-103 执行情况：① M1 情报非本任务线，未代做；② planBj 已逐封写入（17:15 / 20:45），messageId 须待真实投递后从 IMAP 回读，投递前不预填；③ 12-04 首封 17:15 计划、18:15:23 实发迟到 60 分的根因非本日事件，本机日志已滚存，请归口云端 tick 日志。"
         ],
         blockers: [
