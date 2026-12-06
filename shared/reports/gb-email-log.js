@@ -6,10 +6,31 @@ window.GB_EMAIL_LOG = {
     "note": "以 IMAP Sent 实读为唯一真相；投递成功即回写本台账（含 Message-ID）。「已入队」不等于「已发出」，不得计入 quotaUsed。"
   },
   "days": [
+{
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:39:29",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "待审",
+          "messageId": "msg_nwDmTV1Ozh0AUvcijzo9vA0f4HQL_VlP-wTu60iN8uTzsQ",
+          "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。2026-12-06 为周日，send_window 实跑 CH/HU 均 weekend=true、sendableNow=false，落点顺延至 12-07 周一。积压 2 封（均等 1 天）占满两落点，今日新选源 0 封。队列 approved=false，未推云端，对外实发 0 封。Agent Mail 日配额剩余 48/50。新增发现：Shooting-Inn 官网 /kontakt/ 标示周一闭馆，12-07 10:15 落在闭馆日，已在审阅稿第六节请所有者二选一（A 维持 / B 改 12-08 周二当地 12:15）。"
+        }
+      ],
+      "quotaNote": "对外实发 0 封（queue approved=false，未推云端）；内部预览 1 封（08:39:29，Agent Mail）不计对外配额，账号剩余 48/50。两封目标当地均周末，落点顺延 12-07 周一。"
+    },
     {
       "date": "2026-12-05",
       "weekday": "周六",
-      "quotaUsed": 0,
+      "quotaUsed": 1,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -23,8 +44,20 @@ window.GB_EMAIL_LOG = {
           "status": "待审",
           "messageId": "",
           "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。今日 12-05 为周六，欧洲全部当地周末，落点顺延至 12-07 周一。队列 approved=false，对外实发 0 封。Agent Mail 日配额剩余 45/50。"
+        },
+        {
+          "time": "20:36:48",
+          "agent": "AI-GB-Sales",
+          "to": "info@beyteknoloji.com",
+          "subject": "Follow-up: Optik – BEY TEKNOLOJI",
+          "type": "跟进（followup）",
+          "mode": "SMTP 对外 · send_gate PASS",
+          "status": "已发送",
+          "messageId": "",
+          "note": "IMAP INTERNALDATE 2026-12-05 20:36:48 +0800（Date 头与 INTERNALDATE 一致）；send_gate 20:36:42 PASS（bucket=followup、在净空窗内、DUP_PASS、addr_verify=PASS）；同址 11-28 10:53 与 12-04 08:38 两次尝试均被 G4_WINDOW 拦下；【总管席代补·非业务线提交】业务线未回写，本条由总管席依 IMAP 实读补录"
         }
-      ]
+      ],
+      "quotaNote": "IMAP Sent 实读 1 封（20:36:48）；原记 0 为台账对齐任务 20:33:46 早于发信所致，已由总管席按 IMAP 补录"
     },
     {
       "date": "2026-12-04",
