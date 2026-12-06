@@ -58,7 +58,7 @@ window.GB_REPORTS = {
           "事实复核（今日 08:39-08:42 官网逐条重抓，未沿用 12-05 结论）：Shooting-Inn 首页「statische und dynamische Schiessanlagen」、/kurse/ 课程阶梯 Tryout-Basic-Basic 2.0-Movement-Moving Targets-Steel Targets-Stages、首页「Als IPSC-Kompetenzzentrum」；Celeritas 首页标题「299 valódi fegyver」、「Soroksáron, 2006 óta」、套餐页 Egyedi csomag max. 24 fő、/hu/kapcsolat/ 仅接受线上预约。",
           "MX 双 PASS（shootinginn-ch02b.mail.protection.outlook.com / celeritas-sch.com，email_verify.py --no-cache 08:37 实跑）；owners 35 条 email+domain 零命中；gb-email-log.js / gb-reports.js / gb-market-intel.js 的 grep 命中项逐条核对均为本线 12-05 自述记录，非他线触达；30 天内无对外发送记录。",
           "邮箱公开性逐页复核：info@shooting-inn.ch 于官网首页 / /kurse/ / /kontakt/ / /impressum/ 四处均列出；booking@celeritas-sch.com 于 /hu/kapcsolat/ 明列（页脚 Frissítve 2026. szeptember 26.）。",
-          "今日新发现（已写入队列 windowCheck.windowNote 与审阅稿第六节）：Shooting-Inn 官网 /kontakt/ 营业时间为 Montag geschlossen（周一闭馆）、Di-Fr 12:00-22:00、Sa-So 08:00-22:00，12-07 周一 10:15 落在闭馆日，信件须待其周二开门后阅读；Celeritas 周一 09:30-17:30 营业，13:45 落点有效。未擅自改动板上钉的落点。",
+          "今日新发现（已写入队列 windowCheck.windowNote 与审阅稿第七节）：Shooting-Inn 官网 /kontakt/ 营业时间为 Montag geschlossen（周一闭馆）、Di-Fr 12:00-22:00、Sa-So 08:00-22:00，12-07 周一 10:15 落在闭馆日，信件须待其周二开门后阅读；Celeritas 周一 09:30-17:30 营业，13:45 落点有效。未擅自改动板上钉的落点。",
           "08:39:29 预览发 sales@gunbase-optics.com「[待审] 今日 2 封合作信」，messageId msg_nwDmTV1O…，Agent Mail 日配额剩余 48/50；对外实发 0 封，云端未推送（approved=false）。",
           "D-109 执行情况：① M1 合作情报为独立自动化（08:10），非本任务线，未代做、不虚报；② M2 起草 08:39 完成，落在 08:30+30 分钟准时窗内；③ planBj 已逐封写入（12-07 17:15 / 20:45），approved 仍为 false，待所有者一句话，最晚批准 12-07 17:10。"
         ],
