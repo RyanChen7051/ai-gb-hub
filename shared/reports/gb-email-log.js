@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
   {
    "date": "2026-12-06",
    "weekday": "周日",
-   "quotaUsed": 0,
+   "quotaUsed": 6,
    "quotaTotal": 50,
    "previewUsed": 1,
    "entries": [
@@ -25,85 +25,85 @@ window.GB_EMAIL_LOG = {
      "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。2026-12-06 为周日，send_window 实跑 CH/HU 均 weekend=true、sendableNow=false，落点顺延至 12-07 周一。积压 2 封（均等 1 天）占满两落点，今日新选源 0 封。队列 approved=false，未推云端，对外实发 0 封。Agent Mail 日配额剩余 48/50。新增发现：Shooting-Inn 官网 /kontakt/ 标示周一闭馆，12-07 10:15 落在闭馆日，已在审阅稿第七节请所有者二选一（A 维持 / B 改 12-08 周二当地 12:15）。"
     },
     {
-     "time": "09:26:24",
+     "time": "14:30:19",
      "agent": "AI-GB-Sales",
      "to": "info@sabtrd.com",
      "subject": "Follow-up: Optics for SAB Trading Est.",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "沙特/利雅得 当地窗口 09:30-12:20 / 13:10-15:15",
+     "mode": "云端 GitHub Actions SMTP 实发（云端条目 Q004，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "沙特/利雅得 09:30（周日·当地窗口 09:30-12:20 / 13:10-15:15）",
      "netWindow": "09:30-12:20 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB3-024 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179653861784.2080.567420757974432830@gunbase-optics.com>",
+     "note": "WEB3-024 · D7 第 3 次触达。云端 09:21 tick 手动触发后长时间挂起，实际于当地开窗瞬间 09:30:19 出站；正文过 geo_guard 地理红线自检（命中 0）。"
     },
     {
-     "time": "09:26:24",
+     "time": "15:15:20",
      "agent": "AI-GB-Sales",
      "to": "alrimaya@zaidg.com",
      "subject": "Follow-up: Optics for ALRIMAYA",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "沙特/利雅得 当地窗口 09:30-12:20 / 13:10-15:15",
+     "mode": "云端 GitHub Actions SMTP 实发（云端条目 Q005，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "沙特/利雅得 10:15（周日·当地窗口 09:30-12:20 / 13:10-15:15）",
      "netWindow": "09:30-12:20 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB2-SA-034 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179654131893.2172.13177753500162326920@gunbase-optics.com>",
+     "note": "WEB2-SA-034 · D7 第 3 次触达。当地 10:15 出站，距第一次关窗 125 分钟；正文过 geo_guard 自检（命中 0）。"
     },
     {
-     "time": "09:26:24",
+     "time": "15:21:13",
      "agent": "AI-GB-Sales",
      "to": "cs@arabianhunter.com",
      "subject": "Follow-up: Optics for Ben Humaid National Trading",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "沙特/利雅得 当地窗口 09:30-12:20 / 13:10-15:15",
+     "mode": "本机 SMTP 直发（云端条目 Q006 当日未派发，本机补投，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "沙特/利雅得 10:21（周日·当地窗口 09:30-12:20 / 13:10-15:15）",
      "netWindow": "09:30-12:20 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB2-SA-035 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179654166669.86062.11849072366343574827@gunbase-optics.com>",
+     "note": "WEB2-SA-035 · D7 第 3 次触达。云端 tick 挂起未派发，本机 15:20 复核 sendableNow=true 后补投；正文过 geo_guard 自检（命中 0）。"
     },
     {
-     "time": "09:26:24",
+     "time": "13:30:23",
      "agent": "AI-GB-Sales",
      "to": "sales@alsayad.ae",
      "subject": "Follow-up: Optics for Al Sayad",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "阿联酋/迪拜 当地窗口 09:30-12:20 / 13:10-15:15",
+     "mode": "云端 GitHub Actions SMTP 实发（云端条目 Q007，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "阿联酋/迪拜 09:30（周日·当地窗口 09:30-12:20 / 13:10-15:15）",
      "netWindow": "09:30-12:20 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB2-AE-036 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179653502132.2164.15609572193038547715@gunbase-optics.com>",
+     "note": "WEB2-AE-036 · D7 第 3 次触达。当地开窗瞬间 09:30:23 出站；正文过 geo_guard 自检（命中 0）。"
     },
     {
-     "time": "09:26:24",
+     "time": "15:22:19",
      "agent": "AI-GB-Sales",
      "to": "info@albowardi.net",
      "subject": "Follow-up: Optics for Al Bawardi",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "科威特 当地窗口 09:30-12:20 / 13:10-15:15",
+     "mode": "本机 SMTP 直发（云端条目 Q008 当日未派发，本机补投，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "科威特/科威特城 10:22（周日·当地窗口 09:30-12:20 / 13:10-15:15）",
      "netWindow": "09:30-12:20 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB2-KW-037 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179654173425.86323.12313747546982910222@gunbase-optics.com>",
+     "note": "WEB2-KW-037 · D7 第 3 次触达。云端 tick 挂起未派发，本机 15:20 复核 sendableNow=true 后补投；正文过 geo_guard 自检（命中 0）。"
     },
     {
-     "time": "09:26:24",
+     "time": "15:23:43",
      "agent": "AI-GB-Sales",
      "to": "info@danihi.co.il",
      "subject": "Follow-up: Optics for DANI-HI",
      "type": "跟进信（D7·第 3 次触达）",
-     "mode": "节流队列 → 云端通道（本机 Q033-Q038 已交棒，云端 Q004-Q009）",
-     "status": "已交棒云端·待当地净空窗派发",
-     "localTime": "以色列 当地窗口 09:00-11:50 / 13:10-15:15",
+     "mode": "本机 SMTP 直发（云端条目 Q009 当日未派发，本机补投，IMAP Sent 已核）",
+     "status": "已发送",
+     "localTime": "以色列/耶路撒冷 09:23（周日·当地窗口 09:00-11:50 / 13:10-15:15）",
      "netWindow": "09:00-11:50 / 13:10-15:15",
-     "messageId": "",
-     "note": "WEB2-IL-032 · 当日当地 09:xx 尚未到净空窗（北京 13:30/14:30/15:00 开窗），按硬约束不在窗口外硬发；正文已过 geo_guard 地理红线自检（命中 0）。"
+     "messageId": "<179654181570.86686.9695562405854451575@gunbase-optics.com>",
+     "note": "WEB2-IL-032 · D7 第 3 次触达。云端 tick 挂起未派发，本机 15:20 复核 sendableNow=true 后补投；正文过 geo_guard 自检（命中 0）。"
     }
    ],
-   "quotaNote": "对外实发 0 封：六封目标全在海湾/以色列，当地 09:30 开窗对应北京 14:30（阿联酋 13:30、以色列 15:00），本线 09:2x 执行时全部 sendableNow=false，按「不在窗口外硬发」留队列。6 封已交棒云端队列（Q004-Q009），云端 Sales tick 当日挂起（09:21 手动触发后 sales job 超时未结束），已建一次性核验任务 15:20 兜底直发并回写 messageId。另：当日已完成 D-108 三项产物与 4 处代码修补（地理红线闸 / 繁体表述 / D7 商务条款 / 国别区号校验）。"
+   "quotaNote": "2026-12-06 实发 6 封（云端 3 封 Q004/Q005/Q007 + 本机补投 3 封 Q006/Q008/Q009），以 IMAP Sent 实读为准；预览 1 封另计 previewUsed。"
   },
   {
    "date": "2026-12-05",
