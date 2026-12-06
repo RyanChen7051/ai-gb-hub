@@ -22,7 +22,7 @@ window.GB_EMAIL_LOG = {
           "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
           "status": "待审",
           "messageId": "msg_nwDmTV1Ozh0AUvcijzo9vA0f4HQL_VlP-wTu60iN8uTzsQ",
-          "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。2026-12-06 为周日，send_window 实跑 CH/HU 均 weekend=true、sendableNow=false，落点顺延至 12-07 周一。积压 2 封（均等 1 天）占满两落点，今日新选源 0 封。队列 approved=false，未推云端，对外实发 0 封。Agent Mail 日配额剩余 48/50。新增发现：Shooting-Inn 官网 /kontakt/ 标示周一闭馆，12-07 10:15 落在闭馆日，已在审阅稿第六节请所有者二选一（A 维持 / B 改 12-08 周二当地 12:15）。"
+          "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。2026-12-06 为周日，send_window 实跑 CH/HU 均 weekend=true、sendableNow=false，落点顺延至 12-07 周一。积压 2 封（均等 1 天）占满两落点，今日新选源 0 封。队列 approved=false，未推云端，对外实发 0 封。Agent Mail 日配额剩余 48/50。新增发现：Shooting-Inn 官网 /kontakt/ 标示周一闭馆，12-07 10:15 落在闭馆日，已在审阅稿第七节请所有者二选一（A 维持 / B 改 12-08 周二当地 12:15）。"
         }
       ],
       "quotaNote": "对外实发 0 封（queue approved=false，未推云端）；内部预览 1 封（08:39:29，Agent Mail）不计对外配额，账号剩余 48/50。两封目标当地均周末，落点顺延 12-07 周一。"
