@@ -7,6 +7,26 @@ window.GB_EMAIL_LOG = {
  },
  "days": [
   {
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "quotaUsed": 0,
+   "quotaTotal": 50,
+   "previewUsed": 1,
+   "entries": [
+    {
+     "time": "08:39:04",
+     "agent": "AI-GB-Marketing",
+     "to": "sales@gunbase-optics.com",
+     "subject": "[待审] 今日 2 封合作信",
+     "type": "预览",
+     "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+     "status": "待审",
+     "messageId": "msg_lmglS88V2em7dSi95TyWAmdtwiMlwrdUdAp8EEPqxY2UVA",
+     "note": "两封非交易型合作信全文+双时区落点预览：Shooting-Inn Aarau West（CH / Oberentfelden，12-07 当地 10:15 = 北京 17:15）/ Celeritas Shooting Club（HU / Budapest-Soroksár，12-07 当地 13:45 = 北京 20:45）。2026-12-07 周一，send_window 实跑 CH/HU 均 weekend=false、sendableNow=false（当地 01:35 未上班），plans 前两项即上述两落点。积压 2 封（均等 2 天，12-05 起草）占满两落点，今日新选源 0 封，剩余积压 0 封。队列 approved=false，未推云端，对外实发 0 封。Agent Mail 日配额剩余 47/50。连续第二日留痕：Shooting-Inn 官网 /kontakt/ 标示周一闭馆，按 D-116② 默认 A 维持 12-07 10:15，改 B 只能落 12-08 当地 13:10（板上原写 12:15 在午休禁区）。"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "weekday": "周日",
    "quotaUsed": 6,
