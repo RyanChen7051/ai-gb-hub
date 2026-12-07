@@ -2,7 +2,7 @@
  * 网络优先（强制绕过 HTTP 缓存）+ Cache API 离线兜底。
  * 改任何前端文件后，同步递增 CACHE 版本号，否则旧 SW 会继续提供旧副本。
  */
-const CACHE = 'ai-gb-rd-v26';
+const CACHE = 'ai-gb-rd-v30';
 const BASE = './';
 const CORE = [
   BASE,
@@ -22,7 +22,10 @@ const CORE = [
   BASE + 'assets/icon-192.png',
   BASE + 'assets/icon-512.png',
   BASE + 'assets/apple-touch-icon.png',
-  BASE + 'assets/icon-maskable-512.png'
+  BASE + 'assets/icon-maskable-512.png',
+  BASE + '../shared/quick-nav.js',
+  BASE + '../shared/agent-chat.js',
+  BASE + '../shared/auto-refresh.js',
 ];
 
 self.addEventListener('install', e => {

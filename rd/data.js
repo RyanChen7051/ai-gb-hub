@@ -13,23 +13,23 @@ window.GB_RD_DATA = {
     shortName: "AI GB-RD",
     en: "AI GB Research & Development",
     org: "GunBase 火械基地 · 全球技术与图纸储备中心",
-    version: "1.4.15",
-    reportDate: "2026-11-30",
-    generatedAt: "2026-11-30 09:49 (GMT+8) · R1 周报：定时触发时刻约 09:47，早于新版调度 10:00，属提前执行而非补交；按真实时刻记录，未伪称 10:00 准点；result_success 待运行结束判定，产物落地不等于自动化成功",
+    version: "1.4.17",
+    reportDate: "2026-12-07",
+    generatedAt: "2026-12-07 10:15 (GMT+8) · R1 补交：原调度 周一10:00，实际 10:15，延迟 15 分钟；按任务书「超过 10:00 即补交」明文如实标注，未伪称按时；产物落地不等于自动化成功，result_success 待运行结束判定",
     scope: "全球 · 瞄准镜 / 枪械配件 / 战术装备",
     tagline: "每周全球技术扫描 → 可落图纸的设计储备",
-    cadence: "每周一 10:00（北京时间）自动更新，覆盖上周一至上周日",
+    cadence: "weekly",
     desktopDir: "~/Desktop/AI-GB-RD/",
     note: "本页技术信号来自公开可核实来源（每条附 URL 与日期）；图纸设计储备是基于这些事实的工程推演方向，尚未量产、未做专利自由实施（FTO）检索，落地前须经工程评审与法务复核。IX 类军用项目只做趋势情报，不做仿制图纸。"
   },
 
   kpis: [
-    { label: "上周技术信号", value: "10", unit: "条", tone: "blue", sub: "9 新增 + 1 进展 · 附 URL 与日期", v: "verified" },
-    { label: "图纸储备方向", value: "4", unit: "项", tone: "green", sub: "D-39 至 D-42 · 基于事实的工程推演", v: "model" },
-    { label: "新增专利", value: "4", unit: "件", tone: "purple", sub: "3 申请公布 + 1 授权 · 官方全文未取", v: "verified" },
-    { label: "官方全文复核", value: "0", unit: "件", tone: "amber", sub: "Google Patents 两例 404 · 交所有者拍板", v: "verified" },
-    { label: "可核实来源", value: "10", unit: "个", tone: "teal", sub: "厂商页 / 行业媒体 / 财经媒体转述国知局", v: "verified" },
-    { label: "报告节奏", value: "周报", unit: "期", tone: "blue", sub: "首期覆盖 11-23 至 11-29 · 历史日报保留", v: "verified" }
+    { label: "上周技术信号", value: "8", unit: "条", tone: "blue", sub: "7 新增 + 1 进展 · 附 URL 与日期", v: "verified" },
+    { label: "图纸储备方向", value: "4", unit: "项", tone: "green", sub: "D-43 至 D-46 · 基于事实的工程推演", v: "model" },
+    { label: "专利情报", value: "13", unit: "件", tone: "purple", sub: "博冠 12-01 批量外观授权 · 非技术方案", v: "verified" },
+    { label: "官方全文复核", value: "0", unit: "件", tone: "amber", sub: "专利为二次转述 · 24 件 FTO 待拍板", v: "verified" },
+    { label: "可核实来源", value: "5", unit: "个", tone: "teal", sub: "TFB / Gun and Tactical / GVO / PRS / 新浪财经", v: "verified" },
+    { label: "报告节奏", value: "周报", unit: "期", tone: "blue", sub: "本期覆盖 11-30 至 12-06 · 历史条目保留", v: "verified" }
   ],
   // ===== 三大技术方向（关键词矩阵为方法，不是已抓取结果）=====
   domains: [
@@ -55,6 +55,206 @@ window.GB_RD_DATA = {
 
   // ===== 每日报告：新的一天插到 days[] 首位 =====
   days: [
+    {
+      date: "2026-12-07",
+      weekday: "周一",
+      period: "2026-11-30 00:00 至 2026-12-06 23:59 (GMT+8) · 上周一至上周日",
+      generatedAt: "2026-12-07 10:15 (GMT+8) · R1 补交：原调度 周一10:00，实际 10:15，延迟 15 分钟；按任务书「超过 10:00 即补交」明文如实标注，未伪称按时；产物落地不等于自动化成功，result_success 待运行结束判定",
+      headline: "周报第二期：MINOX 用固定 50 m 视差换结构简化；夹片式热像准直目镜把白昼镜可用倍率推到 15×；侧装电池仓 + 可切换分划下探到 $269–319；博冠一日批量获授 13 件外观专利",
+      verdict: "覆盖 11-30 至 12-06，共检得 8 条可核实信号（7 新增 + T-55 进展 1 条）：光学 2 / 接口 2 / 电子 3 / 专利 1（按主领域归类，存在交叉计数）。最值得转图纸的三点：① MINOX RS-3 把视差固定在 50 m 而非 100 m，配合 13.7–4.5 mm 大出瞳，用出瞳宽容度替代可调视差机构，是省机构、降成本的明确取舍；② ATN TICO 6 夹片以「真准直目镜」+ QD 座 + 橡胶转接环，把白昼镜可用倍率从惯例 ≤6× 推到 15×，并用 Position Adjustment 校准分划偏差——图纸端只取转接环定心、QD 回位与倍率兼容边界，探测器与算法不入库；③ Viridian Black Label RFX 在 $269–319 价位做侧装换电与三态可切换分划，同时覆盖 Shield RMSc 与 Trijicon RMR 两种脚位，维护路径比档位数量更值得入图。专利侧博冠 12-01 批量获授 13 件外观专利（形状设计、非技术方案），仅作公开情报。所有设计储备均为 model 推演，热成像/夜视/双光谱/火控只做通用趋势与机械接口，不碰受控算法。厂商口径、合作方软文与二次转述逐条标注 caveat，不与独立测试事实混用。",
+      kpi: [
+        { k: "技术信号", v: "8", d: "7 新增 + 1 进展 · 附 URL 与日期", tone: "b" },
+        { k: "图纸储备", v: "4", d: "D-43 至 D-46 · 全部 v:model", tone: "g" },
+        { k: "专利情报", v: "13", d: "博冠 12-01 批量外观授权 · 非技术方案", tone: "t" },
+        { k: "官方全文", v: "0", d: "专利为二次转述 · 24 件 FTO 待拍板", tone: "a" }
+      ],
+      signals: [
+        {
+        id: "T-61",
+        domain: "optic",
+        type: "新品·行业媒体（上周发布）",
+        title: "MINOX RS-3 3-9x44：固定 50 m 视差 + 蚀刻玻璃分划的入门级取舍",
+        fact: "The Firearm Blog 2026-12-01 报道：MINOX RS-3 3-9x44 为 3–9×、44 mm 物镜、30 mm 主镜管、出瞳 13.7–4.5 mm、100 m 视场 10.8–3.6 m、眼距 ≥90 mm、0.25 MOA 每响；视差固定 50 m 而非惯例 100 m。SFP「Reticle 4」以蚀刻填充工艺刻在玻璃板上，10 档照明点、CR2032；外镜片宽带增透 + 疏水镀膜、氮封、IPX7、−25 至 +55 °C；长 320 mm、重 ≤515 g、M49.8×0.75 滤镜螺纹。欧洲含税价 €195。",
+        implication: "「出瞳宽容度替代可调视差机构」是可直接进图纸评审的取舍：记录视差设定距离、出瞳范围、分划蚀刻工艺与照明档位，做固定视差与可调视差的成本/结构对照；不照搬分划几何或外观。",
+        src: "Eric B. \"MINOX Adds RS-3 3-9x44 & Rail-Mounted RS-4 Models.\" The Firearm Blog, 1 Dec. 2026.",
+        url: "https://www.thefirearmblog.com/blog/minox-adds-rs-3-3-9x44-rail-mounted-rs-4-models-44831623",
+        date: "2026-12-01",
+        v: "verified",
+        caveat: "厂商规格经行业媒体转述，非独立测试；€195 为欧洲含税价，美国 MSRP 未公布、仅经经销商销售；「固定 50 m 适配小口径/近距」为厂方定位说明"
+        },
+        {
+        id: "T-62",
+        domain: "mount",
+        type: "新品·接口·行业媒体（上周发布）",
+        title: "MINOX RS-4 集成导轨座三型号：一体化座与「可重复连接」表述",
+        fact: "同篇 The Firearm Blog 2026-12-01 报道称 RS-4 系列三款新增集成导轨座（integrated rail mount），厂方描述为枪与镜之间「简单、稳定、可重复的连接」，轮廓更简洁；作者指出导轨安装是中欧数十年主流，美国市场更多用镜环 + 皮卡汀尼。",
+        implication: "集成座与镜环+皮轨是两条接口路线；「可重复连接」需量化到 RTZ 验收，厂方未给槽宽/公差/扭矩数据，正是图纸端可建立验收表的空间；不复制 proprietary 座体几何。",
+        src: "Eric B. \"MINOX Adds RS-3 3-9x44 & Rail-Mounted RS-4 Models.\" The Firearm Blog, 1 Dec. 2026.",
+        url: "https://www.thefirearmblog.com/blog/minox-adds-rs-3-3-9x44-rail-mounted-rs-4-models-44831623",
+        date: "2026-12-01",
+        v: "verified",
+        caveat: "行业媒体转述厂商发布；未给槽宽、公差、扭矩或 RTZ 数值；「可重复连接」为厂方措辞、无量化；不复制任何 proprietary 座体几何"
+        },
+        {
+        id: "T-63",
+        domain: "mount",
+        type: "新品·二手转述（上周发布）",
+        title: "Viridian Black Label RFX：侧装电池仓 + 可切换分划，覆盖 RMSc 与 RMR 两种脚位",
+        fact: "Gun and Tactical 2026-12-05 转述 American Rifleman：Black Label RFX 用 6061 铝壳、喷砂哑黑、激光雕刻、防水防震标称；可切换绿色分划（36 MOA 圆 / 2 MOA 点 / 两者组合），10 档亮度、亮度记忆、夜视兼容；侧装电池仓可不卸镜换电；沿用多层镀膜与 ECR INSTANT-ON。RFX15（$269）、RFX16（$319）用 Shield RMSc 脚位，RFX35（$279）为开放发射器、Trijicon RMR 脚位。",
+        implication: "电池仓维护路径与分划拨盘结构比「档位数量」更值得入图：记录密封与杠杆行程、拨盘定位与止挡手感、夜视最低可读档；脚位与轮廓只作通用接口趋势，不复制孔位。",
+        src: "Gun and Tactical. \"Viridian's Black Label RFX Optics Target Carry and Duty Shooters.\" Gun and Tactical, 5 Dec. 2026.",
+        url: "https://gunandtactical.com/viridians-black-label-rfx-optics-target-carry-and-duty-shooters",
+        date: "2026-12-05",
+        v: "verified",
+        caveat: "二手媒体转述 American Rifleman，规格为厂商口径；防水/防震无具体 IP 或 G 值、未独立测试；「更耐用」为编辑判断；脚位与轮廓只作通用接口趋势"
+        },
+        {
+        id: "T-64",
+        domain: "elec",
+        type: "实测·行业媒体样机（上周发布）",
+        title: "ATN TICO 6 夹片式热像：准直目镜把白昼镜可用倍率推到 15×",
+        fact: "Grand View Outdoors 2026-12-03（Brian McCombie）：TICO 6 为 640×512、NETD ≤18 mK、50 Hz、0.49 英寸 1920×1080 OLED、6 伪彩、Hot Point Tracking；厂方称采用「真准直目镜」，以往夹片建议白昼镜倍率 ≤6×，本机可用到 15×。作者以 QD 座 + 橡胶转接环装在 Ruger SFAR（Leupold Mark 5HD 2–10×30）前，经 Position Adjustment 校准分划偏差后 100 码 3 发上靶。",
+        implication: "对图纸端的价值在机械接口：转接环定心、QD 座反复装拆回位、倍率兼容边界、分划偏差校准记录；只用外部可观察量，探测器与图像处理算法一律不入库。受管制品类只做通用趋势。",
+        src: "McCombie, Brian. \"A New Generation of Heat Seeking Optics.\" Grand View Outdoors, 3 Dec. 2026.",
+        url: "https://www.grandviewoutdoors.com/gear/a-new-generation-of-heat-seeking-optics",
+        date: "2026-12-03",
+        v: "verified",
+        caveat: "作者实射但为厂方测试样机；15× 全程清晰为单人单次观察、无对照测量；NETD ≤18 mK 与准直目镜均为厂方口径；热成像受管制，只做通用机械接口趋势，探测器/算法不入库"
+        },
+        {
+        id: "T-65",
+        domain: "elec",
+        type: "进展更新（T-55）·行业媒体样机",
+        title: "ATN Gen 6 BlazeHunter 650 LRF / THoR 6 Elite：12 μm 与 LRF 的 Gen 6 平台实测",
+        fact: "同篇 Grand View Outdoors 2026-12-03：BlazeHunter 单筒 640×512 / 12 μm / 50 Hz / NETD <18 mK、50 mm 物镜、3.5–28×、内置 LRF 标称 1,000 码、<0.8 磅、双 18650、标称 14 小时；THoR 6 Elite 为 640×512 + 50 mm 锗透镜 + 1920×1080 OLED + SharpIR AI 增强，作者 100 码打出 0.30 英寸组。两机属 Gen 6 平台，厂方称从零重新设计电子、壳体、软件、电源管理与控制。",
+        implication: "这是 T-55（11-29 Tactical Retailer 盘点提及 ThOR 6）的实测进展更新而非新型号；图纸端只取重量/尺寸/电池仓/物镜接口与倍率环等通用机械趋势，AI 增强与测距算法不入库。",
+        src: "McCombie, Brian. \"A New Generation of Heat Seeking Optics.\" Grand View Outdoors, 3 Dec. 2026.",
+        url: "https://www.grandviewoutdoors.com/gear/a-new-generation-of-heat-seeking-optics",
+        date: "2026-12-03",
+        v: "verified",
+        caveat: "同厂方样机、同作者同场次，非实验室统计；1,000 码 LRF、14 小时续航、SharpIR 效果均为厂方标称/主观描述；受管制，只做通用趋势"
+        },
+        {
+        id: "T-66",
+        domain: "elec",
+        type: "实测·行业媒体样机（上周发布）",
+        title: "ATN Binox 6 Dual 双光谱双筒：一侧热像 + 一侧 4K 日夜视",
+        fact: "同篇 Grand View Outdoors 2026-12-03：一侧热像管（256×192 / 384×288 / 640×512 三档，NETD ≤20 / ≤15 / ≤15 mK）、一侧 1.8 英寸 4K CMOS 日/夜视管 + 内置 IR；1,000 码 LRF、镁合金壳、日间 5.5–44×、画中画、Smart IR 自动调光、双 18650、USB-C；作者实测 500 码外识别鹿型热源、300 码车辆尾排气管清晰。",
+        implication: "只提取通用机械问题：双筒桥体刚度、独立屈光度与调焦行程、三脚架接口位置、电池仓布局；双光谱融合与 Smart IR 算法不入图、不碰受控处理链。",
+        src: "McCombie, Brian. \"A New Generation of Heat Seeking Optics.\" Grand View Outdoors, 3 Dec. 2026.",
+        url: "https://www.grandviewoutdoors.com/gear/a-new-generation-of-heat-seeking-optics",
+        date: "2026-12-03",
+        v: "verified",
+        caveat: "厂方样机单人实测；热像/夜视效果为作者主观观察；只取镁合金壳、调焦环、三脚架孔、LRF 布局等通用机械接口趋势；受管制，出口合规复核前不得立项"
+        },
+        {
+        id: "T-67",
+        domain: "elec",
+        type: "厂商合作内容（上周发布）",
+        title: "Leica Geovid Max 10x42：板载弹道解算 + microLED 显示",
+        fact: "Precision Rifle Series 2026-12-02：10×42 测距双筒，标准模式 4,200 码 / 0.3 秒，First / Best / Last 目标优先模式；可配置 Active Matrix microLED 显示距离、修正值、风偏等；板载 Applied Ballistics Professional，压力/温度/倾角传感器输入，Leica Ballistics App 管理弹道配置，另含 Shot Probability Analysis。",
+        implication: "只记录「测距—传感—弹道—显示」一体化这一工程趋势，可作为通用人机布局参考；弹道解算与命中概率算法不入库、不碰受控处理链。",
+        src: "Precision Rifle Series. \"Leica Geovid Max 10x42.\" Precision Rifle Series, 2 Dec. 2026.",
+        url: "https://www.precisionrifleseries.com/blog-post?id=4832",
+        date: "2026-12-02",
+        v: "verified",
+        caveat: "Leica 为 PRS 官方合作伙伴，本页属合作方内容而非独立评测；4,200 码、0.3 秒为厂方规格；弹道解算与命中概率算法不入库，只做通用趋势情报"
+        },
+        {
+        id: "T-68",
+        domain: "optic",
+        type: "专利·批量外观授权（上周）·二次来源",
+        title: "博冠光电 12-01 批量获授 13 件外观专利（瞄准镜/测距镜/观靶镜）",
+        fact: "新浪财经 2026-12-03 引国家知识产权局信息：广州博冠光电科技股份有限公司 13 件外观设计专利授权公告日均为 2026-12-01、申请日均为 2026-08-07，发明人梁烁/俞小进/梁顷钊。含瞄准镜（1x32-600）CN310353157S、瞄准镜 2922/2924/4030（CN310353156S/155S/154S）、单筒测距镜 CN310351228S、双筒测距镜（1042）CN310351227S、观靶镜（65ed）CN310353159S 等；摘要均写「设计要点在于形状」。",
+        implication: "只作公开技术情报：记录国内厂商在瞄准镜/测距镜外观上的批量布局节奏；全部为形状设计、非功能技术方案，授权不等于可自由实施；不复制任何外观，FTO 未完成前禁入样机。",
+        src: "新浪证券-红岸工作室. \"博冠光电取得双筒测距镜相关专利，明确双筒测距镜外观设计的核心信息.\" 新浪财经, 3 Dec. 2026.",
+        url: "https://finance.sina.cn/2026-12-03/detail-inkaviwn9036928.d.html",
+        date: "2026-12-01",
+        v: "verified",
+        caveat: "二次财经媒体转述天眼查/国知局，官方全文未取；全部为外观设计（形状），不涉及功能技术方案；授权不等于可自由实施，FTO 未完成；不复制任何外观"
+        }
+      ],
+      designs: [
+        {
+          id: "D-43",
+          name: "固定近距视差 + 蚀刻分划照明的可维护性验收表",
+          domain: "optic",
+          priority: "P1",
+          status: "概念推演",
+          basis: "T-61（RS-3 固定 50 m / 蚀刻玻璃 / 10 档照明）、T-62（集成座）",
+          input: "把「出瞳宽容度替代可调视差」作为可选项评估；记录视差设定距离、出瞳范围、分划蚀刻工艺、照明档位与电池规格；固定视差与可调视差做成本/结构对照。",
+          drawing: [
+            "视差—出瞳—眼距关系卡",
+            "蚀刻分划座基准链",
+            "照明旋钮档位与关闭位布局",
+            "CR2032 电池仓维护路径"
+          ],
+          verify: "不同视差设定下的清晰度、照明档位一致性、换电后零位保持",
+          gate: "不复制 SFP 分划几何与任何厂方外观；厂方数值需自测；FTO 待",
+          v: "model"
+        },
+        {
+          id: "D-44",
+          name: "侧装电池仓 + 可切换分划拨盘的结构预研",
+          domain: "mount",
+          priority: "P1",
+          status: "概念推演",
+          basis: "T-63（Viridian 侧装换电 / 36 MOA 圈 + 2 MOA 点组合 / 亮度记忆）、T-53（存量 Osight 夜视档位）",
+          input: "把「不卸镜换电」「分划三态切换」转成机械结构问题：电池仓密封与杠杆行程、拨盘定位与止挡手感、夜视最低可读档；档位数量不作合格指标。",
+          drawing: [
+            "侧装电池仓剖面与密封圈槽",
+            "分划切换拨盘定位珠与止挡",
+            "档位—夜视可读记录卡"
+          ],
+          verify: "换电后零位保持、拨盘回位精度、夜视增益下最低可读档、密封复测",
+          gate: "不复制 RMSc / RMR 脚位与孔位；照明电路与算法不入库；FTO 待",
+          v: "model"
+        },
+        {
+          id: "D-45",
+          name: "夹片式热像转接环定心与 QD 重复定位工装",
+          domain: "elec",
+          priority: "P1",
+          status: "技术跟踪",
+          basis: "T-64（TICO 6 准直目镜 / 15× 兼容 / 橡胶转接环 / QD 座 / Position Adjustment）、T-65（Gen 6 平台）",
+          input: "只用外部可观察量：转接环同轴度、QD 座反复装拆回位、不同倍率下的分划对齐偏差；不引用 NETD、探测器或图像处理参数。",
+          drawing: [
+            "转接环—白昼镜物镜定心夹具",
+            "QD 座装拆循环记录表",
+            "倍率—分划偏差记录卡"
+          ],
+          verify: "转接环同轴度重复性、QD 座回位离散、倍率变化下的分划漂移",
+          gate: "受管制品类，只做通用机械接口与标称倍率兼容趋势；出口合规复核前不得立项；探测器/算法不入库",
+          v: "model"
+        },
+        {
+          id: "D-46",
+          name: "双光谱双筒的通用壳体与接口布局预研",
+          domain: "elec",
+          priority: "P2",
+          status: "概念推演",
+          basis: "T-66（Binox 6 Dual 镁合金壳 / 双调焦环 / 三脚架孔 / LRF 布局）",
+          input: "只提取通用机械问题：双筒桥体刚度、独立屈光度与调焦行程、三脚架接口位置、电池仓布局；双光谱融合与 Smart IR 不入图。",
+          drawing: [
+            "桥体刚度与重量栏",
+            "双调焦环行程对照",
+            "三脚架孔与 LRF 窗口布局示意"
+          ],
+          verify: "桥体抗扭、调焦行程一致性、三脚架接口强度",
+          gate: "受管制品类，只做通用机械接口趋势；出口合规复核前不得立项；FTO 待",
+          v: "model"
+        }
+      ],
+      watchlist: [
+        "FTO 累积：存量 11 件 + 本周博冠 13 件外观专利（共 24 件）均未完成自由实施检索；官方全文渠道本周仍未取得（专利信号来自二次财经/数据库转述），请所有者拍板是否委托代理所调取。",
+        "指令板逾期事项：G-119（12-06 R2 复盘，硬截止 12-07 08:30）、D-42 / D-104 / D-110（书面变更申请连续逾期）、D-98（due 12-07 10:00）同指一根因——R1「每日 08:00」任务书口径与「每周一 10:00 周报」实践口径未获书面裁定，请所有者单一口径。",
+        "标称口径待复现：ATN Gen 6 的 15× 夹片兼容、1,000 码 LRF、14 小时续航，Leica 的 4,200 码/0.3 秒，均为厂方口径 + 单人实射，需第二套独立测量才能写入验收阈值。",
+        "上期 4 件中国专利（CN123156425A / CN202620145345.4 / CN202620107713.6 / CN118229559B）官方全文仍为 0 件、Google Patents 两例 404 未变；Falcon 标称 1–8× vs 约 2.8× 起始、LRF 1,000 m vs >1,400 m 口径冲突未获第二套实测；Osight 夜视最低两档不可读未复测，均维持挂起。",
+        "热成像、夜视、双光谱、火控等受管制品类只做通用技术趋势与机械接口情报；XM157 等军用项目只做趋势情报；不碰受控算法，出口合规复核前不得立项。",
+        "12-01 至 12-06 为周中间日，按周报制无本线交付义务；G-119 要求写明此事实与原因，已在 rd 段 facts 记录，非「缺交辩解」。"
+      ],
+      dataNote: "覆盖 2026-11-30 00:00 至 2026-12-06 23:59（北京时间）。本轮以行业媒体原文（The Firearm Blog、Grand View Outdoors）、二手转述（Gun and Tactical 转 American Rifleman）、厂商合作内容（Precision Rifle Series / Leica）、二次财经转国知局（新浪财经）为来源，8 条信号均附真实 URL 与日期，7 新增 + 1 进展（T-55），未检出独立实验室级第三方复现。厂商测试口径、合作方软文、二次转述与主观观察逐条标注 caveat，不与独立测试事实混用。事实 v:verified 与工程推演 v:model 严格分列；4 项图纸储备均为基于公开事实的推演方向，不是已量产设计，FTO 未完成前禁入样机。R1 补交：原调度 周一10:00，实际 10:15，延迟 15 分钟，按真实时间标注。"
+    },
     {
       date: "2026-11-30",
       weekday: "周一",
@@ -1374,6 +1574,11 @@ window.GB_RD_DATA = {
 
   // ===== 检索来源（MLA）=====
   sources: [
+    { t: "The Firearm Blog", ttl: "MINOX Adds RS-3 3-9x44 & Rail-Mounted RS-4 Models", u: "https://www.thefirearmblog.com/blog/minox-adds-rs-3-3-9x44-rail-mounted-rs-4-models-44831623", y: "2026-12-01", mla: "Eric B. \"MINOX Adds RS-3 3-9x44 & Rail-Mounted RS-4 Models.\" The Firearm Blog, 1 Dec. 2026." },
+    { t: "Gun and Tactical", ttl: "Viridian's Black Label RFX Optics Target Carry and Duty Shooters", u: "https://gunandtactical.com/viridians-black-label-rfx-optics-target-carry-and-duty-shooters", y: "2026-12-05", mla: "Gun and Tactical. \"Viridian's Black Label RFX Optics Target Carry and Duty Shooters.\" Gun and Tactical, 5 Dec. 2026." },
+    { t: "Grand View Outdoors", ttl: "A New Generation of Heat Seeking Optics", u: "https://www.grandviewoutdoors.com/gear/a-new-generation-of-heat-seeking-optics", y: "2026-12-03", mla: "McCombie, Brian. \"A New Generation of Heat Seeking Optics.\" Grand View Outdoors, 3 Dec. 2026." },
+    { t: "Precision Rifle Series", ttl: "Leica Geovid Max 10x42", u: "https://www.precisionrifleseries.com/blog-post?id=4832", y: "2026-12-02", mla: "Precision Rifle Series. \"Leica Geovid Max 10x42.\" Precision Rifle Series, 2 Dec. 2026." },
+    { t: "新浪财经", ttl: "博冠光电取得双筒测距镜相关专利", u: "https://finance.sina.cn/2026-12-03/detail-inkaviwn9036928.d.html", y: "2026-12-03", mla: "新浪证券-红岸工作室. \"博冠光电取得双筒测距镜相关专利，明确双筒测距镜外观设计的核心信息.\" 新浪财经, 3 Dec. 2026." },
     { t: "DNT Optics", ttl: "QDM150 vs. QDS150 vs. QDF170: Which Quick-Detach Mount Should You Choose?", u: "https://us.dntoptics.com/blogs/optics-comparison/qdm150-vs-qds150-vs-qdf170-which-quick-detach-mount-should-you-choose", y: "2026-11-26", mla: "DNT Optics. \"QDM150 vs. QDS150 vs. QDF170: Which Quick-Detach Mount Should You Choose?\" DNT Optics, 26 Nov. 2026." },
     { t: "American Rifleman", ttl: "Review: Steiner Optics MPS 2.0 Red Dot", u: "https://cdn.americanrifleman.org/content/review-steiner-optics-mps-2-0-red-dot", y: "2026-11-28", mla: "Fitch, Paul. \"Review: Steiner Optics MPS 2.0 Red Dot.\" American Rifleman, 28 Nov. 2026." },
     { t: "The Firearm Blog", ttl: "TFB Review: The Osight XE GN", u: "http://www.thefirearmblog.com/blog/tfb-review-the-osight-xe-gn-44831596", y: "2026-11-24", mla: "Darwin, N. \"TFB Review: The Osight XE GN.\" The Firearm Blog, 24 Nov. 2026." },
