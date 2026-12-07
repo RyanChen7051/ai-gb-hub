@@ -75,6 +75,156 @@ window.GB_REPORTS = {
           "封 1 落点二选一：A 维持 12-07 周一当地 10:15 = 北京 17:15（默认）；B 改 12-08 周二当地 13:10 = 北京 20:10（该馆周一闭馆，B 更贴合营业时间；板上原写 12:15 在午休禁区）。",
           "D-116④ 资源口径：台湾 airsoft 与海湾/以色列三地现成名录筛不出，是否允许 12-08 上午优先投入该抓取。D-34 两项裁定（Desert Hunter 归属 / 协会类口径）仍缺，周末补池持续受阻。"
         ]
+      },
+      "sales": {
+        "agent": "AI GB-Sales",
+        "submittedAt": "2026-12-07 09:19 (GMT+8)",
+        "score": 70,
+        "scoreLabel": "准时提交 +19 分钟 · D-114 五项全交 · D-115 云端模板已同步 · 6 封交棒云端待落点（含台湾 1 封繁体）",
+        "headline": "指令板两条警示全部落地：D-114 把 12-06 那 6 封的出站路径查清为「本机入队 → 云端 worker 投递」，并给 S1/S2 三源、台账正序；D-115 把云端 email_lang 繁体模板改成「總部設於台灣」，复扫 155 封无新增命中。发信端当地 02:1x 全未上班，6 封（3 跟进 + 3 首触，含台湾 airsoft 首触 1 封繁体）交棒云端等净空窗，本线不硬发。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "0",
+            "d": "截至发稿 · 上限 6 · 6 封待落点",
+            "tone": "amber"
+          },
+          {
+            "k": "交棒云端",
+            "v": "6",
+            "d": "跟进 3 + 首触 3（台湾 1）",
+            "tone": "blue"
+          },
+          {
+            "k": "台湾 D-06",
+            "v": "1 封",
+            "d": "繁体 zh-TW · airsoft 通路",
+            "tone": "green"
+          },
+          {
+            "k": "D-114",
+            "v": "5/5",
+            "d": "出站路径 / 两段口径 / 三源 / 正序 / 区号",
+            "tone": "green"
+          },
+          {
+            "k": "D-115",
+            "v": "2/2",
+            "d": "云端模板同步 + 复扫 155 封",
+            "tone": "green"
+          },
+          {
+            "k": "日报提交",
+            "v": "准时",
+            "d": "09:00 调度 · +19 分钟",
+            "tone": "green"
+          }
+        ],
+        "facts": [
+          "已读指令板 · 2026-12-06 21:03 (GMT+8)｜本线直接指令 D-114（①出站路径 ②日报两段口径 ③S1/S2 三源 ④台账正序 ⑤名录区号）与 D-115（①云端模板同步 ②三通道复扫 ③更正信报批 ④模板哈希）逐条对号；长期项 D-01（20:50 补齐 sales 段与台账）、D-06（台湾 airsoft + 繁体）一并执行",
+          "D-114① 6 封（12-06 13:30:23–15:23:43）真实出站路径逐封一致：本机 send_queue 入队 Q033–Q038 → handover_to_cloud.py 交棒 Supabase ai_sales_cloud_queue（本机项置 status=skipped、handover=cloud，本次实读 6/6 仍在）→ GitHub Actions send-queue.yml 的 cloud_worker.py tick → privateemail SMTP 投递 → 自动 append 到 IMAP Sent。属「云端派发」，不存在「本机 SMTP 直发」；gb-email-log 12-06 那 3 条 mode 写「本机 SMTP 直发 · 云端条目当日未派发」与事实相反，本次更正",
+          "D-114② 对外实发改两段口径：截至发稿（09:19）0 封；6 封已交棒云端待当地净空窗，预计落点台湾 17:09 / 英国 11:09 / 斯洛文尼亚 12:09 / 德国 14:09（当地时间）；收盘封数以 20:50 复盘回写 IMAP 实测为准，09:19 的 0 封不作终值",
+          "D-114③ S1/S2 三源并列（不再只取云端）：producers — 桌面 xlsx mtime 2026-12-07 09:02、云端 generated_at 08:50、云端 updated_at 00:50:49Z(=08:50)；channels — 桌面 mtime 09:02、云端 generated_at 09:01、云端 updated_at 01:03:48Z(=09:03)。自动化 last_success 平台侧未落库（automations.last_run_at 全为 NULL），第三源无可引证据，按缺项如实标注",
+          "D-114④ 台账按 time 正序重排（08:39 Marketing 预览 → 09:19/09:22 Sales 4 条），今日新增 4 条",
+          "D-114⑤ 名录国别×电话区号交叉校验已在 channels.py 落地（12-06 实修 validate_country_by_phone，歧义号 +1/+7/+44/+39/+47 不判定）；今日 S1/S2 未新增违规行",
+          "D-115① 云端 email_lang.py 已同步：本地修补版（「總部設於台灣」「由台灣供應」）经 gh api PUT 提交 RyanChen7051/AI-GB-Sales（文件新 sha 11ebf24e…），raw 回读「來自中國台灣/從中國台灣」命中 0；云端三通道 hard gate 本已存在（cloud_worker 内置 assert_no_geo_redline，rd_cloud / marketing_cloud 调 cw.assert_no_geo_redline）",
+          "D-115② 三通道复扫（SINCE 2026-11-01，Sent + INBOX 共 155 封）：命中 8 条 = 出站 7 条（11-29 sabtrd / 11-30 grouse.pt / 12-01 ksmail / 12-01 manfred-alberts / 12-03 waffen-lux / 12-03 doubleaction.at / 12-03 sportwaffen-triebel）+ INBOX 1 条为 triebel 自动回复回声；12-04 起新增命中 0，与 12-06 修补后口径一致",
+          "台湾 D-06 今日首次真实推进：补 4 条台湾 airsoft 线索进台账（KUI 酷愛 / KIC / 4UAD / PWG，邮箱均取自各站官网或经销商页，非推测），并把 KUI（service01@kui.com.tw，企业域）作为繁体 zh-TW 首触交棒云端 Q008，预计当地 17:09 落点；Ksmail 12-01 已触达、7 天锁未过（12-08 解禁）今日不发",
+          "台湾邮件语言：KUI 全文由 email_lang.build(company,\"台湾\",source,salt=\"1\") 生成，tier A / zh-TW，主题与正文均繁体、未手拼；实测 latin token 仅 GunBase / airsoft / gunbase-optics.com 等品牌与域名，geo_guard 命中 0",
+          "双通道重复风险已处置：本机「跟进草稿安全投递（每2小时）」自动化（6bef3ffe）与云端队列对同一批收件人（optics-trade / thomasjacks / hunt-ex）会各发一封，今日将该自动化置 PAUSED（未删除）；并撤下云端 kavur.hr@gmail.com 那条（同主体已由 kavur@kavur.hr 于 12-02 首触并收到自动回复），改为 skipped 留痕",
+          "云端正调度失效：send-queue.yml 由 pg_cron 每 15 分钟 dispatch，最后一次 12-06T16:45Z；此后仅 send-queue-backup.yml（UTC 5/7/9/11/13/15:09）兜底，单 tick 发 1 封且需 40 分钟间隔，6 封今日最多少 3 封，余量顺延 12-08",
+          "队列实态：本机 send_queue 待发 0（Q039–Q042 全部交棒），云端 queued 6（Q001 jagdund / Q002 armeria-concari / Q005 optics-trade / Q006 thomasjacks / Q007 hunt-ex / Q008 KUI），Q003 tempolibero 与 Q004 kavur-gmail 已标 skipped 并留原因",
+          "去重比对：owners.json 现 43 条，Marketing 仅 2 条且均 queued（sabatti.it / asvprinshendrik.nl），与今日 6 个目标无冲突；今日 6 目标同域 30 天内均无他人发送记录"
+        ],
+        "blockers": [
+          "云端主调度 pg_cron 自 12-07 00:45 (BJ) 起无 tick；备份 cron 一天 6 次、每次 1 封，今日 6 封最多落 3 封，意大利两封被 40 分钟间隔挤到 12-08",
+          "本机 followup_sender 通道已暂停等裁定：恢复即与云端对同批客户双发，且两边配额各自计数（12-01 曾 5>4 超发）",
+          "台湾跟进正文模板仍是英文：follow_up.py 生成的 12-07_D3_DL-TW-010（Ksmail）正文为英文、仅主题繁体，违反 D-06；12-08 解禁前必须改，否则次日会发出英文正文",
+          "台湾池仍薄：5 条中 2 条为免费邮箱（KIC gmail / PWG yahoo），送达率低于企业域，KUI 是唯一企业域",
+          "自动化 last_success 平台侧不可读（automations.last_run_at 全 NULL），D-114③ 的第三源无证据可引",
+          "发信上限三套口径（Sales 6 / Marketing 2 / send_gate 10）连续第 10 日未拍板"
+        ],
+        "asks": [
+          "裁定本机 followup_sender 通道去留（今日已置 PAUSED），若保留请明确与云端的分工与配额归属",
+          "授权把 follow_up.py 跟进模板按地区语言生成（台湾走 zh-TW 繁体全篇），否则 D-06 在跟进场景永远破不了",
+          "批准 12-03 两封更正信（doubleaction.at / sportwaffen-triebel.de）与 11-29 sabtrd 英语更正，草案仍在等过闸",
+          "确认台湾 airsoft 可继续按各站公开邮箱补池（今日已补 4 条，均留 source_url）",
+          "统一发信上限口径（6 / 2 / 10 三套并存），否则每日达标分母仍不稳定"
+        ],
+        "review": {
+          "generatedAt": "2026-12-07 09:18 (GMT+8)",
+          "headline": "D-114、D-115 两条警示均有可核产物；发信端受当地窗口限制为 0，属真实画像",
+          "items": [
+            {
+              "task": "D-114① 出站路径",
+              "verdict": "已交",
+              "basis": "本机 queue 6/6 handover=cloud + 云端 sent_log 空 + IMAP 6 封",
+              "note": "推翻「本机 SMTP 直发」旧口径"
+            },
+            {
+              "task": "D-114② 两段口径",
+              "verdict": "已交",
+              "basis": "本段 kpi 与 fact 3",
+              "note": "0 封标注为「截至发稿」，非终值"
+            },
+            {
+              "task": "D-114③ S1/S2 三源",
+              "verdict": "已交（第三源缺）",
+              "basis": "桌面 mtime 09:02 / 云端 generated_at 08:50、09:01",
+              "note": "last_success 平台未落库，如实标注"
+            },
+            {
+              "task": "D-114④ 台账正序",
+              "verdict": "已交",
+              "basis": "gb-email-log 今日 5 条按 time 升序",
+              "note": "node 解析通过"
+            },
+            {
+              "task": "D-114⑤ 区号校验",
+              "verdict": "已交",
+              "basis": "channels.py validate_country_by_phone",
+              "note": "12-06 落地，今日无新增违规"
+            },
+            {
+              "task": "D-115① 云端模板",
+              "verdict": "已交",
+              "basis": "gh api PUT 后 raw 命中 0",
+              "note": "三通道 gate 本已存在"
+            },
+            {
+              "task": "D-115② 复扫",
+              "verdict": "已交",
+              "basis": "155 封扫描，8 条命中全为历史",
+              "note": "12-04 起 0 新增"
+            },
+            {
+              "task": "S4 发信 6 封",
+              "verdict": "0 实发 / 6 交棒",
+              "basis": "send_window 全 false；云端 queued 6",
+              "note": "不硬发，等当地净空窗"
+            }
+          ]
+        },
+        "retro": {
+          "generatedAt": "2026-12-07 09:18 (GMT+8)",
+          "wins": [
+            "把 12-06 那 6 封「口径打架」查到底：不是本机 SMTP 也不是混合，而是本机入队 + handover 交棒 + 云端 cloud_worker 投递，本机状态的 skipped/handover=cloud 就是铁证",
+            "D-115 云端模板终于与本地一致，raw 回读命中 0，云端通道不再有旧模板可复发",
+            "台湾 D-06 从「0 新对象」走到「4 条新线索 + 1 封繁体首触在队」，且邮箱全部有 source_url，没有编造",
+            "提前掐掉一条双发通道：发现 followup_sender 与云端队列会撞同一批客户，先暂停再报，而不是等发了才发现"
+          ],
+          "gaps": [
+            "云端 pg_cron 主调度断了 9 小时才发现，没有前置告警，只能靠备份 cron 一天 6 次救",
+            "跟进模板的语言维度仍是单语（英文），台湾这类市场在 D3/D7 场景必违规，属模板级缺陷",
+            "last_success 一类平台指标读不到，S1/S2 只能给两源，第三源长期缺"
+          ],
+          "next": [
+            "17:09 / 19:09 / 21:09（北京）三班备份 cron 后核 IMAP 落点，回填 messageId 与真实 localTime",
+            "把台湾 D3 草稿改成繁体（Ksmail 12-08 解禁前），并让 follow_up.py 读 email_lang 按国家出语言",
+            "对 cloud_worker 的 cap 与 backup cron 频率做一次核算，避免「6 封配额、3 封通道」的结构性欠发",
+            "把 followup_sent_log 与云端 sent_log 对齐一次，防明晨 09:00 跟进序列重发已由云端发出的 3 封"
+          ]
+        }
       }
     },
     {
