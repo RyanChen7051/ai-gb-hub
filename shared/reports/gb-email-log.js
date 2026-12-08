@@ -7,6 +7,26 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:40:50",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "待审（两封已于 08:40 入云端私有表 approved=true，17:15 / 20:45 由云端 worker 投递）",
+          "messageId": "msg_IemUQBd924XjTO9RSqt0_Pu9WI1vS_uUk-zjckL0hgOxKw",
+          "note": "两封非交易型合作信全文+双时区落点预览（指令板 2026-12-07 22:25，已读）：封1 Shooting-Inn Aarau West（CH / Oberentfelden，12-08 当地 10:15 = 北京 17:15，主题 IPSC course ladder, dynamic range optics，131 词）/ 封2 Celeritas Shooting Club（HU / Budapest-Soroksár，12-08 当地 13:45 = 北京 20:45，主题 299 firearms, Budapest guest-day optics，140 词）。今日两落点由积压两封占满，无新选源、剩余积压 0。对外实发 0 封，quotaUsed 记 0；预览不计对外配额。Agent Mail 余量 47/50。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "weekday": "周一",
       "quotaUsed": 0,
