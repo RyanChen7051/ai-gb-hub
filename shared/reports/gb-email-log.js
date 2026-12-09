@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-09",
       "weekday": "周三",
-      "quotaUsed": 0,
+      "quotaUsed": 1,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -23,9 +23,23 @@ window.GB_EMAIL_LOG = {
           "status": "已发送（预览）",
           "messageId": "msg_HY8SuBWxIW9HJE3wNk9bzLL-x3SnY2LzvhvU2UbDLNwWng",
           "note": "预览不计对外配额。封1 HAWKE Optics（UK）当地 10:15 = 北京 18:15；封2 GPO USA（US）当地 10:15 美东 = 北京 23:15。两封已入云端队列 approved=true（PUSH 200），对外实发由云端 7x24 执行，本线不直发、不重复记账。"
+        },
+        {
+          "time": "09:30:58",
+          "localTime": "2026-12-09 09:30 (Asia/Taipei)",
+          "netWindow": "台湾 09:30-11:50 / 13:40-17:15",
+          "agent": "AI-GB-Sales",
+          "to": "jenshuen@ksmail.seed.net.tw",
+          "subject": "Follow-up: 想找入門價位的光學產品線嗎？",
+          "type": "跟进信",
+          "mode": "本机直发（SMTP 587 · send_mail.py，过 send_gate 六道校验）",
+          "status": "已发送",
+          "messageId": "<179677985383.17130.15877740786232134295@gunbase-optics.com>",
+          "note": "繁体 zh-TW / airsoft 通路（D-06）。Ksmail 首触 2026-12-01，本次为 D8 二次触达，间隔 8 天，IMAP INBOX 复核 0 回复。主题与正文均由 email_lang.build(...,'台湾','Morini',salt='b2') 产出，全篇繁体、无地理标签、无价格。当地 09:30 正落净空窗起点。"
         }
       ],
-      "note": "对外实发 0：截至台账写入时尚未到落点（18:15 / 23:15）。实发由云端 worker 写入本台账 mode=对外，本线不代写。12-08 两封（Shooting-Inn / Celeritas）已于 12-08 20:15:17 / 21:00:22 出站，已计入 12-08 块 quotaUsed=8，本日不重复计。"
+      "note": "对外实发 1 封（09:30:58 台湾 Ksmail 繁体跟进），配额 1/6；5 封已入队待当地净空窗（Q044 CESAR SHOP SI / Q045 Tactical Kft HU / Q046 Hans Wrage DE / Q047 Crogun DE / Q048 Bignami IT，落点北京 16:30 起，逐封间隔 ≥45 分钟）。本日显要事实：Supabase 全部 ai_* 表已 404（ai_sales_cloud_queue 等），云端交棒通道失效，SEND_CHANNEL 由 cloud 改 local 恢复本机发信；本机 SMTP 587 已恢复可连。",
+      "queuedToday": 5
     },
     {
       "date": "2026-12-08",
@@ -53,8 +67,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 1 封，配额 1/6；主题无地理标签。"
+          "messageId": "<179671862074.2093.13001987911653790481@gunbase-optics.com>",
+          "note": "Sales 第 1 封，配额 1/6；主题无地理标签。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "17:06:02",
@@ -64,8 +78,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 2 封（Kavur 补发核验一次性任务 17:05:20 触发后 42 秒出站），配额 2/6。"
+          "messageId": "<179672076050.2185.7244815325680422207@gunbase-optics.com>",
+          "note": "Sales 第 2 封（Kavur 补发核验一次性任务 17:05:20 触发后 42 秒出站），配额 2/6。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "17:36:12",
@@ -75,8 +89,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 3 封，配额 3/6。"
+          "messageId": "<179672257135.2172.7602007172450471369@gunbase-optics.com>",
+          "note": "Sales 第 3 封，配额 3/6。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "18:15:17",
@@ -86,8 +100,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 4 封，配额 4/6。"
+          "messageId": "<179672491667.2195.12904420717792388639@gunbase-optics.com>",
+          "note": "Sales 第 4 封，配额 4/6。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "18:45:37",
@@ -97,8 +111,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 5 封，配额 5/6。"
+          "messageId": "<179672673608.2063.11001519375451752690@gunbase-optics.com>",
+          "note": "Sales 第 5 封，配额 5/6。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "19:16:02",
@@ -108,8 +122,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端派发（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Sales 第 6 封，配额 6/6 —— 恰好满额，未超发（12-07 曾 8 封超发）。"
+          "messageId": "<179672856058.2081.17899482229282047508@gunbase-optics.com>",
+          "note": "Sales 第 6 封，配额 6/6 —— 恰好满额，未超发（12-07 曾 8 封超发）。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "20:15:17",
@@ -119,8 +133,8 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端 worker 投递（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Marketing 封1：计划北京 17:15（当地 10:15），实际 20:15:17（当地 13:15），晚 180 分钟；落在 CH 净空窗 13:10-15:15 内。queue status 仍 pending、messageId 未回写（D-126）。"
+          "messageId": "<179673211689.2174.3912051327198958832@gunbase-optics.com>",
+          "note": "Marketing 封1：计划北京 17:15（当地 10:15），实际 20:15:17（当地 13:15），晚 180 分钟；落在 CH 净空窗 13:10-15:15 内。queue status 仍 pending、messageId 未回写（D-126）。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         },
         {
           "time": "21:00:22",
@@ -130,11 +144,11 @@ window.GB_EMAIL_LOG = {
           "type": "对外",
           "mode": "云端 worker 投递（SMTP）",
           "status": "已出站（IMAP INTERNALDATE）",
-          "messageId": "",
-          "note": "Marketing 封2：计划北京 20:45（当地 13:45），实际 21:00:22（当地 16:00），晚 15 分钟；queue status 仍 pending（D-126）。Marketing 今日 2/2 首次双投达标。"
+          "messageId": "<179673482038.2149.1466556420251355576@gunbase-optics.com>",
+          "note": "Marketing 封2：计划北京 20:45（当地 13:45），实际 21:00:22（当地 16:00），晚 15 分钟；queue status 仍 pending（D-126）。Marketing 今日 2/2 首次双投达标。 messageId 于 2026-12-09 09:40 按 IMAP Message-ID 头回填（D-125②）。"
         }
       ],
-      "ledgerNote": "本日条目由总管席 2026-12-08 22:1x (GMT+8) 按 IMAP INTERNALDATE 重建：原文件仅 1 条预览、quotaUsed=0，与实发 8 封差 8 封。Sales 6/6（未超发）、Marketing 2/2（首次双投），全账号 8/50。8 封主题逐封复核无地理标签。"
+      "ledgerNote": "本日条目由总管席 2026-12-08 22:1x (GMT+8) 按 IMAP INTERNALDATE 重建：原文件仅 1 条预览、quotaUsed=0，与实发 8 封差 8 封。Sales 6/6（未超发）、Marketing 2/2（首次双投），全账号 8/50。8 封主题逐封复核无地理标签。 2026-12-09 09:40 补填 8 条 messageId（D-125② 办结）。"
     },
     {
       "date": "2026-12-07",
