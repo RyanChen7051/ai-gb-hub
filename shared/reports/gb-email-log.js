@@ -136,10 +136,10 @@ window.GB_EMAIL_LOG = {
           "to": "support@cesar-shop.com",
           "subject": "Follow-up: Tactical optics for CESAR SHOP – 93 SKUs",
           "type": "跟进信",
-          "mode": "本机 send_queue 队列（status=queued，已恢复）",
-          "status": "未出站（交棒云端后被覆盖丢失·留队待下一落点）",
+          "mode": "云端队列 Q010（22:06:48 二次交棒；本机 status=skipped / handover=cloud）",
+          "status": "未出站（已二次交棒云端 Q010 · 待 12-10 落点）",
           "messageId": "",
-          "note": "斯洛文尼亚｜当地 15:05 在窗，但今日配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 已恢复本地 queued。"
+          "note": "斯洛文尼亚｜当地 15:05 在窗，但今日配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q010（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         },
         {
           "time": "未发",
@@ -149,10 +149,10 @@ window.GB_EMAIL_LOG = {
           "to": "info@tactical.hu",
           "subject": "Follow-up: Tactical optics for Tactical Kft – 93 SKUs",
           "type": "跟进信",
-          "mode": "本机 send_queue 队列（status=queued，已恢复）",
-          "status": "未出站（交棒云端后被覆盖丢失·留队待下一落点）",
+          "mode": "云端队列 Q011（22:06:48 二次交棒；本机 status=skipped / handover=cloud）",
+          "status": "未出站（已二次交棒云端 Q011 · 待 12-10 落点）",
           "messageId": "",
-          "note": "匈牙利｜当地 15:05 在窗，但今日配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 已恢复本地 queued。"
+          "note": "匈牙利｜当地 15:05 在窗，但今日配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q011（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         },
         {
           "time": "未发",
@@ -162,10 +162,10 @@ window.GB_EMAIL_LOG = {
           "to": "wrage@hanswrage.de",
           "subject": "GunBase – Red Dots und Zielfernrohre für Hans Wrage & Co. GmbH",
           "type": "开发信",
-          "mode": "本机 send_queue 队列（status=queued，已恢复）",
-          "status": "未出站（交棒云端后被覆盖丢失·留队待下一落点）",
+          "mode": "云端队列 Q012（22:06:48 二次交棒；本机 status=skipped / handover=cloud）",
+          "status": "未出站（已二次交棒云端 Q012 · 待 12-10 落点）",
           "messageId": "",
-          "note": "德国｜当地 15:05 距 15:15 收窗仅 10 分钟，且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 已恢复本地 queued。"
+          "note": "德国｜当地 15:05 距 15:15 收窗仅 10 分钟，且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q012（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         },
         {
           "time": "未发",
@@ -175,10 +175,10 @@ window.GB_EMAIL_LOG = {
           "to": "info@crogun.de",
           "subject": "Optik für Crogun",
           "type": "开发信",
-          "mode": "本机 send_queue 队列（status=queued，已恢复）",
-          "status": "未出站（交棒云端后被覆盖丢失·留队待下一落点）",
+          "mode": "云端队列 Q013（22:06:48 二次交棒；本机 status=skipped / handover=cloud）",
+          "status": "未出站（已二次交棒云端 Q013 · 待 12-10 落点）",
           "messageId": "",
-          "note": "德国｜当地 15:05 距 15:15 收窗仅 10 分钟，且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 已恢复本地 queued。"
+          "note": "德国｜当地 15:05 距 15:15 收窗仅 10 分钟，且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q013（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         },
         {
           "time": "未发",
@@ -188,13 +188,13 @@ window.GB_EMAIL_LOG = {
           "to": "philipp.gruber@bignami.it",
           "subject": "Ottiche tattiche per Bignami – 93 referenze",
           "type": "开发信",
-          "mode": "本机 send_queue 队列（status=queued，已恢复）",
-          "status": "未出站（交棒云端后被覆盖丢失·留队待下一落点）",
+          "mode": "云端队列 Q014（22:06:48 二次交棒；本机 status=skipped / handover=cloud）",
+          "status": "未出站（已二次交棒云端 Q014 · 待 12-10 落点）",
           "messageId": "",
-          "note": "意大利｜当地 15:05 仍在午休，15:10 才开窗；且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 已恢复本地 queued。"
+          "note": "意大利｜当地 15:05 仍在午休，15:10 才开窗；且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q014（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         }
       ],
-      "note": "对外实发 8 封（全账号口径）：Sales 7 封 = 09:30:58 台湾 Ksmail 本机直发 + 16:30:22 起云端队列 Q001-Q006 共 6 封；Marketing 1 封 = 19:30:22 HAWKE Optics UK 合作信。Sales 上限 6 封，实发 7 封，超发 1 封。5 封（Q044 SI / Q045 HU / Q046 DE / Q047 DE / Q048 IT）确认未出站：13:03 交棒云端后被云端自身批次覆盖丢失，本地被误标 skipped，22:05 已恢复 queued 等 12-10 落点，今日不再发。两项数据质量缺陷：deblick.be 收件地址被电话号污染（22.17.48info@deblick.be），必退信；knifestock.sk 落点 13:15 在中东欧午休段内，属窗口外发送。",
+      "note": "对外实发 8 封（全账号口径）：Sales 7 封 = 09:30:58 台湾 Ksmail 本机直发 + 16:30:22 起云端队列 Q001-Q006 共 6 封；Marketing 1 封 = 19:30:22 HAWKE Optics UK 合作信。Sales 上限 6 封，实发 7 封，超发 1 封。5 封（Q044 SI / Q045 HU / Q046 DE / Q047 DE / Q048 IT）确认未出站：13:03 交棒云端后被云端自身批次覆盖丢失，本地被误标 skipped，22:05 恢复 queued 后，22:06:48 又被自动二次交棒至云端 Q010-Q014（queued，未与云端 Q001-Q009 冲突），等 12-10 落点；今日配额已超，不再补发。两项数据质量缺陷：deblick.be 收件地址被电话号污染（22.17.48info@deblick.be），必退信；knifestock.sk 落点 13:15 在中东欧午休段内，属窗口外发送。",
       "queuedToday": 5
     },
     {
