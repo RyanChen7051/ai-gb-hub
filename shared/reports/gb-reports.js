@@ -19,11 +19,11 @@ window.GB_REPORTS = {
         agent: "AI GB-Sales", score: 62,
         scoreLabel: "62/100 = 内容项 88（6 目标逐条去重与归属核对、3 封新客 MX PASS、台湾全篇繁体、主题零地理标签、gate 六道校验全过）× 时间项 0.7（调度 09:00，实际 09:41 提交，+41 分钟·延迟档）",
         submittedAt: "2026-12-09 09:41 (GMT+8) · 调度 09:00，+41 分钟（延迟档）；09:21 读板、09:24 六国 send_window、09:26 MX 三封 PASS 与入队、09:30:58 首封实发、09:36 闸门复读、09:41 台账与日报落盘",
-        headline: "台湾 Ksmail 繁体跟进 1 封已实发（09:30:58 当地 09:30 落净空窗）；另 5 封（SI/HU/DE/DE/IT）已入队待北京 16:30 起窗口。今日最大发现：Supabase 全部 ai_* 表已 404，云端交棒通道失效，SEND_CHANNEL 由 cloud 改 local 才恢复发信能力。",
+        headline: "当日对外实发 8 封（Sales 7 + Marketing 1），Sales 超上限 1 封：本机仅发台湾 1 封，其余 6 封由云端队列在 16:30-20:15 自主发出、本机零记录。计划中的 5 封（SI/HU/DE/DE/IT）确认全部未出站——13:03 交棒云端后被云端自身批次覆盖丢失，本地被误标 skipped，22:05 已恢复 queued。另曝两处缺陷：deblick.be 地址被电话号污染必退信、knifestock.sk 落点 13:15 在中东欧午休段内。",
         kpi: [
-          { k: "对外实发", v: "1", d: "09:30:58 台湾 Ksmail，IMAP 已核", tone: "green" },
-          { k: "入队待窗口", v: "5", d: "北京 16:30 起按 ≥45 分钟间隔派发", tone: "amber" },
-          { k: "配额", v: "1/6", d: "全账号 1/50，未超发", tone: "green" },
+          { k: "对外实发", v: "7", d: "本机 1（台湾 09:30:58）+ 云端 6（16:30:22-20:15:21），IMAP Sent 实读", tone: "green" },
+          { k: "入队待窗口", v: "5", d: "13:03 交棒云端即被覆盖丢失、本地误标 skipped，22:05 已恢复 queued，等 12-10 落点", tone: "amber" },
+          { k: "配额", v: "7/6", d: "超发 1 封（云端 6 封独立计数未并入本机上限）；全账号 8/50", tone: "red" },
           { k: "台湾 D-06", v: "繁体", d: "主题+正文全篇 zh-TW，airsoft 语境", tone: "green" }
         ],
         facts: [
@@ -35,13 +35,17 @@ window.GB_REPORTS = {
           "D-129① 已办（与 Marketing 合并交一份）：gh api repos/RyanChen7051/AI-GB-Sales/contents/email_lang.py 实读 sha=11ebf24eae16945a5969560bec81cc4539caaede、size=28847，与本机 git hash-object 完全一致；base64 解码后 grep China, Taiwan / Chinese Taipei / (Taiwan) 在主题与正文模板中命中 0，仅内部国家别名表与注释出现「中国台湾」字样（第 8/37/53/100/323/411 行），不进入外发文本。",
           "D-129③ 复核：今日 1 封已发主题「Follow-up: 想找入門價位的光學產品線嗎？」无地理标签；5 封待发主题为 EN×2 / DE×2 / IT×1，逐条 grep 无 China, Taiwan、无括号地理标签。",
           "本日结构性发现（新增 blocker）：Supabase 项目内 ai_sales_cloud_queue / ai_marketing_cloud_queue / ai_sales_reports 等表全部返回 PGRST205 404，handover_to_cloud.py 报「云端记录不存在（请先 bootstrap）」。即 12-06 起依赖的云端派发通道已整体失效，而 SEND_CHANNEL 仍写 cloud，导致 send_queue.py tick 直接「SKIP: 单通道模式」。已备份并将 SEND_CHANNEL 改为 local（备份 backups/SEND_CHANNEL.bak_20261209），本机 SMTP 587 实测可连、首封已成功出站。",
-          "今日 6 目标去重与归属：Ksmail（TW，首触 12-01，间隔 8 天）、CESAR SHOP（SI，11-26）、Tactical Kft（HU，11-26）为 D8/D13 二次触达；Hans Wrage & Co. GmbH（DE，wrage@hanswrage.de，A 档 88 分，Morini 名录，历史 0 触达）、Crogun（DE，A 档 88）、Bignami（IT，A 档 88）为首触。六家 owner 全为 GB-Sales，无 GB-Marketing 冲突，无 30 天内 Marketing 同域发送。"
+          "今日 6 目标去重与归属：Ksmail（TW，首触 12-01，间隔 8 天）、CESAR SHOP（SI，11-26）、Tactical Kft（HU，11-26）为 D8/D13 二次触达；Hans Wrage & Co. GmbH（DE，wrage@hanswrage.de，A 档 88 分，Morini 名录，历史 0 触达）、Crogun（DE，A 档 88）、Bignami（IT，A 档 88）为首触。六家 owner 全为 GB-Sales，无 GB-Marketing 冲突，无 30 天内 Marketing 同域发送。",
+          "22:05 核验结果（IMAP Sent SINCE 09-Dec-2026 全量 8 封，逐封比对）：① 09:30:58 jenshuen@ksmail.seed.net.tw（本机，msgid <179677985383.17130.15877740786232134295@gunbase-optics.com>）② 16:30:22 info@agb-jagdbedarf.de（云端 Q001，<179680502053.2164.14651525162058177398@gunbase-optics.com>）③ 17:00:21 info@hunters-world.de（云端 Q002，<179680682037.2181.3761372320182955977@gunbase-optics.com>）④ 17:30:25 info@jaegerschule.com（云端 Q003，<179680862421.2199.14407333163174000839@gunbase-optics.com>）⑤ 18:00:35 unterberger@waffendoc.at（云端 Q004，<179681043399.2132.9426651239831612835@gunbase-optics.com>）⑥ 18:30:58 22.17.48info@deblick.be（云端 Q005，<179681225726.2082.8386911566102444179@gunbase-optics.com>；地址坏必退信）⑦ 19:30:22 export@hawkeoptics.com（Marketing，<179681582119.2150.5147708752722007242@gunbase-optics.com>）⑧ 20:15:21 info@knifestock.sk（云端 Q006，<179681852047.2157.18201209706116965388@gunbase-optics.com>；当地 13:15 在午休窗内）。",
+          "5 封未出站逐封核验（IMAP Sent 12-09 全量无此收件人）：Q044 support@cesar-shop.com（SI，当地 15:05 在窗但配额已超）、Q045 info@tactical.hu（HU，同上）、Q046 wrage@hanswrage.de（DE，15:05 距 15:15 收窗 10 分钟且配额已超）、Q047 info@crogun.de（DE，同上）、Q048 philipp.gruber@bignami.it（IT，15:05 仍在午休至 15:10）。全部 status=queued 留待 12-10；22:05 空跑 send_queue tick --dry-run 实测被闸门拦下：「今日全域名已发 8 封，达新开发桶上限 4」，本日零补发。"
         ],
         blockers: [
           "云端通道致死：Supabase 全部 ai_* 业务表 404，云端队列与交棒脚本均不可用；本机 SMTP 587 已恢复，今日起发信能力完全落在本机，本机休眠即零发送。",
           "D-108「12-06 起新发信须过总管席人工闸」仍无系统实现，本线按既有 send_gate 六道校验（配额/窗口/去重/归属/内容指纹/红线）放行，请明示是否可以机器闸代人工闸。",
           "台湾 airsoft 池仅 Ksmail（本次已二次触达）+ KUI（12-07 已发）2 条可用，KIC / 4UAD / PWG 仅有 gmail / yahoo 免费邮箱，无企业域可证；补池仍缺。",
-          "发信上限三套口径（Sales 6 / Marketing 2 / gate 10）第 12 日未拍板；今日 1/6 未用满，主因是门窗外而非上限。"
+          "发信上限三套口径（Sales 6 / Marketing 2 / gate 10）第 12 日未拍板；今日改由云端口径主导，Sales 实际 7/6 已超发 1 封。",
+          "双通道各自计数（新增 P0）：云端 ai_sales_cloud_queue 实际存活并在 16:30-20:15 自主发出 6 封，本机 sent_log 与 send_gate 日志全程零记录；两套「4 封/日」互相看不见对方，合计 7 封突破 Sales 6 封上限。12-01 已发生过同一模式（本机 1 + 云端 4 = 5 > 4），今日复发。建议 cloud worker 与本机共用 external_sent 单一计数，或本机接管期间暂停云端 new_outreach 桶。",
+          "交棒即丢失（新增 P1）：handover_to_cloud.py 以固定 id Q001-Q005 追加，云端 worker 之后以同名 id 重建自己的批次，直接覆盖掉交棒内容。今日 5 封因此两通道皆失，属静默丢件，非发送失败。"
         ],
         asks: [
           "请确认 SEND_CHANNEL=local 的切换是否长期有效；若云端 Supabase 表是临时迁移，请给出新表名，以便交棒脚本对齐。",
