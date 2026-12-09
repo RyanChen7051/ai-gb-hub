@@ -7,9 +7,30 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:56:18",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "已发送（预览）",
+          "messageId": "msg_HY8SuBWxIW9HJE3wNk9bzLL-x3SnY2LzvhvU2UbDLNwWng",
+          "note": "预览不计对外配额。封1 HAWKE Optics（UK）当地 10:15 = 北京 18:15；封2 GPO USA（US）当地 10:15 美东 = 北京 23:15。两封已入云端队列 approved=true（PUSH 200），对外实发由云端 7x24 执行，本线不直发、不重复记账。"
+        }
+      ],
+      "note": "对外实发 0：截至台账写入时尚未到落点（18:15 / 23:15）。实发由云端 worker 写入本台账 mode=对外，本线不代写。12-08 两封（Shooting-Inn / Celeritas）已于 12-08 20:15:17 / 21:00:22 出站，已计入 12-08 块 quotaUsed=8，本日不重复计。"
+    },
+    {
       "date": "2026-12-08",
       "weekday": "周二",
-      "quotaUsed": 0,
+      "quotaUsed": 8,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -20,11 +41,100 @@ window.GB_EMAIL_LOG = {
           "subject": "[待审] 今日 2 封合作信",
           "type": "预览",
           "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
-          "status": "待审（两封已于 08:40 入云端私有表 approved=true，17:15 / 20:45 由云端 worker 投递）",
+          "status": "已阅（两封已于 08:40 入云端私有表 approved=true）",
           "messageId": "msg_IemUQBd924XjTO9RSqt0_Pu9WI1vS_uUk-zjckL0hgOxKw",
-          "note": "两封非交易型合作信全文+双时区落点预览（指令板 2026-12-07 22:25，已读）：封1 Shooting-Inn Aarau West（CH / Oberentfelden，12-08 当地 10:15 = 北京 17:15，主题 IPSC course ladder, dynamic range optics，131 词）/ 封2 Celeritas Shooting Club（HU / Budapest-Soroksár，12-08 当地 13:45 = 北京 20:45，主题 299 firearms, Budapest guest-day optics，140 词）。今日两落点由积压两封占满，无新选源、剩余积压 0。对外实发 0 封，quotaUsed 记 0；预览不计对外配额。Agent Mail 余量 47/50。"
+          "note": "预览不计对外配额。封1 Shooting-Inn Aarau West（CH）当地 10:15 = 北京 17:15；封2 Celeritas Shooting Club（HU）当地 13:45 = 北京 20:45。"
+        },
+        {
+          "time": "16:30:22",
+          "agent": "AI-GB-Sales",
+          "to": "info@luftgewehr-shop.com",
+          "subject": "GunBase – Red Dots und Zielfernrohre für Plümacher",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 1 封，配额 1/6；主题无地理标签。"
+        },
+        {
+          "time": "17:06:02",
+          "agent": "AI-GB-Sales",
+          "to": "kavur.hr@gmail.com",
+          "subject": "Follow-up: Optika za Kavur-Arma d.o.o.",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 2 封（Kavur 补发核验一次性任务 17:05:20 触发后 42 秒出站），配额 2/6。"
+        },
+        {
+          "time": "17:36:12",
+          "agent": "AI-GB-Sales",
+          "to": "info@waffen-kuhlmann.de",
+          "subject": "Value-Optik für Ihr Sortiment?",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 3 封，配额 3/6。"
+        },
+        {
+          "time": "18:15:17",
+          "agent": "AI-GB-Sales",
+          "to": "info@centre-tir.ch",
+          "subject": "Optiques tactiques pour Centre Tir – 93 références",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 4 封，配额 4/6。"
+        },
+        {
+          "time": "18:45:37",
+          "agent": "AI-GB-Sales",
+          "to": "waffen@egghart.at",
+          "subject": "Value-Optik für Ihr Sortiment?",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 5 封，配额 5/6。"
+        },
+        {
+          "time": "19:16:02",
+          "agent": "AI-GB-Sales",
+          "to": "geral@lojaamster.com",
+          "subject": "GunBase – puntos rojos y visores para Loja Amster",
+          "type": "对外",
+          "mode": "云端派发（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Sales 第 6 封，配额 6/6 —— 恰好满额，未超发（12-07 曾 8 封超发）。"
+        },
+        {
+          "time": "20:15:17",
+          "agent": "AI-GB-Marketing",
+          "to": "info@shooting-inn.ch",
+          "subject": "IPSC course ladder, dynamic range optics",
+          "type": "对外",
+          "mode": "云端 worker 投递（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Marketing 封1：计划北京 17:15（当地 10:15），实际 20:15:17（当地 13:15），晚 180 分钟；落在 CH 净空窗 13:10-15:15 内。queue status 仍 pending、messageId 未回写（D-126）。"
+        },
+        {
+          "time": "21:00:22",
+          "agent": "AI-GB-Marketing",
+          "to": "booking@celeritas-sch.com",
+          "subject": "299 firearms, Budapest guest-day optics",
+          "type": "对外",
+          "mode": "云端 worker 投递（SMTP）",
+          "status": "已出站（IMAP INTERNALDATE）",
+          "messageId": "",
+          "note": "Marketing 封2：计划北京 20:45（当地 13:45），实际 21:00:22（当地 16:00），晚 15 分钟；queue status 仍 pending（D-126）。Marketing 今日 2/2 首次双投达标。"
         }
-      ]
+      ],
+      "ledgerNote": "本日条目由总管席 2026-12-08 22:1x (GMT+8) 按 IMAP INTERNALDATE 重建：原文件仅 1 条预览、quotaUsed=0，与实发 8 封差 8 封。Sales 6/6（未超发）、Marketing 2/2（首次双投），全账号 8/50。8 封主题逐封复核无地理标签。"
     },
     {
       "date": "2026-12-07",
