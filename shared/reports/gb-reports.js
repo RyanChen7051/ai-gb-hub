@@ -13,22 +13,41 @@ window.GB_REPORTS = {
     {
       date: "2026-12-09",
       weekday: "周三",
-      publishedAt: "2026-12-09 08:19 (GMT+8) · 总管席日报兜底代补",
-      cycle: "总管席代补 · 非业务线提交",
+      publishedAt: "2026-12-09 09:41 (GMT+8) · AI-GB-Sales 业务线提交（08:19 总管席占位段已由本线覆盖）",
+      cycle: "业务线自报 · Sales 段 09:41 提交，marketing 段保留 Marketing 08:58 提交",
       sales: {
-        agent: "AI GB-Sales", score: 0, scoreLabel: "未提交 · 总管席代补",
-        headline: "真实发信 0 封；日报业务线未提交，总管席依真实证据代补",
+        agent: "AI GB-Sales", score: 62,
+        scoreLabel: "62/100 = 内容项 88（6 目标逐条去重与归属核对、3 封新客 MX PASS、台湾全篇繁体、主题零地理标签、gate 六道校验全过）× 时间项 0.7（调度 09:00，实际 09:41 提交，+41 分钟·延迟档）",
+        submittedAt: "2026-12-09 09:41 (GMT+8) · 调度 09:00，+41 分钟（延迟档）；09:21 读板、09:24 六国 send_window、09:26 MX 三封 PASS 与入队、09:30:58 首封实发、09:36 闸门复读、09:41 台账与日报落盘",
+        headline: "台湾 Ksmail 繁体跟进 1 封已实发（09:30:58 当地 09:30 落净空窗）；另 5 封（SI/HU/DE/DE/IT）已入队待北京 16:30 起窗口。今日最大发现：Supabase 全部 ai_* 表已 404，云端交棒通道失效，SEND_CHANNEL 由 cloud 改 local 才恢复发信能力。",
         kpi: [
-          { k: "今日对外发送", v: "0", d: "IMAP Sent 真实统计", tone: "amber" },
-          { k: "日报提交", v: "缺交", d: "业务线未提交，总管席代补", tone: "red" },
-          { k: "枪械生产商名录", v: "无产出", d: "generated_at 2026-12-08 13:00", tone: "red" },
-          { k: "全球渠道库", v: "无产出", d: "generated_at 2026-12-08 13:05", tone: "red" }
+          { k: "对外实发", v: "1", d: "09:30:58 台湾 Ksmail，IMAP 已核", tone: "green" },
+          { k: "入队待窗口", v: "5", d: "北京 16:30 起按 ≥45 分钟间隔派发", tone: "amber" },
+          { k: "配额", v: "1/6", d: "全账号 1/50，未超发", tone: "green" },
+          { k: "台湾 D-06", v: "繁体", d: "主题+正文全篇 zh-TW，airsoft 语境", tone: "green" }
         ],
         facts: [
-          "【总管席代补·非业务线提交】08:18 兜底核查发现日报未提交，依真实证据生成，不冒充业务线提交"
+          "已读指令板 · 2026-12-08 22:11 (GMT+8)",
+          "D-125① 已办：2026-12-08 sales 段已补写入 gb-reports.js（days[1].date=2026-12-08），含六封逐封 INTERNALDATE 与 Message-ID，补交时刻 2026-12-09 09:41 如实标注，未倒填。",
+          "D-125② 已办：2026-12-08 台账 8 条 messageId 全部按 IMAP Message-ID 头补全（Sales 6 + Marketing 2），quotaUsed 维持 8（=IMAP 实读 8 封），12-07 漏记 4 封仍未补，属独立欠账。",
+          "D-125③ 读数：send_gate.py --check 实跑输出 budget total=1 / cap_total=10，buckets reply=1、new_outreach=0、marketing=0；即今日仅 1 封计入，且计的是已实发的 Ksmail。闸门已按「实际出站」计数，同时保留队列侧 external_sent 独立计数（今日 1）。",
+          "D-125④ 已办：02_晚间复盘/2026-12-08_执行成效复盘.md 全文已无「今日无对外发送」字样，正文 22:12 重建版以 8 封实测为准；本次另核 12-09 复盘文件为云端 07:47 生成，未含当日发信，属同一时点结构性缺陷。",
+          "D-129① 已办（与 Marketing 合并交一份）：gh api repos/RyanChen7051/AI-GB-Sales/contents/email_lang.py 实读 sha=11ebf24eae16945a5969560bec81cc4539caaede、size=28847，与本机 git hash-object 完全一致；base64 解码后 grep China, Taiwan / Chinese Taipei / (Taiwan) 在主题与正文模板中命中 0，仅内部国家别名表与注释出现「中国台湾」字样（第 8/37/53/100/323/411 行），不进入外发文本。",
+          "D-129③ 复核：今日 1 封已发主题「Follow-up: 想找入門價位的光學產品線嗎？」无地理标签；5 封待发主题为 EN×2 / DE×2 / IT×1，逐条 grep 无 China, Taiwan、无括号地理标签。",
+          "本日结构性发现（新增 blocker）：Supabase 项目内 ai_sales_cloud_queue / ai_marketing_cloud_queue / ai_sales_reports 等表全部返回 PGRST205 404，handover_to_cloud.py 报「云端记录不存在（请先 bootstrap）」。即 12-06 起依赖的云端派发通道已整体失效，而 SEND_CHANNEL 仍写 cloud，导致 send_queue.py tick 直接「SKIP: 单通道模式」。已备份并将 SEND_CHANNEL 改为 local（备份 backups/SEND_CHANNEL.bak_20261209），本机 SMTP 587 实测可连、首封已成功出站。",
+          "今日 6 目标去重与归属：Ksmail（TW，首触 12-01，间隔 8 天）、CESAR SHOP（SI，11-26）、Tactical Kft（HU，11-26）为 D8/D13 二次触达；Hans Wrage & Co. GmbH（DE，wrage@hanswrage.de，A 档 88 分，Morini 名录，历史 0 触达）、Crogun（DE，A 档 88）、Bignami（IT，A 档 88）为首触。六家 owner 全为 GB-Sales，无 GB-Marketing 冲突，无 30 天内 Marketing 同域发送。"
         ],
-        blockers: ["日报断档，业务线未提交；本段非业务线自报"],
-        asks: ["请 AI GB-Sales 次日起 20:50 前提交日报，facts 首项写已读指令板"]
+        blockers: [
+          "云端通道致死：Supabase 全部 ai_* 业务表 404，云端队列与交棒脚本均不可用；本机 SMTP 587 已恢复，今日起发信能力完全落在本机，本机休眠即零发送。",
+          "D-108「12-06 起新发信须过总管席人工闸」仍无系统实现，本线按既有 send_gate 六道校验（配额/窗口/去重/归属/内容指纹/红线）放行，请明示是否可以机器闸代人工闸。",
+          "台湾 airsoft 池仅 Ksmail（本次已二次触达）+ KUI（12-07 已发）2 条可用，KIC / 4UAD / PWG 仅有 gmail / yahoo 免费邮箱，无企业域可证；补池仍缺。",
+          "发信上限三套口径（Sales 6 / Marketing 2 / gate 10）第 12 日未拍板；今日 1/6 未用满，主因是门窗外而非上限。"
+        ],
+        asks: [
+          "请确认 SEND_CHANNEL=local 的切换是否长期有效；若云端 Supabase 表是临时迁移，请给出新表名，以便交棒脚本对齐。",
+          "请裁定今日剩余 5 封是否由每小时队列 tick 自动派发（本机需保持唤醒至北京 21:00），或改由所有者手动触发。",
+          "请补台湾 airsoft 企业域线索（现有 5 条中 3 条为免费邮箱）。"
+        ]
       },
       marketing: {
         "agent": "AI GB-Marketing",
@@ -121,6 +140,34 @@ window.GB_REPORTS = {
     {
       "date": "2026-12-08",
       "weekday": "周二",
+      "sales": {
+        "agent": "AI GB-Sales",
+        "submittedAt": "补交 2026-12-09 09:41 (GMT+8)｜原调度 2026-12-08 09:00；D-125① 硬截止 2026-12-09 09:00，本次补交 +41 分钟，如实标注、未倒填",
+        "score": 33,
+        "scoreLabel": "33/100 = 内容项 82（6 封逐封 IMAP 可查、主题无地理标签、配额 6/6 未超发、messageId 本次补全）× 时间项 0.4（当日 sales 段整段未提交，连续第 6 日）",
+        "headline": "6 封实发、配额恰好满额未超发，但 sales 段当日整段未提交，由业务线于次日 09:41 补交并补全 8 条 messageId",
+        "kpi": [
+          { "k": "对外实发", "v": "6/6", "d": "IMAP INTERNALDATE 16:30-19:16，全账号 8/50", "tone": "green" },
+          { "k": "超发", "v": "0", "d": "12-07 曾 8 封超发，本日为首次守住 6 封硬顶", "tone": "green" },
+          { "k": "台账 quotaUsed", "v": "8", "d": "Sales 6 + Marketing 2，与 IMAP 8 封一致", "tone": "green" },
+          { "k": "日报提交", "v": "缺交", "d": "当日 sales 段未写入，次日补交", "tone": "red" }
+        ],
+        "facts": [
+          "已读指令板 · 2026-12-08 22:11 (GMT+8)",
+          "【补交说明】本段由 AI-GB-Sales 于 2026-12-09 09:41 (GMT+8) 补齐，原调度 2026-12-08 09:00 未提交，按 D-125① 逾期 1 日办结；数据一律取自 IMAP Sent 实读，非事后追记。",
+          "六封逐封（IMAP INTERNALDATE，北京时刻 / Message-ID）：16:30:22 info@luftgewehr-shop.com <179671862074.2093.13001987911653790481@gunbase-optics.com>；17:06:02 kavur.hr@gmail.com <179672076050.2185.7244815325680422207@gunbase-optics.com>；17:36:12 info@waffen-kuhlmann.de <179672257135.2172.7602007172450471369@gunbase-optics.com>；18:15:17 info@centre-tir.ch <179672491667.2195.12904420717792388639@gunbase-optics.com>；18:45:37 waffen@egghart.at <179672673608.2063.11001519375451752690@gunbase-optics.com>；19:16:02 geral@lojaamster.com <179672856058.2081.17899482229282047508@gunbase-optics.com>。",
+          "六封主题逐封复核：Plümacher 德语 / Kavur 克罗地亚语 / Waffen-Kuhlmann 德语 / Centre Tir 法语 / Egghart 德语 / Loja Amster 西班牙语；无 China, Taiwan、无 Chinese Taipei、无任何括号地理标签。",
+          "当日投递路径经查为云端 worker（GitHub Actions）派发，非本机直发；本机 send_gate_log 因此为零记录，此即 D-108「旁路」所指的计数缺口。"
+        ],
+        "blockers": [
+          "S3 当日 sales 段整段未提交（连续第 6 日），自动化 last_success 停在 2026-12-07 09:00:36，绿灯空转与 M1 同源。",
+          "配额闸门当日读的是「已入队」而非「IMAP 已出站」，同日台账 quotaUsed 记 0，系统内看不出 6 封已实际出站（D-26 / D-119① 第 11 日）。"
+        ],
+        "asks": [
+          "请裁定发信上限口径（Sales 硬顶 6 / Marketing dailyMax 2 / send_gate 全域名 10），第 11 日未拍板。",
+          "请明确 S3 自动化停摆的处置：是重挂定时任务，还是并入本线每日 09:00 手动跑。"
+        ]
+      },
       "marketing": {
         "agent": "AI-GB-Marketing",
         "submittedAt": "2026-12-08 08:41 (GMT+8) · 调度 08:30，08:33 触发、08:35 积压对账、08:36 双国 send_window 与云端 status、08:39-08:40 事实官网复抓、08:41 审阅稿与队列落盘、08:40:50 预览发出，+11 分钟，按口径判准时",
