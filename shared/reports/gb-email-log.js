@@ -7,6 +7,30 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:50:28",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "已发送（预览）",
+          "messageId": "msg_hLlncmZ0W4mS3GyiH0UUSU5sLzwGdApSdarxnIggIwP0lw",
+          "note": "预览不计对外配额。封1 Weigl Lőtér（HU）当地 10:15 = 北京 17:15；封2 Tiro a Volo Fano（IT）当地 13:45 = 北京 20:45。两封 approved=false，未入云端队列、未对外，待所有者批准后推送。"
+        }
+      ],
+      "note": "2026-12-10 Marketing 段：对外实发 0 封（两封待批，approved=false）、预览 1 封（08:50:28）、入队 2 封。积压 mkt_backlog 08:44 实跑待排 0 / 已闭环 10，今日两封全部新选源。D-132① 已按 IMAP 回写 12-09 两封（HAWKE 19:30:22 / GPO 23:15:17）。配额 0/50。",
+      "queuedToday": 2,
+      "salesSent": 0,
+      "marketingSent": 0
+    },
+    {
       "date": "2026-12-09",
       "weekday": "周三",
       "quotaUsed": 8,
@@ -194,8 +218,10 @@ window.GB_EMAIL_LOG = {
           "note": "意大利｜当地 15:05 仍在午休，15:10 才开窗；且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q014（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
         }
       ],
-      "note": "对外实发 8 封（全账号口径）：Sales 7 封 = 09:30:58 台湾 Ksmail 本机直发 + 16:30:22 起云端队列 Q001-Q006 共 6 封；Marketing 1 封 = 19:30:22 HAWKE Optics UK 合作信。Sales 上限 6 封，实发 7 封，超发 1 封。5 封（Q044 SI / Q045 HU / Q046 DE / Q047 DE / Q048 IT）确认未出站：13:03 交棒云端后被云端自身批次覆盖丢失，本地被误标 skipped，22:05 恢复 queued 后，22:06:48 又被自动二次交棒至云端 Q010-Q014（queued，未与云端 Q001-Q009 冲突），等 12-10 落点；今日配额已超，不再补发。两项数据质量缺陷：deblick.be 收件地址被电话号污染（22.17.48info@deblick.be），必退信；knifestock.sk 落点 13:15 在中东欧午休段内，属窗口外发送。",
-      "queuedToday": 5
+      "note": "2026-12-09 总管席按 IMAP INTERNALDATE 复核：Sales 7 封（09:30:58 本机 + 16:30:22/17:00:21/17:30:25/18:00:35/18:30:58/20:15:21 云端 6）、Marketing 2 封（19:30:22 hawkeoptics + 23:15:17 gpo-usa；2026-12-10 08:50 Marketing 线按 IMAP 复核更正，原写 1 封漏计封2）；另有 5 封计划未出站（已二次交棒云端 Q010-Q014，待 12-10 落点）、1 条预览（08:56:18）。配额 8/50。",
+      "queuedToday": 5,
+      "salesSent": 7,
+      "marketingSent": 2
     },
     {
       "date": "2026-12-08",
