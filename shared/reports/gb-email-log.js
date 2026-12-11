@@ -9,7 +9,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-11",
       "weekday": "周五",
-      "quotaUsed": 0,
+      "quotaUsed": 3,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -23,13 +23,56 @@ window.GB_EMAIL_LOG = {
           "status": "已发送（预览）",
           "messageId": "msg_ZKKvpBDHd-C0BNDr4to_fHTm4b4VZwq4AG8ZlYt_hPGytg",
           "note": "预览不计对外配额（Agent Mail 当日余额 46/50）。封1 Malmö Skyttegille（SE）当地 10:15 = 北京 17:15；封2 Club Principado de Tiro Olímpico（ES）当地 13:10 = 北京 20:10。两封 approved=false，未入云端队列、未对外，待所有者批准后推送。"
+        },
+        {
+          "time": "09:30:40",
+          "localTime": "台湾 09:30:40（周五）",
+          "netWindow": "09:30-11:50 / 13:40-16:15（台湾 airsoft 画像）",
+          "agent": "AI-GB-Sales",
+          "to": "kicbbgun@gmail.com",
+          "subject": "想找入門價位的光學產品線嗎？",
+          "type": "开发信",
+          "mode": "对外（本机 SMTP 直发，send_mail.py GATE PASS）",
+          "status": "已发送",
+          "messageId": "<179695263529.39125.7659509599478181671@gunbase-optics.com>",
+          "signer": "Sales team",
+          "note": "繁体 zh-TW / airsoft 通路（D-06）；正文与主题全繁体，email_lang.build(…,salt='2') 生成；落点当地 09:30 净空窗内，非硬发"
+        },
+        {
+          "time": "09:31:28",
+          "localTime": "台湾 09:31:28（周五）",
+          "netWindow": "09:30-11:50 / 13:40-16:15（台湾 airsoft 画像）",
+          "agent": "AI-GB-Sales",
+          "to": "info@4uadsmartairsoft.com",
+          "subject": "GunBase紅點鏡／瞄準鏡 — 給 4UAD Smart Airsoft",
+          "type": "开发信",
+          "mode": "对外（节流队列 Q049，launchd tick）",
+          "status": "已发送",
+          "messageId": "<179695268223.39285.15099356075002501967@gunbase-optics.com>",
+          "signer": "Sales team",
+          "note": "繁体 zh-TW / airsoft 通路（D-06）｜⚠ 与 09:32:10 同址第二封属并发重复（launchd tick 与人工 tick 同时取到 Q049；锁只在 shell 层，python 直调绕过）。已修 send_queue.py：flock 跨进程锁 + 同址当日防重。此条为 IMAP 对账补录，原 sent_log 被后写进程覆盖丢失"
+        },
+        {
+          "time": "09:32:10",
+          "localTime": "台湾 09:32:10（周五）",
+          "netWindow": "09:30-11:50 / 13:40-16:15（台湾 airsoft 画像）",
+          "agent": "AI-GB-Sales",
+          "to": "info@4uadsmartairsoft.com",
+          "subject": "GunBase紅點鏡／瞄準鏡 — 給 4UAD Smart Airsoft",
+          "type": "开发信",
+          "mode": "对外（节流队列 Q049，人工 tick）",
+          "status": "已发送",
+          "messageId": "<179695272376.39515.11336790472319557048@gunbase-optics.com>",
+          "signer": "Sales team",
+          "note": "繁体 zh-TW / airsoft 通路（D-06）｜并发重复的第二封，如实记 failed 口径为「重复投递」不适用（技术上已送达），故记已发送并在日报 blockers 单列"
         }
       ],
       "queuedToday": 2,
-      "salesSent": 0,
+      "salesSent": 3,
       "marketingSent": 0,
       "rdSent": 0,
-      "note": "2026-12-11 Marketing 段：对外实发 0 封（两封待批 approved=false）、预览 1 封（08:52:57）、入队 2 封。积压 mkt_backlog 08:45 实跑待排 0 / 已闭环 10，今日两封全部新选源。D-139① 已按 IMAP 回写 12-10 两封并更正实发 2/2。配额 0/50。"
+      "note": "截至 09:40 全账号当日真实出站 3 封（IMAP 实读），配额 3/50；均为台湾 airsoft 通路繁体 zh-TW（D-06）。4UAD 同址双发已如实记录并修复锁。",
+      "quotaNote": "IMAP Sent SINCE 11-Dec-2026 实读 3 封，全部 AI-GB-Sales 署名；Marketing 08:52:57 内部预览不计对外配额。今日 Sales 上限 6，余 3 封；队列待发 Q050/Q051/Q052/Q053 于欧洲窗口（北京 16:30 起）派发，其中 Q051 Blue Rooster 因今日冷接触桶（4 封）已被占用，预计顺延 12-14。⚠ 4UAD 同址双发 1 次（09:31:28 / 09:32:10），并发 tick 无跨进程锁，已修 send_queue.py。"
     },
     {
       "date": "2026-12-10",
