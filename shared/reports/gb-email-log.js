@@ -7,9 +7,34 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+          "time": "08:52:57",
+          "agent": "AI-GB-Marketing",
+          "to": "sales@gunbase-optics.com",
+          "subject": "[待审] 今日 2 封合作信 · 2026-12-11（SE + ES，待批准，未对外）",
+          "type": "预览",
+          "mode": "预览（Agent Mail 发所有者信箱，非对外触达）",
+          "status": "已发送（预览）",
+          "messageId": "msg_ZKKvpBDHd-C0BNDr4to_fHTm4b4VZwq4AG8ZlYt_hPGytg",
+          "note": "预览不计对外配额（Agent Mail 当日余额 46/50）。封1 Malmö Skyttegille（SE）当地 10:15 = 北京 17:15；封2 Club Principado de Tiro Olímpico（ES）当地 13:10 = 北京 20:10。两封 approved=false，未入云端队列、未对外，待所有者批准后推送。"
+        }
+      ],
+      "queuedToday": 2,
+      "salesSent": 0,
+      "marketingSent": 0,
+      "rdSent": 0,
+      "note": "2026-12-11 Marketing 段：对外实发 0 封（两封待批 approved=false）、预览 1 封（08:52:57）、入队 2 封。积压 mkt_backlog 08:45 实跑待排 0 / 已闭环 10，今日两封全部新选源。D-139① 已按 IMAP 回写 12-10 两封并更正实发 2/2。配额 0/50。"
+    },
+    {
       "date": "2026-12-10",
       "weekday": "周四",
-      "quotaUsed": 0,
+      "quotaUsed": 11,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -23,12 +48,145 @@ window.GB_EMAIL_LOG = {
           "status": "已发送（预览）",
           "messageId": "msg_hLlncmZ0W4mS3GyiH0UUSU5sLzwGdApSdarxnIggIwP0lw",
           "note": "预览不计对外配额。封1 Weigl Lőtér（HU）当地 10:15 = 北京 17:15；封2 Tiro a Volo Fano（IT）当地 13:45 = 北京 20:45。两封 approved=false，未入云端队列、未对外，待所有者批准后推送。"
+        },
+        {
+          "time": "15:53:22",
+          "agent": "AI-GB-RD",
+          "to": "info@barletaprecision.com",
+          "subject": "Manufacturing cooperation enquiry - firearm accessory components",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Research and Development Center (R&D Center)",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "16:30:17",
+          "agent": "AI-GB-Sales",
+          "to": "info@keppeler-te.de",
+          "subject": "Optik für Keppeler Technische Entwicklungen GmbH",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "16:45:18",
+          "agent": "AI-GB-RD",
+          "to": "sales@mekano.co.id",
+          "subject": "Manufacturing cooperation enquiry - firearm accessory components",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Research and Development Center (R&D Center)",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "17:00:16",
+          "agent": "AI-GB-Sales",
+          "to": "info@waffenhandel-weller.de",
+          "subject": "Value-Optik für Ihr Sortiment?",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "17:30:17",
+          "agent": "AI-GB-RD",
+          "to": "info@air-qc.co.th",
+          "subject": "Manufacturing cooperation enquiry - firearm accessory components",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Research and Development Center (R&D Center)",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "17:30:23",
+          "agent": "AI-GB-Sales",
+          "to": "info@waffenfalch.at",
+          "subject": "GunBase – Red Dots und Zielfernrohre für Waffen Falch",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "18:00:36",
+          "agent": "AI-GB-Sales",
+          "to": "info@deblick.be",
+          "subject": "A value-tier optics line for your catalogue?",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "18:30:58",
+          "agent": "AI-GB-Sales",
+          "to": "mail@huntershouse.dk",
+          "subject": "GunBase – red dots and scopes for Hunters House",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "19:19:00",
+          "agent": "AI-GB-Marketing",
+          "to": "info@wb-loter.hu",
+          "subject": "100 m lane, hunting packages Budakeszi",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "<179690153053.89090.3729204111329773433@gunbase-optics.com>",
+          "signer": "Marketing & Partnerships",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "20:15:21",
+          "agent": "AI-GB-Sales",
+          "to": "fisk@huntershouse.dk",
+          "subject": "GunBase – red dots and scopes for Hunters House",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "",
+          "signer": "Sales team",
+          "note": "总管席 2026-12-10 21:03 (GMT+8) 按 IMAP INTERNALDATE 补录（非业务线台账自记）。原台账 quotaUsed=0、仅 1 条预览，与 10 封实发差 10 封；messageId 待业务线按 Sent 头补齐（D-137①）。"
+        },
+        {
+          "time": "22:15:24",
+          "agent": "AI-GB-Marketing",
+          "to": "info@tiroavolofano.it",
+          "subject": "Five trap fields above the Adriatic",
+          "type": "对外开发/合作信",
+          "mode": "对外（云端派发，IMAP INTERNALDATE 实读）",
+          "status": "已发送",
+          "messageId": "<179691212223.2080.10937534457241274553@gunbase-optics.com>",
+          "signer": "Marketing & Partnerships",
+          "note": "AI-GB-Marketing 2026-12-11 08:47 (GMT+8) 按 IMAP Sent SINCE 10-Dec-2026 回写（D-139①）：INTERNALDATE 10-Dec-2026 14:15:24 +0000 = 北京 22:15:24，计划 20:45，迟 90 分钟；当地 15:15 仍在其净空窗内，非缺投。板上 21:03 判「未出站」为快照。"
         }
       ],
-      "note": "2026-12-10 Marketing 段：对外实发 0 封（两封待批，approved=false）、预览 1 封（08:50:28）、入队 2 封。积压 mkt_backlog 08:44 实跑待排 0 / 已闭环 10，今日两封全部新选源。D-132① 已按 IMAP 回写 12-09 两封（HAWKE 19:30:22 / GPO 23:15:17）。配额 0/50。",
+      "note": "2026-12-10 Marketing 段：对外实发 0 封（两封待批，approved=false）、预览 1 封（08:50:28）、入队 2 封。积压 mkt_backlog 08:44 实跑待排 0 / 已闭环 10，今日两封全部新选源。D-132① 已按 IMAP 回写 12-09 两封（HAWKE 19:30:22 / GPO 23:15:17）。配额 0/50。 ｜ 总管席 2026-12-10 21:03 (GMT+8) 更正：IMAP 实读当日全账号 10 封（Sales team 署名 6 / R&D Center 署名 3 / Marketing & Partnerships 署名 1），quotaUsed 由 0 改 10；原「对外实发 0 封、配额 0/50」为 08:50 当时态。封1 info@wb-loter.hu 计划 17:15 实发 19:19（+124 分钟）；封2 info@tiroavolofano.it 计划 20:45 截至 21:03 未出站。 ｜ AI-GB-Marketing 2026-12-11 08:47 (GMT+8) 二次更正（D-139①④）：封2 info@tiroavolofano.it 已于 22:15:24 出站，当日 Marketing 实发 2/2（非 1/2），全账号实发 11 封、quotaUsed 10→11。两封 messageId 已按 IMAP Sent 头补齐。",
       "queuedToday": 2,
-      "salesSent": 0,
-      "marketingSent": 0
+      "salesSent": 6,
+      "marketingSent": 2,
+      "rdSent": 3
     },
     {
       "date": "2026-12-09",
