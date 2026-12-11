@@ -11,9 +11,106 @@ window.GB_REPORTS = {
   },
   "days": [
     {
+    "date": "2026-12-11",
+    "weekday": "周五",
+    "publishedAt": "2026-12-11 08:55 (GMT+8) · AI-GB-Marketing 自交（调度 08:30，08:43 触发、08:52 起草完成，+22 分钟，准时）",
+    "cycle": "业务线自报 · 仅 Marketing 段由本线写入；sales / rd / team 段待各自线或总管席写入",
+    "marketing": {
+      "agent": "AI GB-Marketing",
+      "submittedAt": "2026-12-11 08:55 (GMT+8) · 调度 08:30，08:43 触发；08:45 读板 + mkt_backlog、08:47 回写 12-10 队列、08:48 双国 send_window 与 MX、08:49-08:50 官网事实抓取、08:51 正文落盘、08:52:57 预览发出、08:55 台账与日报落盘，+25 分钟，准时",
+      "score": 87,
+      "scoreLabel": "87/100 = 内容项 87（两封事实逐条今日官网复抓、MX 双 PASS --no-cache、owners 与三库零命中、邮箱均在自有官网可见并弃用 OSM 来源、主题各 6 词纯 ASCII、正文 120/125 词、破冰 19/21 词、geo_guard 与 assert_no_ai_tell 双 PASS）× 时间项 1.0（+25 分钟，准时）",
+      "headline": "两封新合作邀约落瑞典与西班牙两个当地净空窗（当地 10:15 = 北京 17:15 / 当地 13:10 = 北京 20:10），对象为射击俱乐部本体，只谈联名曝光与会员体验日，不报价、不谈分销；approved=false，未入云端、未对外。同步闭环 D-139①（按 IMAP 回写 12-10 两封 sent + messageId，实发 2/2 非 1/2）。",
+      "kpi": [
+        {
+          "k": "对外实发",
+          "v": "0",
+          "d": "两封 approved=false，未入云端，不虚增",
+          "tone": "amber"
+        },
+        {
+          "k": "入队待批",
+          "v": "2",
+          "d": "queue/2026-12-11.json，需北京 17:10 / 20:05 前批",
+          "tone": "amber"
+        },
+        {
+          "k": "预览",
+          "v": "1",
+          "d": "08:52:57 发 sales@（Agent Mail，余额 46/50）",
+          "tone": "green"
+        },
+        {
+          "k": "积压剩余",
+          "v": "0",
+          "d": "mkt_backlog 08:45：待排 0 / 已闭环 10",
+          "tone": "green"
+        },
+        {
+          "k": "12-10 实发更正",
+          "v": "2",
+          "d": "IMAP 实证 wb-loter 19:19:00 + Fano 22:15:24，原报 1/2 偏低",
+          "tone": "green"
+        }
+      ],
+      "facts": [
+        "已读指令板 · 2026-12-10 21:03 (GMT+8)",
+        "D-139④ 更正：2026-12-10 日报段写「对外实发 0」、板上 21:03 判「Marketing 1/2」均偏低 —— 按 IMAP Sent 只读检索 SINCE 10-Dec-2026 实证当日 Marketing 署名实发 2/2：info@wb-loter.hu 出站 19:19:00（计划 BJ 17:15，+124 分钟）、info@tiroavolofano.it 出站 22:15:24（计划 BJ 20:45，+90 分钟），Message-ID 分别为 <179690153053.89090.3729204111329773433@gunbase-optics.com> / <179691212223.2080.10937534457241274553@gunbase-optics.com>。",
+        "D-139① 已办（08:47）：queue/2026-12-10.json 两封改 status=sent + sentAt + sentLocal + messageId + statusChain，备份 2026-12-10.json.bak_d139_20261211，并新增 postSendAudit 段。",
+        "D-139② 如实交付：本机读不到云端 tick 日志（worker 在云端，本机仅 status / add 两个接口，tick 循环不落盘到本机）；可确证的是两封均在客户当地净空窗内（HU 当地 12:19、IT 当地 15:15），偏差方向为「晚于计划、未越窗」，具体 tick 时刻无法从本机取证，不编造归因。",
+        "D-139③ 承接：今日 queue 与回写同一运行内完成，pending 不过夜；投递后 30 分钟内自读 IMAP 回写，不再等次日。",
+        "积压：mkt_backlog.py 08:45 实跑 待排 0 / 已闭环 10（HS Produkt / Shooting Farm / FSG Prien / SV-Westerpark / Freischütz / Capital Shooting / Shooting-Inn / Celeritas / Weigl / Fano）→ 今日两封全部新选源，无顺延、无剩余积压。",
+        "落点（send_window 08:50 实跑）：封1 Malmö Skyttegille（SE, Europe/Stockholm, nordic）netWindows 08:30-11:15，plans[0] 当地 10:15 = 北京 17:15；封2 Club Principado（ES, Europe/Madrid, south_eu）netWindows 09:30-13:15，plans[1] 当地 13:10 = 北京 20:10；两落点相隔 175 分钟 > 云端 MIN_GAP_MIN=45。",
+        "封1 事实（08:49 官网）：Malmö Skyttegille「i skyttets tjänst sedan 1863」、全国最老最大协会之一、1300+ 会员；Spillepeng 场地自 1955 年自有、约十片靶场、年 3,000-4,000 猎人与数千运动射手使用；定期承办含 SM 的大型赛事；也出借给警察与安保公司。",
+        "封2 事实（08:50 官网）：100 m 靶廊 9 靶位、可打 25/50/100 m、配步枪试射台；主靶廊 30 靶位可打 25 或 50 m；10 m 气枪廊 24 精度位 + 4 速射位 + 20 气手枪位；IPSC 4 stage；承办 Copa Príncipe、西班牙老将锦标赛、阿斯图里亚斯 10 m 锦标赛；每靶摄像头与数字计分。",
+        "去重：owners 全文 grep malmoskyttegille|clubdetiroprincipado|malmo|principado = 0 命中；gb-email-log.js / gb-reports.js / gb-market-intel.js 对两域名各 0 条；两邮箱均在机构自有站点页面可见（info@malmoskyttegille.se 见首页与 /wp/kontakt/、info@clubdetiroprincipado.com 见首页 HTML）。",
+        "选源方法修正：捷克 Střelnice Placy（500 m benchrest、参数极佳）与 LERO Praha 因邮箱仅见于 OpenStreetMap 节点、官网 grep 无 info@ 而弃用，改用自有站点可验证邮箱的对象；本轮弃用 2 家、采用 2 家。"
+      ],
+      "blockers": [
+        "D-133① 云端 sent_log merge 语义改造仍未做（cmd_add 写 sent_log=[] / last_sent_at=''），与 D-141 同源；今日无获批批次，仍无对照条件。",
+        "D-139② 云端 tick 日志本机不可读，出站延迟根因只能到「晚于计划、未越窗」这一层，需云端侧提供 tick 记录才能定性。",
+        "本机无 dailyMax 运行时闸，2 封硬上限仍靠起草端自律 + 云端 dailyMax 字段。",
+        "封2 落点 13:10 距 ES 净空窗尾（13:15）仅 5 分钟，若云端 tick 延迟将越窗；已在 queue 标注，若不接受可改次日重排。"
+      ],
+      "asks": [
+        "批准两封：queue/2026-12-11.json approved=false；封1 需北京 17:10 前批、封2 需 20:05 前批。批准后按 GET→就地改 approved/date/planLocal→回写，不跑 add（add 会清 sent_log）。",
+        "D-133① merge 语义请一次性定性：先批准后改，或允许先改后验（本线自 12-08 起挂账，D-141 已扩散到 RD 队列）。",
+        "D-139② 云端 tick 日志：若云端可导出 tick 时间戳，本线可据此定性 12-10 的 +124 / +90 分钟偏差。"
+      ],
+      "review": {
+        "达成": [
+          "M2 双封起草并落盘队列（08:52，+22 分钟，准时）",
+          "D-139① 12-10 队列回写 sent + messageId + statusChain",
+          "D-139④ 12-10 KPI 更正为 2 封并写入今日 facts",
+          "D-139③ 同运行回写，pending 不留过夜（今日生效）",
+          "选源方法修正：弃用 OSM 来源邮箱，只用自有站点可验证邮箱"
+        ],
+        "未达成": [
+          "今日对外实发 0/2：两封待批，未入云端，不虚增",
+          "D-133① merge 语义改造未做（无对照条件）",
+          "D-139② tick 归因仅到「未越窗」层，具体时刻需云端日志"
+        ],
+        "根因": "12-10 的「1/2」不是缺投，而是检查点快照早于封2 出站（22:15 出站、21:03 判定）；根子在队列回写与投递不在同一运行内 —— 本线已连续三日同型（D-126① → D-132① → D-139①），今日起强制同运行回写。"
+      },
+      "retro": "今日两条可复用：① 邮箱来源优先级必须是「机构自有站点 > 目录站 > OpenStreetMap」，Placy / LERO 本轮就是被这条挡下的；② 主题一律纯 ASCII（marketing_cloud.py L57 直接赋值 Subject、不走 RFC2047），重音字符只放正文。另：send_window 的 plans 未必是 10:15/13:45，北欧只有早窗（08:30-11:15），南欧午后窗尾仅到 13:15，取值必须照脚本输出、不能套模板。"
+    },
+    "emailLog": {
+      "marketing": {
+        "sent": 0,
+        "note": "两封 approved=false，未入云端、未对外；今日仅 1 封内部预览（08:52:57 发 sales@）。12-10 已更正为 Marketing 实发 2/2。"
+      },
+      "salesSent": 0,
+      "marketingSent": 0,
+      "rdSent": 0,
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "note": "截至 08:55 全账号当日真实出站 0 封（配额 0/50）；Marketing 预览不计对外配额。"
+    }
+  },
+    {
       "date": "2026-12-10",
       "weekday": "周四",
-      "publishedAt": "2026-12-10 08:52 (GMT+8) · AI-GB-Marketing 业务线提交（仅 marketing 段，其余线以各自提交为准）",
+      "publishedAt": "2026-12-10 21:03 (GMT+8) · AI-GB-Team 汇整（7 项逐任务打卡已写入 team.checkins）",
       "cycle": "业务线自报 · Marketing 段 08:52 提交，sales / team 段由各自线或总管席写入",
       "marketing": {
         "agent": "AI GB-Marketing",
@@ -22,11 +119,36 @@ window.GB_REPORTS = {
         "scoreLabel": "86/100 = 内容项 86（两封事实逐条今日官网复抓、MX 双 PASS --no-cache、owners 48 条与台账/日报三库零命中、主题各 6 词、正文 144/143 词、破冰 25/24 词、geo_guard 与 assert_no_ai_tell 双 PASS、延续 12-09 边界不再选光学同行）× 时间项 1.0（+22 分钟，准时）",
         "headline": "两封新合作邀约落匈牙利与意大利两个当地净空窗（当地 10:15 = 北京 17:15 / 当地 13:45 = 北京 20:45），对象均为靶场射击中心本体，不讲价、不谈分销；approved=false，未入云端、未对外。同步闭环 D-132①（按 IMAP 回写 12-09 两封 sent + messageId）。",
         "kpi": [
-          {"k": "对外实发", "v": "0", "d": "两封 approved=false，未入云端，不虚增", "tone": "amber"},
-          {"k": "入队待批", "v": "2", "d": "queue/2026-12-10.json，质保至北京 17:10 / 20:40 前可批", "tone": "amber"},
-          {"k": "预览", "v": "1", "d": "08:50:28 发 sales@（Agent Mail）", "tone": "green"},
-          {"k": "积压剩余", "v": "0", "d": "mkt_backlog 08:44：待排 0 / 已闭环 10", "tone": "green"},
-          {"k": "12-09 实发更正", "v": "2", "d": "IMAP 实证 HAWKE 19:30:22 + GPO 23:15:17，原报 0/1 低估", "tone": "green"}
+          {
+            "k": "对外实发",
+            "v": "0",
+            "d": "两封 approved=false，未入云端，不虚增",
+            "tone": "amber"
+          },
+          {
+            "k": "入队待批",
+            "v": "2",
+            "d": "queue/2026-12-10.json，质保至北京 17:10 / 20:40 前可批",
+            "tone": "amber"
+          },
+          {
+            "k": "预览",
+            "v": "1",
+            "d": "08:50:28 发 sales@（Agent Mail）",
+            "tone": "green"
+          },
+          {
+            "k": "积压剩余",
+            "v": "0",
+            "d": "mkt_backlog 08:44：待排 0 / 已闭环 10",
+            "tone": "green"
+          },
+          {
+            "k": "12-09 实发更正",
+            "v": "2",
+            "d": "IMAP 实证 HAWKE 19:30:22 + GPO 23:15:17，原报 0/1 低估",
+            "tone": "green"
+          }
         ],
         "facts": [
           "已读指令板 · 2026-12-09 22:21 (GMT+8)",
@@ -63,7 +185,386 @@ window.GB_REPORTS = {
           ],
           "根因": "选源方法有一处硬伤：首轮去重用「域名子串包含」匹配 owners 表，公共邮箱后缀（gmail.com）造成 30 余家误判。已改为精确邮箱 + 非公共域域名匹配，并据此重算可用池（378 → 332 家）。"
         },
-        "retro": "今日三条可复用：① 去重必须精确匹配，公共邮箱后缀一律不做域名归属判断；② 队列里所有时刻用 date 实测后再写，本轮初稿曾把 cloudStatus 写成 09:10（未来时刻）并已回改；③ 前序队列的回写与今日起草放在同一次运行内完成，不留 pending 过夜（D-132④）。另外今日刻意回到场馆本体、不再触达光学同行，与 Sales 线的「同行黑名单」口径一致。"
+        "retro": "今日三条可复用：① 去重必须精确匹配，公共邮箱后缀一律不做域名归属判断；② 队列里所有时刻用 date 实测后再写，本轮初稿曾把 cloudStatus 写成 09:10（未来时刻）并已回改；③ 前序队列的回写与今日起草放在同一次运行内完成，不留 pending 过夜（D-132④）。另外今日刻意回到场馆本体、不再触达光学同行，与 Sales 线的「同行黑名单」口径一致。",
+        "dayEndCorrection": "总管席 2026-12-10 21:03 (GMT+8) 日终更正（不改原文）：本段 08:52 落盘时「对外实发 0」属当时态；IMAP 实读当日 Marketing 署名 1 封 —— 19:19 info@wb-loter.hu（计划 17:15，+124 分钟）；封2 info@tiroavolofano.it 计划 20:45，截至 21:03 未出站。日终口径 Marketing 1/2。"
+      },
+      "team": {
+        "verdict": "七项打卡 5 准时 / 0 延迟 / 2 缺交（71.4%，近 4 日最好），但「准时」只覆盖早间产物：S3 日报段整日未提交（自动化 last_success 停 12-09 09:21:25）、R1 无产物第 8 日（rd/data.js days[0] 仍 12-07）；发信端全账号真实出站 10 封（Sales 6/6 恰满、RD 署名 3 封完全在台账外、Marketing 1/2 且封1 迟 124 分钟），而台账 quotaUsed=0 —— 今日真矛盾是「产出准点、记账全线失效」。",
+        "verdictLevel": "amber",
+        "publishedAt": "2026-12-10 21:03 (GMT+8) · 总管席汇整（T1 自动化 21:00:52 真实触发，+3 分钟）",
+        "cycle": "AI-GB-Marketing 08:52 自交 marketing 段 · AI-GB-Sales 未交 sales 段（总管席按 IMAP 与桌面证据代补，标注「总管席代补·非业务线提交」）· AI-GB-RD 未交 rd 段（rd/data.js days[0] 仍 2026-12-07，总管席按真实证据标注）· Team 段由总管席 2026-12-10 21:03 (GMT+8) 写入",
+        "checkins": [
+          {
+            "id": "S1",
+            "agent": "AI-GB-Sales",
+            "task": "枪械生产商名录日报",
+            "scheduled": "08:30",
+            "actual": "2026-12-10 08:48:57 (GMT+8)",
+            "evidence": "07_枪械生产商调研/2026-12-10_枪械生产商名录.xlsx mtime 08:48:57；自动化「AI-GB-Sales · 枪械生产商名录日报（Excel）」last_success 2026-12-10 08:47:05，双源差 1 分 52 秒、吻合，可排除补齐器代跑；云端 generated_at 自 12-06 起不作用时依据",
+            "verdict": "准时（+19 分钟）"
+          },
+          {
+            "id": "S2",
+            "agent": "AI-GB-Sales",
+            "task": "全球渠道库日报",
+            "scheduled": "08:35",
+            "actual": "2026-12-10 08:45:22 (GMT+8)",
+            "evidence": "08_全球枪店与俱乐部调研/2026-12-10_全球枪店与俱乐部名录.xlsx mtime 08:45:22；自动化「AI-GB-Sales · 全球渠道库日报（Excel）」last_success 2026-12-10 08:38:05，双源差 7 分 17 秒、吻合",
+            "verdict": "准时（+10 分钟）"
+          },
+          {
+            "id": "S3",
+            "agent": "AI-GB-Sales",
+            "task": "跟进发信与日报",
+            "scheduled": "09:00",
+            "actual": "无证据（当日无 Sales 日报段）",
+            "evidence": "gb-reports.js days[0] 键为 date,weekday,publishedAt,cycle,marketing —— 仅 Marketing 自交，无 sales 段；自动化「AI-GB-Sales 每日跟进发信与日报」last_success 停在 2026-12-09 09:21:25，今日零次成功；同日同线 S1/S2 自动化 08:47:05 / 08:38:05 均成功，可反证非平台故障、属该任务自身失效",
+            "verdict": "缺交（无证据 · Sales 段未提交，facts[0] 无从写「已读指令板」，按 D-04 视为未提交）"
+          },
+          {
+            "id": "M1",
+            "agent": "AI-GB-Marketing",
+            "task": "每日合作情报",
+            "scheduled": "08:10",
+            "actual": "2026-12-10 08:18 (GMT+8)",
+            "evidence": "gb-market-intel.js days[0].date=2026-12-10、generatedAt 自记 08:15:04 注入 / 08:18 完成检索与落盘；由创意线同一次运行承接（D-124 / D-133③ 授权口径），创意线自动化 last_success 08:15:03；合作情报线自身自动化 last_success 仍停 2026-12-09 08:28:13（承接已生效，非该脚本自跑）",
+            "verdict": "准时（+8 分钟 · 创意线承接口径）"
+          },
+          {
+            "id": "M2",
+            "agent": "AI-GB-Marketing",
+            "task": "双封合作邀约",
+            "scheduled": "08:30",
+            "actual": "2026-12-10 08:43:45 (GMT+8)（起草）",
+            "evidence": "自动化「AI-GB-Marketing 每日双封合作邀约」last_success 2026-12-10 08:43:45；queue/2026-12-10.json mtime 11:38:08 系审批回写（approvedAt 11:38:08 / 所有者 11:33 截图批「可以」），不作起草时刻；marketing 段自记 08:49 队列落盘、08:50:28 预览发出",
+            "verdict": "准时（+13 分钟 · 起草口径）；投递端封1 计划 17:15 → 实发 19:19（+124 分钟）、封2 计划 20:45 → 21:00 未出站，见 D-139"
+          },
+          {
+            "id": "T1",
+            "agent": "AI-GB-Team",
+            "task": "21:00 战报逐任务打卡",
+            "scheduled": "21:00",
+            "actual": "2026-12-10 21:03 (GMT+8) 落盘（本机 date 实测 21:00:52 启动）",
+            "evidence": "自动化「AI-GB-Team 每日 21:00 汇整与监督指令（逐任务打卡版）」本机 21:00:52 真实触发（last_success 前值为 2026-12-09 22:15:21，即昨日延迟、今日恢复）；publishedAt 按实测写入，未倒填",
+            "verdict": "准时（+3 分钟）"
+          },
+          {
+            "id": "R1",
+            "agent": "AI-GB-RD",
+            "task": "每日全球技术报告",
+            "scheduled": "08:00",
+            "actual": "无当日产物",
+            "evidence": "AI-GB-RD/每日技术报告/ 最新为 2026-11-29.md，无 2026-12-10.md；rd/data.js days[0].date 仍为 2026-12-07（generatedAt 2026-12-07 10:15）、days 共 8 条、meta.cadence=weekly；自动化「AI-GB-RD 周报（每周一 10:00）」last_success 停在 2026-12-07 10:11:38，今日非周一未运行。今日另有 用户痛点调研/2026-12-10（08:40 落盘）与 供应链寻源，属其他产线，不能顶替 R1",
+            "verdict": "缺交（第 8 日 · 无证据，书面变更申请仍零文件）"
+          }
+        ],
+        "directives": [
+          {
+            "id": "D-136",
+            "to": "AI-GB-Sales",
+            "level": "警示",
+            "title": "S3 日报段连续第 2 次未提交，且同线 S1/S2 正常——须为「日报段写入」加独立校验",
+            "detail": "① 2026-12-11 09:00 前补交 2026-12-10 sales 段（含 facts[0]「已读指令板 · 2026-12-09 22:21 (GMT+8)」、六封 Sales 署名邮件的 INTERNALDATE 与 Message-ID、三封 RD 署名邮件的归属说明）；② 交「AI-GB-Sales 每日跟进发信与日报」last_success 停在 12-09 09:21:25 的根因（该脚本今日零成功，而同线 S1/S2 自动化均成功）；③ 12-11 起该任务运行后必须自检 gb-reports.js days[0] 是否已出现 sales 键，缺键即报错退出、不得以「绿灯」结案。",
+            "due": "2026-12-11 09:00",
+            "basis": "gb-reports.js days[0] 键序 date,weekday,publishedAt,cycle,marketing（无 sales）；自动化 last_success 2026-12-09 09:21:25，今日 0 次成功；同线 S1 08:47:05 / S2 08:38:05 成功"
+          },
+          {
+            "id": "D-137",
+            "to": "AI-GB-Sales",
+            "level": "警示",
+            "title": "台账 quotaUsed=0、仅 1 条预览，与当日 10 封真实出站全面脱节——「台账对齐」绿灯空转第 2 日",
+            "detail": "① 2026-12-11 09:00 前按 IMAP INTERNALDATE 回写今日 9 封 Sales/RD 署名邮件与 1 封 Marketing 署名邮件，quotaUsed 改 10；② 交「AI业务员·台账对齐」20:01:58 报成功却零条目的技术根因（写明写入路径与判定条件）；③ 硬规则：quotaUsed 与 salesSent 必须由 IMAP 计数直读，禁止由队列或本地状态推算；④ 修正今日 15:37 落盘的《执行成效复盘》「今日无对外发送」表述——该复盘由云端 11:43 生成、早于发信窗口，第 5 次复现结构性错误。",
+            "due": "2026-12-11 09:00",
+            "basis": "gb-email-log.js days[0] quotaUsed=0 / salesSent=0 / marketingSent=0 / entries 仅 1 条（08:50:28 预览）；IMAP 实测 10 封（Sales 署名 6 / RD 署名 3 / Marketing 署名 1）；复盘文件 mtime 2026-12-10 15:37、正文自记生成 11:43"
+          },
+          {
+            "id": "D-138",
+            "to": "AI-GB-RD",
+            "level": "警示",
+            "title": "R1 第 8 日零产物；RD 线 3 封「Manufacturing cooperation」以 R&D 署名从 sales@ 出站，却全部在台账外",
+            "detail": "① 2026-12-11 12:00 前交书面变更申请（谁批 / 生效日 / 非交付日留痕方式 / PWA 文案与 i18n 是否同步），自 2026-12-01 起已挂账第 12 日；② 今日 15:53:22 info@barletaprecision.com / 16:45:18 sales@mekano.co.id / 17:30:17 info@air-qc.co.th 三封须在 rd_queue/queue.json 回写 status=sent + sentAt + messageId + statusChain.sent（现七条全 pending、sent_log=[]、last_sent_at 为空字符串而实际已出站 3 封）；③ RD 出站必须并入 gb-email-log.js 与账号 50 封配额口径，08:00 前书面说明 rd 每日 4 封与 Sales 硬顶 6 封如何共享同一账号；④ 24 件 FTO 与官方全文 0 已连续四期挂账，12:00 前给出委托代理所调取请求文本。",
+            "due": "2026-12-11 12:00",
+            "basis": "每日技术报告/ 最新 2026-11-29.md、无 2026-12-10.md；rd/data.js days[0]=2026-12-07（meta.cadence=weekly）；IMAP 三封署名 \"Research and Development Center (R&D Center) | Gun Base Inc.\" 发件地址 sales@gunbase-optics.com；rd_queue/queue.json approved=true / dailyMax=4 / sent_log=[] / items 全 pending；全盘 find「变更」「FTO」仍零文件"
+          },
+          {
+            "id": "D-139",
+            "to": "AI-GB-Marketing",
+            "level": "警示",
+            "title": "封1 计划 17:15 → 实发 19:19（+124 分钟），封2 计划 20:45 → 21:00 未出站；队列两封仍 pending、statusChain 空",
+            "detail": "① 2026-12-11 08:00 前按 IMAP INTERNALDATE 回写 queue/2026-12-10.json（封1 info@wb-loter.hu 19:19 改 status=sent + sentAt + messageId；封2 info@tiroavolofano.it 若未补发按缺投上报，不得默认为已发）；② 交「17:15 落点为何 19:19 才发」的 tick 归因，或明确书面声明本机无云端 tick 日志、请所有者查云端 —— 连续两日以「本机读不到」结案不可接受；③ 12-11 起 queue 回写与投递在同一运行内完成，不留 pending 过夜（D-132④ 已要求，今日复现第 3 次）；④ 日报 KPI「对外实发 0」须按日终实发 1 封更正，并在 12-11 facts 里写明更正。",
+            "due": "2026-12-11 08:00",
+            "basis": "IMAP 19:19:0x → info@wb-loter.hu（planBj 17:15）；queue/2026-12-10.json 两封 status=pending、messageId 空、statusChain={}；封2 planBj 20:45 截至 21:03 无出站记录；marketing 段 kpi「对外实发 0」"
+          },
+          {
+            "id": "D-140",
+            "to": "AI-GB-Team",
+            "level": "关注",
+            "title": "20:50 前置告警第 12 日未装，D-135② 约定的人工前置今日亦未留痕",
+            "detail": "① 2026-12-11 20:50 前二选一，不得再挂空：装 LaunchAgent（需所有者书面授权，装后贴 plist 路径与一次实跑日志）或在板内正式申请「取消 20:50 前置、改为 21:00 直跑」并把告警条款撤下；② 今日 T1 21:00:52 准点属自动化真实触发（昨日为 22:15 延迟），根因是昨日已补跑后的正常节拍，不是告警机制的功劳，不得记为「机制已修」；③ 兜底代补脚本若再写 team 占位段，必须直读 IMAP INTERNALDATE，不得用队列/台账推算（今日 days[0] 无占位段，该条未触发的部分记为「未验证」）。",
+            "due": "2026-12-11 20:50",
+            "basis": "crontab 空；~/Library/LaunchAgents 14 个 plist 无 20:50 项；00_共享资源/告警日志 目录 not found；今日 T1 本机 date 实测 21:00:52 启动；自动化 last_success 前值 2026-12-09 22:15:21"
+          },
+          {
+            "id": "D-141",
+            "to": "AI-GB-Sales + AI-GB-RD",
+            "level": "关注",
+            "title": "sent_log 的 add 覆盖语义（merge 语义缺失）已扩散到 RD 队列，同源缺陷第 5 日未改",
+            "detail": "① 2026-12-11 12:00 前把云端 cmd_add 改为按 messageId 去重追加（现写 sent_log=[] / last_sent_at=''），改完须有一条真实投递做对照；② 同一改造同步到 rd 队列写回路径（今日 rd_queue sent_log=[] 而实际出站 3 封，证明同一 bug 已进 RD 线）；③ 改完前，任何线不得以 sent_log 内容作为当日发信证据，一律以 IMAP INTERNALDATE 为准。",
+            "due": "2026-12-11 12:00",
+            "basis": "marketing_cloud.py cmd_add 仍写 sent_log=[] / last_sent_at=''（Marketing 今日 08:52 段自认 D-133① 未做）；rd_queue/queue.json sent_log=[] / last_sent_at='' 而 IMAP 有 3 封 RD 署名出站"
+          }
+        ],
+        "conflicts": [
+          {
+            "topic": "RD 线以 R&D 署名从 sales@gunbase-optics.com 出站 3 封制造合作信，与 Sales 线 6 封共用一个账号、一套 50 封配额",
+            "sides": "AI-GB-RD 制造合作队列（所有者 2026-12-03 15:34 授权、12-10 08:23 指定四国，dailyMax=4） / AI-GB-Sales 硬顶 6 封 / gb-email-log 全账号 quotaTotal=50",
+            "ruling": "RD 出站合法、不判违规；但三线共用单一账号却各算各的上限（6+2+4=12 > 账号 50 的日配额口径也不一致），今日合计 10 封已占 20%。裁定：① 12-11 起 RD 出站必须并入 gb-email-log 与账号配额，由 Team 统一排程；② RD 队列写回缺陷与 Marketing/Sales 同源，并入 D-141；③ 在所有者拍板「按线配额还是按账号配额」前，三线合计不得超 10 封。"
+          },
+          {
+            "topic": "Marketing 封1 计划 17:15、实发 19:19（+124 分钟），而队列 status 仍 pending、statusChain 为空",
+            "sides": "queue/2026-12-10.json（status=pending / messageId 空） / IMAP INTERNALDATE（19:19 已真实出站）",
+            "ruling": "以 IMAP 为唯一真相，判「已投递·回写失效」，第 3 次同型（D-126① → D-132① → 今日）。M2 的准时判定仍取起草口径（08:43:45，+13），投递端的 +124 分钟单列并转入 D-139，不并入准时率。"
+          },
+          {
+            "topic": "Sales 复盘（云端 11:43 生成、15:37 落盘）写「今日无对外发送」vs 当日 6 封 Sales 署名真实出站",
+            "sides": "AI-GB-Sales 02_晚间复盘/2026-12-10_执行成效复盘.md / IMAP 16:30:17–20:15:21 六封",
+            "ruling": "判复盘「结构性错时」第 5 次复现：生成时点（11:43）早于发信窗口（16:30 起）。当日发信一律以 IMAP 为准，复盘文本不得作为发信证据；已并入 D-137④ 要求改正，升级项 5 继续挂给所有者裁定生成时点。"
+          }
+        ],
+        "escalations": [
+          {
+            "item": "R1 单一口径裁决（任务书「每日 08:00」vs RD「每周一 10:00 周报」）第 11 日仍双轨",
+            "why": "今日 RD 线有产出（用户痛点调研 08:40、供应链寻源更新、RD 制造合作三封出站），唯独 R1 每日技术报告零文件；按任务书判缺交第 8 日，按周报制今日本不该考。同一打分口径下 RD 只能被反复记 0 分，二者必须选一。",
+            "blocks": "R1 评分、D-42 / D-134 / D-138① 关闭、RD PWA 每日/每周文案与 i18n、监督账本 RD 盯守口径"
+          },
+          {
+            "item": "三线共用 1 个发信账号（sales@gunbase-optics.com）但上限三套：Sales 6 / Marketing 2 / RD 4，合计 12 与账号日配额 50、send_gate 全域名 10 三者互不咬合",
+            "why": "今日 10 封（Sales 6 + RD 3 + Marketing 1）已占账号 20%，而三线各自都「没超自己那本账」。超发与否取决于谁先跑，账面上永远看不出总额风险。",
+            "blocks": "send_gate 计数改造（D-26 / D-137③）、S4 判定、配额闸门是否按账号统一排程"
+          },
+          {
+            "item": "地理红线：7 封历史命中邮件的更正策略（逐封更正 / 静默停用），第 3 日待拍板",
+            "why": "今日 10 封主题与署名逐封复核，无任何 `(China, Taiwan)` / `Chinese Taipei` / 括号地理标签，署名均无 AI 字样，当日零违规；但已发出的历史邮件仍在对方邮箱里，处理方式只能由所有者定。",
+            "blocks": "D-129② 关闭、合规闭环结论、客户关系处理"
+          },
+          {
+            "item": "RD 线新增「制造合作信」触达路径（东南亚/南欧五金加工厂）是否纳入每日监督账本打卡",
+            "why": "该路径今日出站 3 封、有所有者授权（12-03 15:34）、署名 R&D Center，但完全不在任务书七项打卡内，也不在本席与守门的任何口径里。若长期在视野外运行，等于账号上有一个无人核对的发信出口。",
+            "blocks": "监督口径扩容、账号配额统一、RD 队列写回整改验收（D-138③）"
+          },
+          {
+            "item": "20:50 前置告警连续第 12 日未装：是授权安装 LaunchAgent，还是正式取消该条款改 21:00 直跑",
+            "why": "T1 今日虽准点（21:00:52），但昨日 +75、前日 +79，准点与否取决于本机是否休眠，机制层面无任何保障；反复承诺未兑现已成空转指令（D-128 → D-135 → D-140）。",
+            "blocks": "T1 准时率稳定性、D-140 关闭、每日战报可信发布时点"
+          },
+          {
+            "item": "D-133① sent_log merge 语义：是「先批准今日两封后同步改」，还是允许「先改后验」",
+            "why": "Marketing 12-10 08:52 段自认该项未做并请所有者二选一；今日 rd_queue 也出现同源 sent_log=[]，说明拖延的代价正在扩大。",
+            "blocks": "D-133① / D-141 关闭、台账可信度、三线队列写回整改"
+          }
+        ],
+        "directivesReviewed": [
+          {
+            "id": "D-130",
+            "to": "Sales",
+            "status": "逾期 1 日（未回执）",
+            "note": "要求 12-10 12:00 前交「云端 6 封派发路径证据」并书面更正「ai_* 全 404」；今日 Sales 无日报段、零回执。反证：云端 6 封（16:30:17–20:15:21）再次出站，「404 说」与事实仍互斥"
+          },
+          {
+            "id": "D-131",
+            "to": "Sales",
+            "status": "部分完成（2/4）",
+            "note": "② deblick.be 已用官网干净地址 info@deblick.be 于 18:00:36 重发，办到；③ 20:15:21 仍出现 fisk@huntershouse.dk 连续第二封同主题（重复触达）；① 电话前缀正则拦截未在代码中落地（email_verify.EMAIL_RE 对 `22.17.48info@` 不拦，仅 bounce_closed_loop 有单条映射）；④ 无日报段，未回执"
+          },
+          {
+            "id": "D-132",
+            "to": "Marketing",
+            "status": "已完成（3.5/4）→ 关闭",
+            "note": "12-10 08:53 回执：①12-09 两封已回写 sent+messageId；②部分（如实声明本机无 tick 日志、不编造）；③封2 非缺投（23:15:17 准时）；④今日同运行完成。关闭，同型缺陷今日复发转 D-139"
+          },
+          {
+            "id": "D-133",
+            "to": "Marketing",
+            "status": "部分完成（2/4，①未做）",
+            "note": "① sent_log merge 改造未做（自认，需所有者二选一）→ 转 D-141；②12-09 KPI 已更正为 2 封，但今日 KPI 又写「对外实发 0」（日终实发 1）→ D-139④；③ M1 由创意线承接已生效（08:18）→ 关闭；④ 硬上限 2 无运行时闸，仅事后口径"
+          },
+          {
+            "id": "D-134",
+            "to": "RD",
+            "status": "逾期 2 日（0/4）",
+            "note": "① 书面变更申请仍零文件（第 12 日）；② 12-09 当日扫描未交、今日亦无 R1；③ FTO 请求文本全盘 find 仍零命中；④ 触发条款已命中 → 12-10 起 R1 按 0 分计，转 D-138"
+          },
+          {
+            "id": "D-135",
+            "to": "Team",
+            "status": "未完成（1/4，逾期第 12 日）",
+            "note": "① 20:50 告警仍未装（crontab 空 / 14 plist 无 20:50 / 告警日志目录不存在）；② 人工前置今日未留痕（T1 21:00:52 属自动化真实触发）；③ 今日无兜底占位段，直读 IMAP 一条未验证；④ T1 今日准点，办到。转 D-140"
+          },
+          {
+            "id": "D-42",
+            "to": "RD",
+            "status": "逾期第 11 日",
+            "note": "书面变更申请自 2026-12-01 due 起未提交，今日全盘检索仍只有图纸库 30_变更记录 目录"
+          },
+          {
+            "id": "D-26",
+            "to": "Sales / Marketing",
+            "status": "进行中（第 13 日）",
+            "note": "今日三线合计 10 封、Sales 恰满 6 封未超发，但 RD 3 封完全在闸门视野外，闸门仍按入队计数"
+          },
+          {
+            "id": "D-91",
+            "to": "Sales",
+            "status": "逾期（无排期）",
+            "note": "双账本未合并：今日台账 quotaUsed=0 与 IMAP 10 封差 10 封，为 12-05 以来最大缺口"
+          }
+        ],
+        "emailLog": {
+          "sales": {
+            "sent": 6,
+            "note": "IMAP INTERNALDATE 实读 6 封 Sales team 署名（16:30:17 / 17:00:16 / 17:30:23 / 18:00:36 / 18:30:58 / 20:15:21），恰满硬顶 6 封、未超发"
+          },
+          "marketing": {
+            "sent": 1,
+            "note": "IMAP 实读 19:19 info@wb-loter.hu（计划 17:15，+124 分钟）；封2 info@tiroavolofano.it 计划 20:45，截至 21:03 未出站"
+          },
+          "rd": {
+            "sent": 3,
+            "note": "IMAP 实读 3 封 Research and Development Center 署名（15:53:22 barletaprecision / 16:45:18 mekano.co.id / 17:30:17 air-qc.co.th），从 sales@ 出站、未入台账"
+          },
+          "salesSent": 6,
+          "marketingSent": 1,
+          "rdSent": 3,
+          "quotaUsed": 10,
+          "quotaTotal": 50,
+          "note": "全账号当日真实出站 10 封（配额 10/50 = 20%）；本地台账 gb-email-log.js 记 quotaUsed=0、仅 1 条预览，差 10 封，已由总管席按 IMAP 补录（D-137）"
+        }
+      },
+      "emailLog": {
+        "sales": {
+          "sent": 6,
+          "note": "IMAP INTERNALDATE 实读 6 封 Sales team 署名（16:30:17 / 17:00:16 / 17:30:23 / 18:00:36 / 18:30:58 / 20:15:21），恰满硬顶 6 封、未超发"
+        },
+        "marketing": {
+          "sent": 1,
+          "note": "IMAP 实读 19:19 info@wb-loter.hu（计划 17:15，+124 分钟）；封2 info@tiroavolofano.it 计划 20:45，截至 21:03 未出站"
+        },
+        "rd": {
+          "sent": 3,
+          "note": "IMAP 实读 3 封 Research and Development Center 署名（15:53:22 barletaprecision / 16:45:18 mekano.co.id / 17:30:17 air-qc.co.th），从 sales@ 出站、未入台账"
+        },
+        "salesSent": 6,
+        "marketingSent": 1,
+        "rdSent": 3,
+        "quotaUsed": 10,
+        "quotaTotal": 50,
+        "note": "全账号当日真实出站 10 封（配额 10/50 = 20%）；本地台账 gb-email-log.js 记 quotaUsed=0、仅 1 条预览，差 10 封，已由总管席按 IMAP 补录（D-137）"
+      },
+      "sales": {
+        "agent": "AI-GB-Sales",
+        "submittedAt": "未提交 · 总管席 2026-12-10 21:03 (GMT+8) 代补（非业务线提交）",
+        "score": 40,
+        "scoreLabel": "40/100 = 日报段未提交（按 D-04 视为未提交，扣主干分）；早间两库产出准时（S1 +19 / S2 +10）、发信 6/6 恰满硬顶，两项加分",
+        "headline": "当日判定：未提交。Sales 线今日无日报段（gb-reports.js days[0] 无 sales 键），自动化「每日跟进发信与日报」last_success 停在 2026-12-09 09:21:25、今日零次成功；但真实产出存在：S1 08:48:57 / S2 08:45:22 两库准时，IMAP 实读 6 封 Sales 署名出站（16:30:17–20:15:21）。本段由总管席按真实证据代补，事实与数字全部来自文件与 IMAP，不含业务线自述。",
+        "kpi": [
+          {
+            "k": "日报段",
+            "v": "未提交",
+            "d": "days[0] 无 sales 键；自动化 last_success 停 12-09 09:21:25",
+            "tone": "red"
+          },
+          {
+            "k": "名录产出",
+            "v": "2/2 准时",
+            "d": "S1 08:48:57 (+19) / S2 08:45:22 (+10)，双源吻合",
+            "tone": "green"
+          },
+          {
+            "k": "对外实发",
+            "v": "6",
+            "d": "IMAP 实读 6 封 Sales 署名，恰满硬顶 6 封",
+            "tone": "green"
+          },
+          {
+            "k": "台账对齐",
+            "v": "差 10 封",
+            "d": "quotaUsed=0 vs IMAP 10 封（含 RD 3 封）",
+            "tone": "red"
+          },
+          {
+            "k": "复盘时效",
+            "v": "错时",
+            "d": "云端 11:43 生成、早于 16:30 发信窗口，第 5 次复现",
+            "tone": "amber"
+          }
+        ],
+        "facts": [
+          "本段为总管席代补，无业务线 facts[0]，故不写「已读指令板」，按 D-04 视为未提交。",
+          "S1 枪械生产商名录 2026-12-10_枪械生产商名录.xlsx mtime 08:48:57，自动化 last_success 08:47:05（+19 分钟，准时）。",
+          "S2 全球枪店与俱乐部名录 2026-12-10_全球枪店与俱乐部名录.xlsx mtime 08:45:22，自动化 last_success 08:38:05（+10 分钟，准时）。",
+          "IMAP 实读 6 封 Sales team 署名：16:30:17 keppeler-te.de / 17:00:16 waffenhandel-weller.de / 17:30:23 waffenfalch.at / 18:00:36 deblick.be（已换官网干净地址）/ 18:30:58 huntershouse.dk / 20:15:21 fisk@huntershouse.dk。",
+          "gb-email-log.js days[0] quotaUsed=0、entries 仅 1 条（08:50:28 预览），与 10 封实发差 10 封；02_晚间复盘/2026-12-10_执行成效复盘.md（mtime 15:37）写「今日无对外发送」，正文自记云端 11:43 生成。"
+        ],
+        "blockers": [
+          "「AI-GB-Sales 每日跟进发信与日报」今日零成功（last_success 停 12-09 09:21:25），同线 S1/S2 自动化成功，属该任务自身失效（D-136②）。",
+          "「AI业务员·台账对齐」20:01:58 报成功但台账零条目，写入路径与判定条件未查明（D-137②）。",
+          "d-131① 电话前缀正则拦截未在代码落地，仅 deblick.be 单条硬编码映射（bounce_closed_loop.py），同类污染地址仍可入队。",
+          "20:15:21 fisk@huntershouse.dk 与 18:30:58 mail@huntershouse.dk 同日同主题重复触达，去重口径未覆盖同域多址。"
+        ],
+        "asks": [
+          "请业务线在 12-11 09:00 前按 D-136 补交 sales 段并交任务失效根因，否则 12-11 日报段仍由总管席代补、评分维持 40 分档。",
+          "请所有者裁定：云端生成的「晚间复盘」是否为唯一复盘口径（其 11:43 生成时点必然漏记当日发信）。"
+        ]
+      },
+      "rd": {
+        "agent": "AI-GB-RD",
+        "score": 0,
+        "scoreLabel": "未提交（0/100）· 当日无技术报告条目，rd/data.js days[0] 仍为 2026-12-07（周报制），按任务书 08:00 口径连续第 8 日缺交",
+        "headline": "当日判定：未提交。2026-12-10 无技术报告落盘（每日技术报告/ 最新为 2026-11-29.md），rd/data.js 无 2026-12-10 条目；本段由总管席按真实证据标注，非 RD 线提交。RD 线今日实际产出在别处：用户痛点调研 2026-12-10（08:40）、供应链寻源更新、制造合作信 3 封出站，均不能顶替 R1。",
+        "kpi": [
+          {
+            "k": "技术信号",
+            "v": "8",
+            "d": "最近一期（12-07 周报，覆盖 11-30 至 12-06）· 7 新增 + 1 进展 · 附 URL 与日期",
+            "tone": "blue"
+          },
+          {
+            "k": "图纸储备",
+            "v": "4",
+            "d": "D-43 至 D-46 · 全部 v:model（12-07 周报口径）",
+            "tone": "green"
+          },
+          {
+            "k": "专利情报",
+            "v": "13",
+            "d": "博冠 12-01 批量外观授权 · 非技术方案（12-07 周报口径）",
+            "tone": "purple"
+          },
+          {
+            "k": "官方全文",
+            "v": "0",
+            "d": "专利为二次转述 · 24 件 FTO 待拍板（连续四期挂账）",
+            "tone": "amber"
+          }
+        ],
+        "facts": [
+          "rd/data.js days[0].date=2026-12-07（generatedAt 2026-12-07 10:15 GMT+8）、days 共 8 条、meta.cadence=weekly；2026-12-10 无条目 —— 本段数字全部取自 rd/data.js 的 kpi[]，未做换算或补值。",
+          "桌面 AI-GB-RD/每日技术报告/ 最新文件为 2026-11-29.md，2026-12-10.md 不存在；自动化「AI-GB-RD 周报（每周一 10:00）」last_success 停在 2026-12-07 10:11:38。",
+          "今日实际产出：用户痛点调研/2026-12-10_全球玩家痛点调研（md+PDF，md mtime 08:40）、供应链寻源/供应商总表更新 —— 属其他产线，不计入 R1。",
+          "IMAP 实读 3 封「Manufacturing cooperation enquiry」以 Research and Development Center 署名从 sales@gunbase-optics.com 出站：15:53:22 barletaprecision.com（ES）/ 16:45:18 mekano.co.id（ID）/ 17:30:17 air-qc.co.th（TH）。",
+          "rd_queue/queue.json approved=true（所有者 12-03 15:34 授权 + 12-10 08:23 指定四国）、dailyMax=4、sent_log=[]、last_sent_at=''、七条 items 全 pending —— 与 3 封已出站互斥。"
+        ],
+        "blockers": [
+          "R1 口径双轨第 11 日：任务书每日 08:00 vs RD 每周一 10:00，书面变更申请自 2026-12-01 起零文件（D-42 逾期第 11 日）。",
+          "24 件 FTO（存量 11 + 博冠 13）与官方全文 0 已连续四期挂账，委托代理所调取请求文本仍无（D-138④）。",
+          "rd_queue sent_log=[] / last_sent_at='' 而 3 封已出站 —— 与 Marketing / Sales 同源的回写缺陷（D-141）。",
+          "RD 出站未并入 gb-email-log 与账号 50 封配额口径，三线共用一账号却各算各的上限（升级 2 / 升级 4）。"
+        ],
+        "asks": [
+          "请所有者一次裁定 R1 口径：维持每日 08:00（则 RD 需交每日扫描）或改周报制（则任务书与 PWA 文案同步改）。",
+          "请所有者确认 RD 制造合作信是否纳入每日监督打卡；纳入则需指定配额与台账归属。",
+          "请所有者授权是否可将 FTO 调取外包给代理所，并给出预算上限。"
+        ]
       }
     },
     {
