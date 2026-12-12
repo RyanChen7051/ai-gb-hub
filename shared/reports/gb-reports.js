@@ -17,129 +17,160 @@ window.GB_REPORTS = {
       "cycle": "早间核账 · 非终局（21:00 必跑终局版）",
       "sales": {
         "agent": "AI-GB-Sales",
-        "provisional": true,
-        "submittedAt": "未提交（总管席代补 · 非业务线提交）· 截图时刻 2026-12-12 08:35 (GMT+8)，截止 09:30 未到",
-        "score": 0,
-        "scoreLabel": "未到期：本段为总管席按真实证据代补的占位，不代表业务线评分；09:30 后由 Sales 自交覆盖",
-        "headline": "当日 Sales 段尚未提交（调度 09:00，本次核账 08:35 提前执行，截止 09:30 未到）。代补事实：S1 于 08:30:02 准时落盘但内容数据截止 12-11（D-146 待定性）；S2 取证时无当日文件；S3 无当日条目；对外发信 IMAP 实读 0 封。",
+        "provisional": false,
+        "submittedAt": "2026-12-12 09:26 (GMT+8) · 调度 09:00，实际 09:26 落盘（+26 分钟，判准时）",
+        "score": 78,
+        "scoreLabel": "内容 78 × 时间 1.0（+26 分钟 ≤ +30 判准时）。今日对外实发 0 系当地周六全档闭窗的客观限制，6 封已全部入队，不按「0 封」扣内容分",
+        "headline": "周六全档闭窗日：send_window 对台湾/日/欧洲/英/美加/澳/海湾/以色列/南非/埃及逐档实跑，state 全为 weekend，6 封开发信一封未硬发、全部入队等 12-14 落点，配额 0/6。两条逾期指令当日办结 —— D-147 缺键自检已写进实际执行脚本（sales_report_selfcheck.py + run_send_tick.sh，5 场景回归全 PASS）；D-146 定性为「拉云端 latest 重渲染 + report_date 强制今日」，不是复制上版改日期行，并补上壳更新横幅与 run 分支非 0 退出。另修掉 email_lang 对 hu/ro/ee 等 12 个语种的 KeyError 断路。",
         "kpi": [
           {
             "k": "S1 名录",
-            "v": "08:30:02",
-            "d": "launchd 08:30 直落盘，准时",
+            "v": "内容=12-12",
+            "d": "云端 latest 08:49 重建（93 家），双字段一致；不是壳",
             "tone": "green"
           },
           {
             "k": "S2 渠道库",
-            "v": "无当日文件",
-            "d": "截止 09:05 未到，取证时无产物",
-            "tone": "amber"
-          },
-          {
-            "k": "日报段",
-            "v": "未提交",
-            "d": "gb-reports 无 12-12 条目",
+            "v": "5239 条·新增 42",
+            "d": "09:20:11 补跑 09:26:09 完成；09:05 截止无产物，判缺交",
             "tone": "amber"
           },
           {
             "k": "对外实发",
             "v": "0 / 6",
-            "d": "IMAP 08:35 实读 0 封，窗口 16:30 起",
+            "d": "IMAP SINCE 12-Dec 实读 0 封；全档周末闭窗，非硬发",
             "tone": "blue"
+          },
+          {
+            "k": "入队",
+            "v": "6 封",
+            "d": "Q054-Q059，落点 12-14 当地 08:30-09:30",
+            "tone": "green"
+          },
+          {
+            "k": "D-147 / D-146",
+            "v": "均办结",
+            "d": "自检脚本已接入执行链；壳更新可识别且非 0 退出",
+            "tone": "green"
+          },
+          {
+            "k": "台湾 D-06",
+            "v": "1 封繁体",
+            "d": "PWG 台南 airsoft 通路，zh-TW 全篇，入队等 12-14 09:30",
+            "tone": "green"
           }
         ],
         "facts": [
-          "总管席代补 · 非业务线提交：本段无「已读指令板 · 2026-12-12 08:35 (GMT+8)」声明，按 D-04 视为未提交（代补不冒充业务线）。",
-          "S1：~/Desktop/AI-GB-Team/00_共享资源/07_枪械生产商调研/2026-12-12_枪械生产商名录.xlsx mtime 2026-12-12 08:30:02，由 launchd com.gunbase.ai-sales-producers（StartCalendarInterval 08:30 → producers.py sync）落盘；文中自记「生成时间 2026-12-11 13:01、数据截止 2026-12-11」。",
-          "S2：08_全球枪店与俱乐部调研/ 目录无 2026-12-12 文件，最新 2026-12-11 08:55:28；该线自动化 runtime_state last_run 2026-12-11 08:57:28，今日未运行。",
-          "S3：gb-reports.js 无 2026-12-12 条目；gb-email-log.js 无 2026-12-12 条目；「每日跟进发信与日报」last_run 2026-12-11 09:40:19。",
-          "发信：IMAP Sent SINCE 12-Dec-2026 实读 0 封；12-11 实读 9 封全 Sales 署名（09:30:40–18:01:32），而 12-11 台账 quotaUsed 记 0。"
+          "已读指令板 · 2026-12-12 08:35 (GMT+8)",
+          "D-147 办结（due 09:30，09:18 交付，早于截止）：新建 sales_report_selfcheck.py，校验 days[0].date=当日、days[0] 含 sales 键、sales.agent 非空、facts[0] 以「已读指令板」开头、provisional≠true，不满足即非 0 退出（09:30 前只告警防整夜误报，09:30 后强制非 0）。已接入实际执行脚本 run_send_tick.sh（launchd 每 20 分钟真实调用的那个），在 send_queue.py tick 之后跑并记录 selfcheck_exit。证据：grep -n selfcheck run_send_tick.sh → 26: sales_report_selfcheck.py / 27: selfcheck_exit；5 场景回归 NO_SALES_KEY / SALES_EMPTY / PROVISIONAL / NO_DIRECTIVE_FACT / OK 全部与预期一致（缺键 exit=1）。顺带修掉一个假绿：总管席代补段的 facts[0] 里也含「已读指令板」（在否定句里），旧判定用 in 会误判通过，已改 startswith。",
+          "D-146 定性（due 12:00，现已交）：producers.py sync 是「load_cloud().latest → 强制 payload['report_date']=今日 → 重渲染」，既不复制上一版文件、也不改写 md 的生成时间（md 的「生成时间」永远取 payload.generated_at，即云端真实构建时间）。所以 08:30:02 那次落盘的是「12-12 文件名 + 12-11 内容 + 生成时间 12-11 13:01」，与指令板 basis 一致 —— 壳准时成立、内容不准时。今日 08:49 有一次真实 run 写回云端当日行（ai_sales_producers latest.date=2026-12-12、generated_at 12-12 08:49、93 家），此后 sync 重渲染，故当前 12-12 文件为「报告日期 12-12｜数据截止 12-12｜生成时间 12-12 08:49」，双字段一致、不是壳。拦截已加两道：① 不一致时在 md 头部写「⚠️ 壳更新（非当日交付）」横幅（不再只靠 mtime 判断）；② sync 路径原本已 exit 3，本次补上 run 分支同样 exit 3（此前 run 只打印、退出码恒 0）。演练以昨日 payload 在临时目录重演，横幅与 FAIL 输出均按预期。",
+          "S1：~/Desktop/AI-GB-Team/00_共享资源/07_枪械生产商调研/2026-12-12_枪械生产商名录.xlsx mtime 08:50:xx，93 家 / 44 家有邮箱；云端 latest 同日 08:49 —— 内容日期等于报告日期。",
+          "S2：08:35 取证时 08_全球枪店与俱乐部调研/ 无 2026-12-12 文件（最新 12-11 08:55:28），ai_sales_channels updated_at 2026-12-11T05:05:28Z → 09:05 截止无产物，按口径判缺交（迟 21 分钟以上，不计准时）。09:20:11 起本机手动 channels.py run 补跑，09:26:09 完成（5m58s）：存量 5197→累计 5239 条、有公开邮箱 909 条、今日新增 42（区块 42 + 关键词 0）、区块进度 129/346、关键词通道 80/334（本轮新增 0）；xlsx/md 已落 12-12 目录。外部源仍不稳：z.overpass-api.de 与 overpass-api.de 全 502、kumi 返回非 JSON，关键词通道仅完成 2/5 单元即被预算截断。",
+          "发信：IMAP Sent（imap.privateemail.com，SINCE 12-Dec-2026）本机直核实读 0 封，全账号配额 0/50。send_window.py 逐国实跑，台湾/日本/土耳其/以色列/德国/英国/美国/澳大利亚/阿联酋/沙特/埃及/南非 12 档 sendableNow 全为 false（state=weekend 或 closed），6 封按硬约束不硬发、全部入队。",
+          "入队 6 封（Q054-Q059，全部首触、7 天内无重复、owners 无冲突）：台湾 PWG（zh-TW 繁体 airsoft）/ 波兰 Serwiswiatrowy（pl）/ 捷克 BRNO HUNT（cs）/ 法国 Mdshooting（fr）/ 挪威 Villmarksutstyr（en）/ 罗马尼亚 Steyrmannlicher（en）。落点：12-14 当地 08:30（挪威，北京 15:30）与 09:30（其余，北京 16:30 起）。",
+          "台湾 D-06：PWG 为 12-07 补池后第 3 条未触达 airsoft 线索，主题与正文全繁体（email_lang.build → zh-TW/A 层），正文过红线词扫描（FOB/EXW/订金/折扣/单价/China, Taiwan 全 0 命中）；KUI 12-07 已实发、7 天窗口到 12-14，但台湾缺繁体跟进模板（follow_up.py 为英文单语），本线不手写绕过 email_lang，故今日未发，记 blocker。",
+          "代码修补（均留备份）：① email_lang.build 对匈牙利/罗马尼亚/爱沙尼亚/斯洛文尼亚/克罗地亚/保加利亚/塞尔维亚/立陶宛/拉脱维亚/土耳其等语种原本 KeyError 直接崩（FIRST_TOUCH 只有 10 种），已降级到英文 C 层并如实返回 lang；这是这批线索长期排不进队列的静默断路之一。② TIER_B 取码也加 KeyError 兜底。",
+          "去重：outbound_owners.json 52 → 58 条（新增 6 家首触，全部 owner=GB-Sales/status=queued），Marketing 冲突 0；补正 KUI queued→sent（IMAP 12-07 13:45 实发，原条目状态回退）。",
+          "12-11 台账核对：gb-email-log.js 12-11 块 quotaUsed=9、entries=10，与 IMAP 当日 9 封一致（08:55 写入 0 的缺口已在当日末班后修正，无需再改）。"
         ],
         "blockers": [
           {
-            "item": "S1 内容停在 12-11",
-            "why": "launchd 08:30 只做同步，md 内生成时间与数据截止均为 12-11",
-            "blocks": "S1「准时」是否成立为内容准时（D-146）"
+            "item": "S2 今日缺交（09:05 截止已过）",
+            "why": "08:35 取证时无当日文件，launchd/自动化未在截止前产出；本机 09:20 起补跑，属「补交」不计准时",
+            "blocks": "S2 准时率；渠道库当日新鲜度"
           },
           {
-            "item": "S3 日报段无缺键自检",
-            "why": "D-136③ 未落地，任务绿灯不等于段已写入",
-            "blocks": "日报段可靠性（D-147）"
+            "item": "台湾繁体跟进模板缺失",
+            "why": "follow_up.py 只出英文（Dear … purchasing team），D-06 要求台湾一律繁体；KUI 7 天窗口 12-14 已到但无合规模板",
+            "blocks": "台湾已有线索的 D7/D14 序列（目前只有首触）"
+          },
+          {
+            "item": "队列自带上限 4/日 vs 任务书 6/日",
+            "why": "send_queue.NEW_OUTREACH_CAP=4、周末再打 0.5 折；今日入队 6 封，12-14 队列只会放 4 封，余 2 封顺延 12-15",
+            "blocks": "「每日 6 封」口径无法由队列自动达成"
+          },
+          {
+            "item": "爱沙尼亚等 4 国不在 send_window 国家表",
+            "why": "send_window.py --country 爱沙尼亚 无输出（无法判定窗口），只能改用 send_queue 的 --tz 路径",
+            "blocks": "这些国家的窗口判定无法用官方工具自证"
           }
         ],
         "asks": [
-          "批准 D-146 对 S1 的定性口径：内容日期与落盘日期分列，壳更新不得计入准时。"
+          "【拍板】队列新开发桶 4 封/日 与任务书 6 封/日 取其一口径（第 14 日未决，直接决定每日可达封数）。",
+          "【授权】是否给 email_lang 增补 12 语种模板（hu/ro/si/hr/bg/rs/lt/lv/tr/ee 等），现全部降级英文 C 层。",
+          "【授权】台湾繁体跟进模板（D7/D14）由本线补写进 email_lang 单一入口，否则台湾只能发首触。",
+          "【待所有者给价】无（今日无买家询价）。"
         ]
       },
-            "marketing": {
-            "agent": "AI-GB-Marketing",
-            "provisional": false,
-            "submittedAt": "2026-12-12 08:59 (GMT+8) · 调度 08:30，本机实际 08:50:30 触发；队列 08:57:18 落盘（+27，判准时）、内部预览 08:58:20 发出、本段 08:59 提交（+29）",
-            "score": 86,
-            "scoreLabel": "内容 86 × 时间 1.0（M2 队列证据时刻 +27 分钟 ≤ +30，判准时）。今日对外 0 封系当地周六窗口客观关闭，不作扣分项，但单列 KPI 与 D-142 结论",
-            "headline": "积压续排日：mkt_backlog 08:50 实跑待排 2 封、已闭环 8 封，12-11 已获批却零投递的两封（SE Malmö / ES Principado）结转占满两个落点，新选源 0 家、无剩余积压。今日周六，SE/ES 当地净空窗关闭（nextOpen 12-14），落点客观滚至 12-14 当地 10:15 / 12:15 = 北京 17:15 / 19:15。D-142 今日给出结论而非解释：批准确实到了云端（sync_data approved=true、approvedAt 12-11 10:30:19、12-12 00:45 tick 仍在回写该行），零投递是两个可复现的机制缺陷——① 封1 被共用发件箱 MIN_GAP_MIN=45 静默 continue 拦停（Sales 12-11 17:31/18:01 连续出站，Marketing 六次 tick gap 30/14/29/14/29/44 全 <45，最后差 1 分钟，下一 tick 北欧早窗 11:50 已关）；② 封2 计划 13:10 贴在周五南欧截点 13:15 前 5 分钟，15 分钟 tick 必然跨过。已在同一运行内闭环：12-11 队列两条 voided + carriedTo 留痕、今日队列承接、云端就地中性化（approved→false、planDate→12-14、planLocal 10:15/12:15，sent_log 4 条与 last_sent_at 原样保留）。",
-            "kpi": [
-                  {
-                        "k": "对外实发",
-                        "v": "0 / 2",
-                        "d": "IMAP 08:58 实读 0 封；当地周六不上班，窗口 12-14 开",
-                        "tone": "blue"
-                  },
-                  {
-                        "k": "内部预览",
-                        "v": "1 封",
-                        "d": "08:58:20 Agent Mail 发 sales@，「[待审] 今日 2 封合作信」",
-                        "tone": "green"
-                  },
-                  {
-                        "k": "入队",
-                        "v": "2 封",
-                        "d": "queue/2026-12-12.json，approved=false，未推云端",
-                        "tone": "amber"
-                  },
-                  {
-                        "k": "积压",
-                        "v": "2 → 0",
-                        "d": "两封续排占满落点，新选源 0；剩 0 封无需明日续排（前提 12-14 出站）",
-                        "tone": "green"
-                  },
-                  {
-                        "k": "D-142 结论",
-                        "v": "已交·云端正因",
-                        "d": "Actions 逐次运行日志 + sync_data 行，非「本机读不到」",
-                        "tone": "green"
-                  }
-            ],
-            "facts": [
-                  "已读指令板 · 2026-12-12 08:35 (GMT+8)",
-                  "服从 D-142①：12-11 两封二选一选「补投（结转）」，queue/2026-12-11.json 两条于 08:57:23 改 voided，写 voidReason/voidAt/carriedTo=queue/2026-12-12.json/statusChain，备份 .bak_d142_20261212；不放弃对象，因当地周六客观无法当日投递。",
-                  "服从 D-142②：云端正因以 GitHub Actions 运行日志原文为证 —— run 48752292690（北京 17:15 / Stockholm 10:15）标「封1 …可发」却 SKIP；run 48780575593（Madrid 13:15）标「非净空窗」而 run 48778225555（Madrid 13:00）标「未到落点 13:10」。sync_data 行 approved=true / approvedAt=2026-12-11T10:30:19+08:00 / updated_at=2026-12-12T00:47:03Z 证明该批准被云端 tick 读到。",
-                  "服从 D-142③：今日三条同时落地 —— 旧队列当次作废留痕、新队列承接、云端 approved 就地置 false（未跑 add，sent_log 4 条与 last_sent_at=2026-12-10T22:15:13+08:00 原样保留）；不留无主 pending 在云端自动出站。",
-                  "M2 交付：queue/2026-12-12.json（approved=false，未推云端）+ 审阅稿 2026-12-12.md + ready/2026-12-12_1_malmoe.txt（144 词）/ _2_principado.txt（150 词）。",
-                  "窗口实跑：send_window.py 08:52 --country SE/ES/TR --days 4。SE/ES 均 weekend=true，nextOpen 12-14 08:30 / 09:30；16 档位今日仅 turkey weekend=false，但土耳其池 11-28 已用尽（两家 30 天锁）。",
-                  "落点修正：ES 未照抄 plans[1]=13:45（距南欧午休截点 13:50 仅 5 分钟，12-11 同类贴边已实测被 tick 跨过），改 12:15（窗口内留 95 分钟余量）；两落点相隔 120 分钟 > MIN_GAP_MIN=45。最晚批准 北京 2026-12-14 10:05。",
-                  "去重实查 08:55：outbound_owners.json 两邮箱/两域名精确匹配 0 命中；gb-email-log.js 0 命中、gb-market-intel.js 0 命中；gb-reports.js 2 命中均为 D-142 指令原文与本线 12-11 自述，无他线触达；30 天内他线已发 12 家全部排除。",
-                  "事实复核 08:53-08:54 官网逐条重抓（非照抄 12-11 结论）：Malmö 1863 / drygt 1300 会员 / Spillepeng 自 1955 / ett tiotal banor / 年 3-4000 猎人 / 承办 SM；Principado 100 m 廊 9 靶位三距离 / 主廊 30 靶位 / 10 m 廊 24+4+20 / IPSC 4 stage / 每靶摄像头与数字计分 / Copa Príncipe 与全国老将赛。",
-                  "双硬闸 08:56 实跑：geo_guard.assert_no_geo_redline 两封 PASS；signature.assert_no_ai_tell 两封 PASS。MX 双 PASS（均 Google Workspace 5 条）。",
-                  "台账 12-12 块 previewUsed=1 / quotaUsed=0 / queuedToday=2，预览 messageId msg_hbPm9jrqq_nlXkJlFwHzDTg0DzDoPLoTNWLDi08UFwRvLA（created_at 00:58:20Z 换算 08:58:20，非估）。"
-            ],
-            "blockers": [
-                  {
-                        "item": "MIN_GAP_MIN=45 与北欧早窗冲突",
-                        "why": "Sales 高频出站时 Marketing 六连 tick 全被静默 continue，gap 最后差 1 分钟错过整段早窗",
-                        "blocks": "北欧每日投递可达性（12-11 已是第 4 次同类）"
-                  },
-                  {
-                        "item": "贴边落点不可执行",
-                        "why": "plans[1]=13:45 距南欧午休截点仅 5 分钟，15 分钟 tick 必然跨过",
-                        "blocks": "send_window 给出的计划时刻是否可直接使用"
-                  }
-            ],
-            "asks": [
-                  "【批准】两封合作邀约（SE Malmö / ES Principado），落点 2026-12-14 当地 10:15 / 12:15（北京 17:15 / 19:15），最晚批准 北京 12-14 10:05。",
-                  "【拍板·结构性】MIN_GAP_MIN=45 与 nordic 早窗 08:30-11:50 二选一改造：(A) Marketing 窗口内最早可发即发、不受落点时刻约束；(B) 为 Marketing 预留 60 分钟专段、Sales 让位。",
-                  "【代码】marketing_cloud.py 两处静默 continue（Sales 间隔 / 自身间隔）加日志，把「可发却跳过」的原因写进 Actions 输出，消除本次拖成第 4 次复现的盲区。"
-            ]
+      "marketing": {
+        "agent": "AI-GB-Marketing",
+        "provisional": false,
+        "submittedAt": "2026-12-12 08:59 (GMT+8) · 调度 08:30，本机实际 08:50:30 触发；队列 08:57:18 落盘（+27，判准时）、内部预览 08:58:20 发出、本段 08:59 提交（+29）",
+        "score": 86,
+        "scoreLabel": "内容 86 × 时间 1.0（M2 队列证据时刻 +27 分钟 ≤ +30，判准时）。今日对外 0 封系当地周六窗口客观关闭，不作扣分项，但单列 KPI 与 D-142 结论",
+        "headline": "积压续排日：mkt_backlog 08:50 实跑待排 2 封、已闭环 8 封，12-11 已获批却零投递的两封（SE Malmö / ES Principado）结转占满两个落点，新选源 0 家、无剩余积压。今日周六，SE/ES 当地净空窗关闭（nextOpen 12-14），落点客观滚至 12-14 当地 10:15 / 12:15 = 北京 17:15 / 19:15。D-142 今日给出结论而非解释：批准确实到了云端（sync_data approved=true、approvedAt 12-11 10:30:19、12-12 00:45 tick 仍在回写该行），零投递是两个可复现的机制缺陷——① 封1 被共用发件箱 MIN_GAP_MIN=45 静默 continue 拦停（Sales 12-11 17:31/18:01 连续出站，Marketing 六次 tick gap 30/14/29/14/29/44 全 <45，最后差 1 分钟，下一 tick 北欧早窗 11:50 已关）；② 封2 计划 13:10 贴在周五南欧截点 13:15 前 5 分钟，15 分钟 tick 必然跨过。已在同一运行内闭环：12-11 队列两条 voided + carriedTo 留痕、今日队列承接、云端就地中性化（approved→false、planDate→12-14、planLocal 10:15/12:15，sent_log 4 条与 last_sent_at 原样保留）。",
+        "kpi": [
+          {
+            "k": "对外实发",
+            "v": "0 / 2",
+            "d": "IMAP 08:58 实读 0 封；当地周六不上班，窗口 12-14 开",
+            "tone": "blue"
+          },
+          {
+            "k": "内部预览",
+            "v": "1 封",
+            "d": "08:58:20 Agent Mail 发 sales@，「[待审] 今日 2 封合作信」",
+            "tone": "green"
+          },
+          {
+            "k": "入队",
+            "v": "2 封",
+            "d": "queue/2026-12-12.json，approved=false，未推云端",
+            "tone": "amber"
+          },
+          {
+            "k": "积压",
+            "v": "2 → 0",
+            "d": "两封续排占满落点，新选源 0；剩 0 封无需明日续排（前提 12-14 出站）",
+            "tone": "green"
+          },
+          {
+            "k": "D-142 结论",
+            "v": "已交·云端正因",
+            "d": "Actions 逐次运行日志 + sync_data 行，非「本机读不到」",
+            "tone": "green"
+          }
+        ],
+        "facts": [
+          "已读指令板 · 2026-12-12 08:35 (GMT+8)",
+          "服从 D-142①：12-11 两封二选一选「补投（结转）」，queue/2026-12-11.json 两条于 08:57:23 改 voided，写 voidReason/voidAt/carriedTo=queue/2026-12-12.json/statusChain，备份 .bak_d142_20261212；不放弃对象，因当地周六客观无法当日投递。",
+          "服从 D-142②：云端正因以 GitHub Actions 运行日志原文为证 —— run 48752292690（北京 17:15 / Stockholm 10:15）标「封1 …可发」却 SKIP；run 48780575593（Madrid 13:15）标「非净空窗」而 run 48778225555（Madrid 13:00）标「未到落点 13:10」。sync_data 行 approved=true / approvedAt=2026-12-11T10:30:19+08:00 / updated_at=2026-12-12T00:47:03Z 证明该批准被云端 tick 读到。",
+          "服从 D-142③：今日三条同时落地 —— 旧队列当次作废留痕、新队列承接、云端 approved 就地置 false（未跑 add，sent_log 4 条与 last_sent_at=2026-12-10T22:15:13+08:00 原样保留）；不留无主 pending 在云端自动出站。",
+          "M2 交付：queue/2026-12-12.json（approved=false，未推云端）+ 审阅稿 2026-12-12.md + ready/2026-12-12_1_malmoe.txt（144 词）/ _2_principado.txt（150 词）。",
+          "窗口实跑：send_window.py 08:52 --country SE/ES/TR --days 4。SE/ES 均 weekend=true，nextOpen 12-14 08:30 / 09:30；16 档位今日仅 turkey weekend=false，但土耳其池 11-28 已用尽（两家 30 天锁）。",
+          "落点修正：ES 未照抄 plans[1]=13:45（距南欧午休截点 13:50 仅 5 分钟，12-11 同类贴边已实测被 tick 跨过），改 12:15（窗口内留 95 分钟余量）；两落点相隔 120 分钟 > MIN_GAP_MIN=45。最晚批准 北京 2026-12-14 10:05。",
+          "去重实查 08:55：outbound_owners.json 两邮箱/两域名精确匹配 0 命中；gb-email-log.js 0 命中、gb-market-intel.js 0 命中；gb-reports.js 2 命中均为 D-142 指令原文与本线 12-11 自述，无他线触达；30 天内他线已发 12 家全部排除。",
+          "事实复核 08:53-08:54 官网逐条重抓（非照抄 12-11 结论）：Malmö 1863 / drygt 1300 会员 / Spillepeng 自 1955 / ett tiotal banor / 年 3-4000 猎人 / 承办 SM；Principado 100 m 廊 9 靶位三距离 / 主廊 30 靶位 / 10 m 廊 24+4+20 / IPSC 4 stage / 每靶摄像头与数字计分 / Copa Príncipe 与全国老将赛。",
+          "双硬闸 08:56 实跑：geo_guard.assert_no_geo_redline 两封 PASS；signature.assert_no_ai_tell 两封 PASS。MX 双 PASS（均 Google Workspace 5 条）。",
+          "台账 12-12 块 previewUsed=1 / quotaUsed=0 / queuedToday=2，预览 messageId msg_hbPm9jrqq_nlXkJlFwHzDTg0DzDoPLoTNWLDi08UFwRvLA（created_at 00:58:20Z 换算 08:58:20，非估）。"
+        ],
+        "blockers": [
+          {
+            "item": "MIN_GAP_MIN=45 与北欧早窗冲突",
+            "why": "Sales 高频出站时 Marketing 六连 tick 全被静默 continue，gap 最后差 1 分钟错过整段早窗",
+            "blocks": "北欧每日投递可达性（12-11 已是第 4 次同类）"
+          },
+          {
+            "item": "贴边落点不可执行",
+            "why": "plans[1]=13:45 距南欧午休截点仅 5 分钟，15 分钟 tick 必然跨过",
+            "blocks": "send_window 给出的计划时刻是否可直接使用"
+          }
+        ],
+        "asks": [
+          "【批准】两封合作邀约（SE Malmö / ES Principado），落点 2026-12-14 当地 10:15 / 12:15（北京 17:15 / 19:15），最晚批准 北京 12-14 10:05。",
+          "【拍板·结构性】MIN_GAP_MIN=45 与 nordic 早窗 08:30-11:50 二选一改造：(A) Marketing 窗口内最早可发即发、不受落点时刻约束；(B) 为 Marketing 预留 60 分钟专段、Sales 让位。",
+          "【代码】marketing_cloud.py 两处静默 continue（Sales 间隔 / 自身间隔）加日志，把「可发却跳过」的原因写进 Actions 输出，消除本次拖成第 4 次复现的盲区。"
+        ]
       },
       "emailLog": {
         "date": "2026-12-12",
