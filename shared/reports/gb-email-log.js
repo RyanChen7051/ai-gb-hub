@@ -7,9 +7,104 @@ window.GB_EMAIL_LOG = {
   },
   "days": [
     {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "provisional": true,
+      "quotaUsed": 0,
+      "quotaTotal": 50,
+      "previewUsed": 1,
+      "entries": [
+        {
+                "time": "08:58",
+                "agent": "AI-GB-Marketing",
+                "to": "sales@gunbase-optics.com",
+                "subject": "[待审] 今日 2 封合作信",
+                "type": "内部预览（非对外）",
+                "mode": "预览",
+                "status": "已发送（Agent Mail）",
+                "messageId": "msg_hbPm9jrqq_nlXkJlFwHzDTg0DzDoPLoTNWLDi08UFwRvLA",
+                "note": "Agent Mail created_at 2026-12-12T00:58:20Z = 北京 08:58:20（UTC+8 换算，非估）。内容：12-12 两封合作邀约全文 + 落点 2026-12-14 当地 10:15 / 12:15（北京 17:15 / 19:15）+ D-142 云端正因实证。不计账号配额（Agent Mail 独立配额，剩余 45/50）。"
+        }
+      ],
+      "queuedToday": 2,
+      "salesSent": 0,
+      "marketingSent": 0,
+      "rdSent": 0,
+      "note": "截至 2026-12-12 08:58 (GMT+8)：IMAP Sent SINCE 12-Dec-2026 本机直连实读 0 封，配额 0/50，Marketing 对外实发 0 封（今日周六，SE/ES 当地净空窗关闭，两封落点滚至 12-14）。previewUsed=1（08:58:20 内部预览）。queuedToday=2（queue/2026-12-12.json，approved=false）。本条目为午前快照（provisional），21:00 终局须按 IMAP 重算并回写。",
+      "quotaNote": "另报 12-11 记账失效：当日 IMAP 实读 9 封（全 Sales 署名，09:30:40–18:01:32），12-11 块 quotaUsed 记 0（08:55 写入后未在末班发信后回写）。已列入 D-144 依据。"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "quotaUsed": 6,
+      "quotaTotal": 50,
+      "entries": [
+        {
+          "time": "15:36",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@gran.my",
+          "subject": "Production cooperation enquiry - full range of non-regulated firearm\r\n accessories",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "contact@tdb.com.vn",
+          "subject": "Precision CNC partner for US-bound accessory parts (all categories)",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "service@waffen-lux.de",
+          "subject": "Optik für Waffen Lux",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:15",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "contact@universal-archery.com",
+          "subject": "Optique pour Universal Archery",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "18:00",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@doubleaction.at",
+          "subject": "GunBase (China, Taiwan) – Red Dots und Zielfernrohre für DoubleAction",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "18:45",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@sportwaffen-triebel.de",
+          "subject": "GunBase (China, Taiwan) – Red Dots und Zielfernrohre für Triebel Waffenhandel",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "weekday": "周五",
-      "quotaUsed": 3,
+      "quotaUsed": 9,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -65,6 +160,66 @@ window.GB_EMAIL_LOG = {
           "messageId": "<179695272376.39515.11336790472319557048@gunbase-optics.com>",
           "signer": "Sales team",
           "note": "繁体 zh-TW / airsoft 通路（D-06）｜并发重复的第二封，如实记 failed 口径为「重复投递」不适用（技术上已送达），故记已发送并在日报 blockers 单列"
+        },
+        {
+          "time": "15:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "support@hunterspoint.dk",
+          "subject": "Tactical optics for Hunters' Point – 93 SKUs",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:00",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "butik@hunterspoint.dk",
+          "subject": "Tactical optics for Hunters' Point – 93 SKUs",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "post@jfskive.dk",
+          "subject": "Tactical optics for Jagt & Fiskeri Skive – 93 SKUs",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:00",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@ahg-anschuetz.de",
+          "subject": "Optik für Ahg Anschütz",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:31",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "kundeservice@ribejagtogfiskeri.dk",
+          "subject": "Tactical optics for Ribe Jagt & Fiskeri – 93 SKUs",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "18:01",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@friluftsgarden.se",
+          "subject": "Tactical optics for Jakt & Friluftsgården – 93 SKUs",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "queuedToday": 2,
@@ -234,7 +389,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-09",
       "weekday": "周三",
-      "quotaUsed": 8,
+      "quotaUsed": 14,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -417,6 +572,16 @@ window.GB_EMAIL_LOG = {
           "status": "未出站（已二次交棒云端 Q014 · 待 12-10 落点）",
           "messageId": "",
           "note": "意大利｜当地 15:05 仍在午休，15:10 才开窗；且配额已超，未发。IMAP Sent 12-09 全量比对无此收件人，确认未出站。13:03 handover_to_cloud 曾推送云端 Q001-Q005，但云端队列随后被云端 worker 自身批次 Q001-Q009 覆盖，内容丢失，两通道均未发出；22:05 曾恢复本地 queued，22:06:48 被自动二次交棒至云端 Q014（queued），本机复置 skipped/handover=cloud；今日配额已超，不再补发。"
+        },
+        {
+          "time": "23:15",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "service@gpo-usa.com",
+          "subject": "Lifetime warranty, 93 SKUs below it",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "note": "2026-12-09 总管席按 IMAP INTERNALDATE 复核：Sales 7 封（09:30:58 本机 + 16:30:22/17:00:21/17:30:25/18:00:35/18:30:58/20:15:21 云端 6）、Marketing 2 封（19:30:22 hawkeoptics + 23:15:17 gpo-usa；2026-12-10 08:50 Marketing 线按 IMAP 复核更正，原写 1 封漏计封2）；另有 5 封计划未出站（已二次交棒云端 Q010-Q014，待 12-10 落点）、1 条预览（08:56:18）。配额 8/50。",
@@ -536,7 +701,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-07",
       "weekday": "周一",
-      "quotaUsed": 0,
+      "quotaUsed": 11,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -602,6 +767,76 @@ window.GB_EMAIL_LOG = {
           "status": "已交棒云端·待落点",
           "messageId": "",
           "note": "繁体 zh-TW / airsoft 通路（D-06）；酷爱国际 KUI 台中 airsoft 连锁，邮箱取自 unicornairsoft.tw 台湾经销商页；email_lang.build(…,\"台湾\",salt=1) 生成，非手拼；tier A"
+        },
+        {
+          "time": "16:45",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@hunt-ex.com",
+          "subject": "Follow-up: Optik für HUNTEX GmbH",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:45",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@optics-trade.eu",
+          "subject": "Follow-up: Optika za Optics Trade d.o.o.",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "18:45",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@sajovec.de",
+          "subject": "Value-Optik für Ihr Sortiment?",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "19:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@thomasjacks.co.uk",
+          "subject": "Follow-up: Optics for Thomas Jacks LTD",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "20:15",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@armeria-concari.com",
+          "subject": "GunBase – red dot e cannocchiali per Armerica Concari",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "20:51",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "office@hunter-kz.hr",
+          "subject": "GunBase – red dot e cannocchiali per Hunter & KŽ",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "21:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@chesi.de",
+          "subject": "GunBase – Red Dots und Zielfernrohre für chesi",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "quotaNote": "截至发稿（09:2x）对外实发 0 封：今日欧洲全境当地 02:1x 未上班、台湾 09:2x 仍在上班头 30 分钟禁区，本机 send_window 全部 sendableNow=false，按规则不硬发；6 封（2 封 12-06 遗留首触 + 2 首触 + 2 跟进，含台湾 1 封）已交棒云端队列，等当地净空窗派发，20:50 复盘段须回写收盘封数",
@@ -741,7 +976,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-04",
       "weekday": "周五",
-      "quotaUsed": 13,
+      "quotaUsed": 19,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1056,7 +1291,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-12-01",
       "weekday": "周二",
-      "quotaUsed": 4,
+      "quotaUsed": 8,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1148,6 +1383,26 @@ window.GB_EMAIL_LOG = {
           "status": "已入队",
           "messageId": "",
           "note": "IMAP Sent SINCE 01-Dec-2026 逐封核查：无 To=optyss@orange.fr 的实体邮件，判未出站。当地 2026-12-01 09:50（Europe/Paris，UTC+1）仍在 09:30-11:50 净空窗内，但本日 Sales 额度 6 封已用满，闸门不放行，不硬发、不绕过。Q026 于 15:00 交棒云端队列，本机队列置 skipped 防重复。下一落点：2026-12-02 当地 09:30（北京 16:30）。"
+        },
+        {
+          "time": "14:42",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "purchasing@varuste.net",
+          "subject": "Re: Optics for Aalto Group Oy / Varuste.net",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:44",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@waffenschumacher.com",
+          "subject": "Re: Value-tier optics & lights for Schumacher's wholesale range -\r\n GunBase",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "queuedToday": 5,
@@ -1242,7 +1497,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-29",
       "weekday": "周日",
-      "quotaUsed": 4,
+      "quotaUsed": 6,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1308,6 +1563,26 @@ window.GB_EMAIL_LOG = {
           "status": "已预览·待所有者批准（queue approved=false）",
           "note": "两封草稿：FSG Prien（DE / info@fsg-prien.de，当地 2026-11-30 10:15 = 北京 17:15）、SV-Westerpark（NL / info@sv-westerpark.nl，当地 13:45 = 北京 20:45）。周日欧洲全境休息，两封落点排到 11-30。不计入 quotaUsed。",
           "messageId": ""
+        },
+        {
+          "time": "14:40",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@sabtrd.com",
+          "subject": "GunBase (China, Taiwan) – red dots and scopes for SAB Trading Est.",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:45",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "cs@arabianhunter.com",
+          "subject": "Re: Optics for Ben Humaid National Trading (resend to corrected\r\n address)",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "queuedToday": 4,
@@ -1317,7 +1592,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-28",
       "weekday": "周六",
-      "quotaUsed": 2,
+      "quotaUsed": 5,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1402,7 +1677,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-27",
       "weekday": "周五",
-      "quotaUsed": 8,
+      "quotaUsed": 10,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1504,6 +1779,26 @@ window.GB_EMAIL_LOG = {
           "status": "已发送·内部预览（收件人为所有者本人，不计对外业绩）",
           "note": "待审两封：HS Produkt d.o.o.（HR）/ Shooting Farm（HU）；两封至 21:00 仍 approved=false、0 投递",
           "messageId": "内部预览·不占对外配额"
+        },
+        {
+          "time": "16:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@hunt-ex.com",
+          "subject": "Optik für HUNTEX GmbH",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:40",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@knappworst.com",
+          "subject": "Re: Thermal & night-vision supply for Knappworst's optics range -\r\n GunBase",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "note": "本日按 IMAP Sent 重建：对外实发 8 封（全部 AI-GB-Sales，其中新开发 4 封、D7 跟进 4 封），Marketing 对外 0 封；内部预览 1 封不计配额。Sales 超 6 封上限 2 封（D-21）；台账原记 quotaUsed=0、6 条「已入队」，经 IMAP 核对属失实（D-22）。",
@@ -1512,7 +1807,7 @@ window.GB_EMAIL_LOG = {
     {
       "date": "2026-11-26",
       "weekday": "周四",
-      "quotaUsed": 0,
+      "quotaUsed": 12,
       "quotaTotal": 50,
       "previewUsed": 1,
       "entries": [
@@ -1603,6 +1898,66 @@ window.GB_EMAIL_LOG = {
           "status": "已入队·待当地净空窗派发",
           "messageId": "",
           "note": "2026-11-26 10:02 入队；云端队列 Q012；D7 跟进，原信 2026-11-18 间隔 8 天未回复；follow_up.py 草稿消费 3/3；messageId 待 IMAP Sent 回读补录"
+        },
+        {
+          "time": "14:23",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "sales@alsayad.ae",
+          "subject": "Re: Value-tier optics & weapon lights for Al Sayad - GunBase",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:23",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@outdoor-enterprise.dk",
+          "subject": "Re: Optics for Outdoor Enterprise Denmark",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:23",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@albowardi.net",
+          "subject": "Re: Optics & weapon lights for Al Bawardi's hunting range",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "16:30",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "range@focusrange.at",
+          "subject": "FOCUS CUP optics, 100 m hall",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:15",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "info@norconia.de",
+          "subject": "Re: Optics supply for Norconia's dealer network - GunBase tactical\r\n range",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
+        },
+        {
+          "time": "17:15",
+          "agent": "AI GB-Sales/Marketing（IMAP 对账）",
+          "to": "kontakt@strzelnicaczacz.pl",
+          "subject": "Eight axes, 150 m rifle line",
+          "type": "对外开发/合作信",
+          "mode": "对外",
+          "status": "已发送",
+          "note": "由真实已发送箱回填，messageId 见邮件原文"
         }
       ],
       "queuedToday": 6,
