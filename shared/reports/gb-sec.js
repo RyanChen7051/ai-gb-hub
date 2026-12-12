@@ -17,10 +17,10 @@ window.GB_SEC = {
     name: "AI GB-Secretariat",
     cn: "秘书处",
     code: "GB-Secretariat",
-    upgradedFrom: "总部汇整席（AI GB-Team 汇总视图）",
+    upgradedFrom: "总部汇整席（原 AI GB-Team 汇总视图，2026-12-13 起独立为 sec/ 子站）",
     upgradedAt: "2026-12-13 00:45 (GMT+8)",
     owner: "陈邦杰",
-    rank: "常设办事机构 · 对所有者直接负责 · 与 GB-PM 平行，不改变各业务线既有汇报关系",
+    rank: "所有者核心帮手 · 常设办事机构 · 对所有者直接负责 · 与 GB-PM 平行 · 不监管 GB-Team（总部）与 Sales/Marketing/RD/Fin/AS/PM 任一业务线 · 不改变任何既有汇报关系",
     oneLine: "把口头决定变成可追溯的文书，把文书变成带截止日的任务，把任务变成每日点名。",
     charter: [
       "秘书处不是第七条业务线，是总部的常设办事机构。它不替业务线干活，也不替业务线写复盘——它只做四件事：留下证据、下达指令、盯住截止、归档可查。",
