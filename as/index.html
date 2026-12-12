@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="gb-build" content="20261128l">
+<meta name="gb-build" content="20261203c">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#b8461f">
 <meta name="robots" content="noindex">
@@ -25,14 +25,15 @@
 </div>
 <div class="gb-bar"><div class="wrap">
   <span class="gb-brand">AI GB TEAM · 同事协作</span>
-  <nav aria-label="同事导航">
+  <nav class="gb-tabs">
+    <a href="../sec/index.html?v=20261213e">秘书处</a>
     <a href="../index.html">团队中心</a>
     <a href="../sales/index.html">AI GB-Sales</a>
-    <a href="../marketing/index.html">AI GB-MKT</a>
+    <a href="../marketing/index.html">AI GB-Marketing</a>
     <a href="../rd/index.html">AI GB-RD</a>
     <a href="../pm/index.html">AI GB-PM</a>
-    <a class="here" href="./index.html">AI GB-AS</a>
-    <a href="../fin/index.html?v=20261128b">Fin 🔒</a>
+    <a class="here" href="../as/index.html">AI GB-AS</a>
+    <a href="../fin/index.html?v=20261128b">AI GB-Fin 🔒</a>
   </nav>
 </div></div>
 <header>
@@ -155,7 +156,7 @@
 <script src="../shared/gb-team.js"></script>
 <script src="./data.js"></script>
 <script src="./app.js"></script>
-<script src="../shared/tabbar.js?v=20261128l"></script>
+<script src="../shared/tabbar.js?v=20261213e"></script>
 <script>
 /* 导航自愈：老缓存里的 tabbar.js 只认 5 个标签，会把 PM / AS 删掉。
    检测到底部标签不足 7 个时自动重载一次（每会话只刷一次，不会循环）。 */
@@ -172,6 +173,9 @@
   window.addEventListener('load', function () { setTimeout(fix, 900); });
 })();
 </script>
-<script src="../shared/gb-bfcache-heal.js?v=20261128l"></script>
+<script src="../shared/gb-bfcache-heal.js?v=20261203c"></script>
+<script src="../shared/quick-nav.js?v=20261213e"></script>
+<script src="../shared/agent-chat.js?v=20261203c"></script>
+<script src="../shared/auto-refresh.js?v=20261203c"></script>
 </body>
 </html>

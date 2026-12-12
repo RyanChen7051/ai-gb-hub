@@ -79,8 +79,8 @@
   } catch (e) { BUILD = ''; }
   function u(p) { return ROOT + p + (BUILD ? '?v=' + BUILD : ''); }
   var TABS = [
-    ['team', '团队中心', u('index.html')],
     ['sec', '秘书处', u('sec/index.html')],
+    ['team', '团队中心', u('index.html')],
     ['sales', 'AI GB-Sales', u('sales/index.html')],
     ['mkt', 'AI GB-MKT', u('marketing/index.html')],
     ['rd', 'AI GB-RD', u('rd/index.html')],

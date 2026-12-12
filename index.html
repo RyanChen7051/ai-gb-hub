@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="gb-build" content="20261213d">
+<meta name="gb-build" content="20261213e">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#123a5e">
 <meta name="description" content="AI-GB-Team（总部）— GUNBASE 六条业务线统一入口：每日战报、决策台账、监督账本与各线 PWA 直达">
@@ -210,7 +210,7 @@
     .gb-bar .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
     .gb-lab-row{margin-bottom:0;flex:1 1 auto}
     .gb-lab-row .sp{margin-left:0;padding-left:4px}
-    .gb-tabs{display:flex;gap:7px;flex:0 0 auto}
+    .gb-tabs{display:flex;gap:7px;flex:0 0 auto;flex-wrap:wrap}
     .gb-tabs a{min-height:32px;padding:0 14px;border-radius:16px;white-space:nowrap}
   }
   @media(max-width:430px){
@@ -262,8 +262,8 @@
 <div class="gb-bar"><div class="wrap">
   <div class="gb-lab-row"><span class="gb-lab">AI GB TEAM · 总部</span><span class="sp">六条业务线 · 统一入口 · 每日战报 · 监督账本</span><span id="gbBuildTag" style="margin-left:auto;font-size:10px;opacity:.65;white-space:nowrap">build —</span></div>
   <nav class="gb-tabs">
+    <a href="./sec/index.html?v=20261213e">秘书处</a>
     <a class="here" href="./index.html">团队中心</a>
-    <a href="./sec/index.html?v=20261213d">秘书处</a>
     <a href="./sales/index.html">AI GB-Sales</a>
     <a href="./marketing/index.html">AI GB-Marketing</a>
     <a href="./rd/index.html">AI GB-RD</a>
@@ -286,7 +286,7 @@
       <span class="pill plan">1 个框架已搭 · AI GB-PM（数据未接入）</span>
       <span class="pill">汇报关系由所有者指定</span>
       <span class="pill" id="verPill"></span>
-      <a class="pill" href="./sec/index.html?v=20261213d" style="text-decoration:none;background:rgba(240,190,120,.20);border-color:rgba(250,210,150,.55);color:#ffe9c9;font-weight:700">🗂 秘书处工作台 →</a>
+      <a class="pill" href="./sec/index.html?v=20261213e" style="text-decoration:none;background:rgba(240,190,120,.20);border-color:rgba(250,210,150,.55);color:#ffe9c9;font-weight:700">🗂 秘书处工作台 →</a>
       <a class="pill" href="./creative.html" style="text-decoration:none;background:rgba(190,150,230,.18);border-color:rgba(210,180,245,.5);color:#f0e6fb;font-weight:700">🎨 创意合作报告 →</a>
       <a class="pill" href="./tasks.html" style="text-decoration:none;background:rgba(120,190,230,.18);border-color:rgba(150,210,245,.5);color:#dff0fb;font-weight:700">📋 每日任务清单 →</a>
       <a class="pill" href="./supervision.html" style="text-decoration:none;background:rgba(230,120,90,.22);border-color:rgba(255,170,140,.55);color:#ffe0d2;font-weight:700">📊 监督账本 · 查真实执行 →</a>
@@ -596,7 +596,7 @@
   }).catch(function(){ var tag=document.getElementById('gbBuildTag'); if(tag) tag.textContent='构建读取失败'; });
 })();
 </script>
-<script src="./shared/tabbar.js?v=20261213b"></script>
+<script src="./shared/tabbar.js?v=20261213e"></script>
 <script>
 /* 导航自愈：老缓存里的 tabbar.js 只认 5 个标签，会把 PM / AS 删掉。
    检测到底部标签不足 7 个时自动重载一次（每会话只刷一次，不会循环）。 */
@@ -761,7 +761,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 <script src="./shared/gb-bfcache-heal.js?v=20261203f"></script>
-<script src="./shared/quick-nav.js?v=20261213b"></script>
+<script src="./shared/quick-nav.js?v=20261213e"></script>
 <script src="./shared/hq-charts.js?v=20261203f"></script>
 <script src="./shared/agent-chat.js?v=20261203c"></script>
 <script src="./shared/auto-refresh.js?v=20261203c"></script>
