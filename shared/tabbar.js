@@ -37,6 +37,7 @@
   var MQ = '(max-width:720px)';
   var ICON = {
     team: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg>',
+    sec: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h6.5l1.8 2.2H20a1 1 0 0 1 1 1v12.8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5.5a1 1 0 0 1 1-1Z"/><path d="M8 12h8M8 15.5h5"/></svg>',
     sales: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2.5"/><path d="M8.5 7V5.2A1.2 1.2 0 0 1 9.7 4h4.6a1.2 1.2 0 0 1 1.2 1.2V7"/><path d="M2.5 12.5h19"/></svg>',
     mkt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4a1.5 1.5 0 0 0 1.5 1.5H7l6.5 4V4.5L7 8.5H4.5A1.5 1.5 0 0 0 3 10Z"/><path d="M17 8.5a4 4 0 0 1 0 7"/><path d="M7 15.5V20"/></svg>',
     rd: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>',
@@ -48,7 +49,7 @@
   var path = location.pathname;
   var inSub = /\/(sales|marketing|rd|fin|pm|as)\//.test(path);
   var P = inSub ? '../' : './';
-  var here = /\/sales\//.test(path) ? 'sales' : (/\/marketing\//.test(path) ? 'mkt' : (/\/rd\//.test(path) ? 'rd' : (/\/fin\//.test(path) ? 'fin' : (/\/pm\//.test(path) ? 'pm' : (/\/as\//.test(path) ? 'as' : 'team')))));
+  var here = /\/sec\//.test(path) ? 'sec' : (/\/sales\//.test(path) ? 'sales' : (/\/marketing\//.test(path) ? 'mkt' : (/\/rd\//.test(path) ? 'rd' : (/\/fin\//.test(path) ? 'fin' : (/\/pm\//.test(path) ? 'pm' : (/\/as\//.test(path) ? 'as' : 'team'))))));
 
   /* 站点根（2026-11-28）：一律用**绝对路径**拼链接，不再用 ../ 相对路径。
    * 为什么：只要页面被打开在非预期深度（例如 .../ai-gb-hub/pm/、带尾斜杠、
@@ -78,7 +79,8 @@
   } catch (e) { BUILD = ''; }
   function u(p) { return ROOT + p + (BUILD ? '?v=' + BUILD : ''); }
   var TABS = [
-    ['team', '秘书处', u('index.html')],
+    ['team', '团队中心', u('index.html')],
+    ['sec', '秘书处', u('sec/index.html')],
     ['sales', 'AI GB-Sales', u('sales/index.html')],
     ['mkt', 'AI GB-MKT', u('marketing/index.html')],
     ['rd', 'AI GB-RD', u('rd/index.html')],
@@ -86,21 +88,22 @@
     ['as', 'AI GB-AS', u('as/index.html')],
     ['fin', 'Fin 🔒', u('fin/index.html')]
   ];
-  /* 窄屏短标签：七个全名并排会在 360px 被截成半个字；这里给一套短名，
-     fit() 之前先按可视宽度决定用全名还是短名（秘书处保持全名） */
+  /* 窄屏短标签：八个全名并排会在 360px 被截成半个字；这里给一套短名，
+     fit() 之前先按可视宽度决定用全名还是短名（团队中心/秘书处保持中文） */
   var SHORT = {
-    sales: 'Sales', mkt: 'MKT', rd: 'RD', pm: 'PM', as: 'AS', fin: 'Fin🔒', team: '秘书处'
+    team: '团队', sec: '秘书', sales: 'Sales', mkt: 'MKT', rd: 'RD', pm: 'PM', as: 'AS', fin: 'Fin🔒'
   };
 
   function mobile() {
     return !!(window.matchMedia && window.matchMedia(MQ).matches);
   }
 
-  /* 七个标签时窄屏改用短名：360px 下全名（AI GB-Sales 等）会被截半字。
-   * 桌面宽度仍显示全名。判定按 window.innerWidth，与 MQ 同一断点附近。 */
+  /* 八个标签时窄屏改用短名：360~560px 下全名（AI GB-Marketing 等）会被截半字。
+   * 桌面宽度仍显示全名。2026-12-13 加入秘书处后共 8 格，阈值由 430 提到 560。 */
+  var SHORT_MQ = 560;
   function label(t) {
     if (TABS.length <= 5) return t[1];
-    return (window.innerWidth && window.innerWidth <= 430) ? (SHORT[t[0]] || t[1]) : t[1];
+    return (window.innerWidth && window.innerWidth <= SHORT_MQ) ? (SHORT[t[0]] || t[1]) : t[1];
   }
 
   function make() {
@@ -114,14 +117,14 @@
       a.innerHTML = ICON[t[0]] + '<span>' + label(t) + '</span>';
       nav.appendChild(a);
     }
-    nav.__gbShort = !!(window.innerWidth && window.innerWidth <= 430);
+    nav.__gbShort = !!(window.innerWidth && window.innerWidth <= SHORT_MQ);
     nav.setAttribute('data-gb-built', '1');
     return nav;
   }
 
   function node() {
     var nav = document.querySelector('.gb-tabbar');
-    var wantShort = !!(window.innerWidth && window.innerWidth <= 430);
+    var wantShort = !!(window.innerWidth && window.innerWidth <= SHORT_MQ);
     /* 单一真相源（2026-11-28）：各页 HTML 里的静态 .gb-tabbar 只是无 JS 时的
        纯文字占位——没有图标、列数写成 5/6/4 列。加进 PM/AS 后共 7 格，静态那套
        会让第 7 个掉到第二排。所以脚本一加载就整块替换成 make() 生成版本，
@@ -215,8 +218,8 @@
     fit(nav);
   }
 
-  /* 七个标签必须挤在一排（2026-11-28）
-   * 加进 AS 后共 7 格，列数跟 TABS.length 走；≤430px 改用 SHORT 短名（Sales/MKT/RD/PM/AS/Fin🔒），
+  /* 标签必须挤在一排（2026-11-28，2026-12-13 更新为 8 格）
+   * 列数跟 TABS.length 走；≤560px 改用 SHORT 短名（团队/秘书/Sales/MKT/RD/PM/AS/Fin），
    * 这里再按实际宽度逐级缩字号，保证 360px 窄屏不被 overflow:hidden 截成半个字。 */
   function fit(nav) {
     var links = nav.querySelectorAll('a');

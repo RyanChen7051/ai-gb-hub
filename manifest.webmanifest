@@ -1,7 +1,7 @@
 {
-  "name": "AI GB-Secretariat · GunBase 秘书处",
-  "short_name": "GB-Secretariat",
-  "description": "GUNBASE 各业务线的统一入口：决策台账、指令下达、交付督办、文书归档",
+  "name": "AI-GB-Team · GunBase 总部",
+  "short_name": "AI-GB-Team",
+  "description": "GUNBASE 六条业务线统一入口：每日战报、决策台账、监督账本与各线 PWA 直达",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

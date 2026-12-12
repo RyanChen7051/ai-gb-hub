@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="gb-build" content="20261213c">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#123a5e">
+<meta name="description" content="AI GB-Secretariat（秘书处）— 所有者核心帮手：决策台账、指令下达、交付督办、文书归档。不监管 GB-Team 及各业务线。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GB-Secretariat">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<title>AI GB-Secretariat（秘书处）</title>
+<style>
+  :root{
+    --bg:#eef2f7;--card:#fff;--ink:#16212e;--sub:#5b6b7c;--line:#dde5ee;
+    --navy:#123a5e;--navy2:#1d5486;--accent:#b8461f;--gold:#c08a2e;
+    --green:#1f7a4d;--greenbg:#e7f4ec;--amber:#9a6b12;--amberbg:#fbf1d9;
+    --purple:#6b4a9c;--purplebg:#f0ebf8;--teal:#126b6b;--tealbg:#e4f2f1;
+    --shadow:0 2px 12px rgba(18,58,94,.07);--r:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;font-size:15px;padding-bottom:96px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header{background:linear-gradient(135deg,#0f3252 0%,#1d5486 60%,#23669c 100%);color:#fff;padding:30px 0 26px;position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;right:-70px;top:-80px;width:300px;height:300px;border:1px solid rgba(255,255,255,.10);border-radius:50%;box-shadow:0 0 0 50px rgba(255,255,255,.035),0 0 0 100px rgba(255,255,255,.022)}
+  .hd{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+  .hd img{width:72px;height:72px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.3))}
+  .hd h1{font-size:25px;font-weight:800;letter-spacing:.3px;line-height:1.25;word-break:break-word}
+  @media(max-width:560px){ .hd h1{font-size:20px} .hd img{width:58px;height:58px} .hd .sub{font-size:12px} }
+  .hd .sub{font-size:13px;color:#cfe0ef;margin-top:3px}
+  .hd-pills{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+  .pill{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);padding:5px 12px;border-radius:20px;font-size:12px;color:#eaf2f9;text-decoration:none}
+  .pill.live{background:rgba(90,220,150,.16);border-color:rgba(120,235,170,.45);color:#c9f7dd}
+  .pill.back{background:rgba(240,190,120,.18);border-color:rgba(250,210,150,.5);color:#ffe9c9;font-weight:700}
+  section{margin-top:22px}
+  .sh{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+  .sh .bar{width:4px;height:20px;background:var(--accent);border-radius:2px}
+  .sh h2{font-size:17px;color:var(--navy);font-weight:750}
+  .sh .hint{font-size:11.5px;color:var(--sub);margin-left:auto}
+  .note{font-size:11.5px;color:var(--sub);line-height:1.8}
+  .scope{background:#f4f8fc;border:1px solid #cbdcec;border-radius:var(--r);padding:13px 16px;font-size:12.5px;color:var(--ink);line-height:1.85;margin-top:18px}
+  .scope b{color:var(--navy)}
+
+  /* ===== 秘书处工作台 ===== */
+  .sec-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:9px;margin-bottom:2px}
+  .sec-kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:11px 13px;box-shadow:var(--shadow)}
+  .sec-kpi b{display:block;font-size:24px;line-height:1.2;font-weight:800;color:var(--navy)}
+  .sec-kpi span{display:block;font-size:12px;font-weight:700;margin-top:2px}
+  .sec-kpi small{display:block;font-size:10px;color:var(--sub);margin-top:2px}
+  .sec-kpi.fire b{color:var(--accent)}
+  .sec-kpi.ok b{color:var(--green)}
+  .sec-kpi.bad b{color:#b3261e}
+  .sec-kpi.warn b{color:var(--amber)}
+  .sec-blk{margin-top:22px}
+  .sec-h{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:800;color:var(--navy);margin-bottom:10px;padding-left:9px;border-left:4px solid var(--accent);flex-wrap:wrap;line-height:1.5}
+  .sec-hint{margin-left:auto;font-size:10.5px;color:var(--sub);font-weight:600}
+  .sec-note{background:#f4f8fc;border:1px solid #cbdcec;border-radius:9px;padding:11px 14px;font-size:12px;color:var(--ink);line-height:1.8;margin-bottom:9px}
+  .sec-p{font-size:12px;color:var(--ink);line-height:1.8;margin:0 0 6px;padding-left:12px;position:relative}
+  .sec-p::before{content:"·";position:absolute;left:2px;color:var(--accent);font-weight:800}
+  .sec-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:9px}
+  .sec-mcell{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;box-shadow:var(--shadow)}
+  .sec-mt{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:7px}
+  .sec-mt i{display:inline-block;font-style:normal;font-size:10px;font-weight:800;color:#fff;background:var(--navy2);border-radius:4px;padding:1px 5px;margin-right:6px}
+  .sec-do,.sec-dont{font-size:11px;line-height:1.7;color:var(--ink)}
+  .sec-do b,.sec-dont b{display:inline-block;font-size:10px;font-weight:800;border-radius:4px;padding:0 5px;margin-right:5px}
+  .sec-do b{background:var(--greenbg);color:var(--green)}
+  .sec-dont b{background:#fdecea;color:#b3261e}
+  .sec-dont{margin-top:5px;color:var(--sub)}
+  .sec-dec{background:var(--card);border:1px solid var(--line);border-left:4px solid #9aa8b6;border-radius:10px;padding:11px 14px;margin-bottom:9px;box-shadow:var(--shadow)}
+  .sec-dec.ok{border-left-color:var(--green)}
+  .sec-dec.no{border-left-color:#b3261e}
+  .sec-dec.wait{border-left-color:var(--amber);background:#fffdf6}
+  .sec-dec-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+  .sec-id{font-size:9.5px;font-weight:800;color:#fff;background:var(--navy2);border-radius:5px;padding:1px 6px}
+  .sec-vd{font-size:10px;font-weight:800;border-radius:9px;padding:1px 8px}
+  .sec-vd.ok{background:var(--greenbg);color:var(--green)}
+  .sec-vd.no{background:#fdecea;color:#b3261e}
+  .sec-vd.wait{background:var(--amberbg);color:var(--amber)}
+  .sec-at{font-size:10px;color:var(--sub);margin-left:auto}
+  .sec-dec-s{font-size:13px;font-weight:800;color:var(--navy)}
+  .sec-dec-l{font-size:12px;color:var(--ink);margin-top:3px;line-height:1.7}
+  .sec-dec-b{font-size:11px;color:var(--sub);line-height:1.75;margin-top:6px}
+  .sec-dec-b b{color:var(--navy2);margin-right:6px}
+  .sec-dec-r{font-size:10px;color:#8b9aa8;margin-top:5px}
+  .sec-board{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+  .sec-row{display:grid;grid-template-columns:56px 50px 1fr 46px 96px;gap:8px;align-items:start;padding:9px 12px;border-bottom:1px dashed var(--line);font-size:11.5px}
+  .sec-row:last-child{border-bottom:0}
+  .sec-row.over{background:#fdf3f2}
+  .sec-row.done{opacity:.62}
+  .sec-unit{font-size:10px;font-weight:800;color:#fff;border-radius:5px;padding:1px 6px;text-align:center;align-self:start}
+  .u-Sales{background:#1d5486}.u-MKT{background:#126b6b}.u-RD{background:#6b4a9c}.u-Fin{background:#123a5e}.u-AS{background:#8f3417}
+  .sec-tid{font-size:10.5px;font-weight:800;color:var(--navy2)}
+  .sec-tid i{font-style:normal;font-size:9px;background:var(--amberbg);color:var(--amber);border-radius:4px;padding:0 4px;margin-left:3px}
+  .sec-task b{font-size:11.5px;color:var(--ink);font-weight:700;display:block;line-height:1.6}
+  .sec-task small{font-size:10px;color:var(--sub);display:block;line-height:1.6;margin-top:1px}
+  .sec-due{font-size:11px;font-weight:700;color:var(--navy);text-align:right}
+  .sec-st{font-size:10px;font-weight:800;border-radius:8px;padding:1px 7px;text-align:center;white-space:nowrap}
+  .sec-st.todo{background:#f0f5fa;color:var(--navy2)}
+  .sec-st.done{background:var(--greenbg);color:var(--green)}
+  .sec-st.wait{background:var(--amberbg);color:var(--amber)}
+  .sec-st.blk{background:#fdecea;color:#b3261e}
+  .sec-st.over{background:#b3261e;color:#fff}
+  .sec-legend{font-size:10px;color:var(--sub);line-height:1.8;margin-top:7px}
+  .sec-dir{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin-bottom:9px;box-shadow:var(--shadow)}
+  .sec-dir-h{display:flex;align-items:center;gap:8px;margin-bottom:5px;flex-wrap:wrap}
+  .sec-dir-h b{font-size:12.5px;color:var(--navy)}
+  .sec-dir-m{font-size:10.5px;color:var(--sub)}
+  .sec-ul{margin:6px 0 0 16px;font-size:11.5px;line-height:1.8;color:var(--ink)}
+  .sec-seal{font-size:10.5px;color:var(--amber);background:var(--amberbg);border-radius:7px;padding:6px 9px;margin-top:7px;line-height:1.7}
+  .sec-docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:9px}
+  .sec-doc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 13px;box-shadow:var(--shadow)}
+  .sec-doc b{font-size:12px;color:var(--navy);display:block;line-height:1.5}
+  .sec-doc span{font-size:10.5px;color:var(--sub);display:block;margin-top:2px;line-height:1.6}
+  .sec-doc code{font-size:9.5px;color:#5b6b7c;background:#f4f7fa;border-radius:4px;padding:1px 5px;display:inline-block;margin-top:5px;word-break:break-all}
+  .sec-doc small{font-size:9.5px;color:#9aa8b6;display:block;margin-top:3px}
+  .sec-cad{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+  .sec-crow{display:grid;grid-template-columns:58px 1fr 74px;gap:9px;padding:8px 12px;border-bottom:1px dashed var(--line);font-size:11.5px;align-items:start}
+  .sec-crow:last-child{border-bottom:0}
+  .sec-ct{font-size:10.5px;font-weight:800;color:#fff;background:var(--navy2);border-radius:5px;padding:1px 6px;text-align:center}
+  .sec-ca{color:var(--ink);line-height:1.6}
+  .sec-cw{font-size:10px;color:var(--sub);text-align:right}
+  .sec-ol{margin:6px 0 0 18px;font-size:11.5px;line-height:1.85;color:var(--ink)}
+  .sec-empty{padding:20px;text-align:center;color:var(--sub);font-size:12px;background:#f8fafc;border-radius:9px}
+  @media(max-width:520px){
+    .sec-row{display:flex;flex-wrap:wrap;gap:5px 7px}
+    .sec-task{flex:1 1 100%;order:3}
+    .sec-due{margin-left:auto;order:2}
+    .sec-st{order:4}
+    .sec-crow{grid-template-columns:52px 1fr}
+    .sec-cw{grid-column:2;text-align:left}
+    .sec-hint{margin-left:0;flex-basis:100%}
+  }
+</style>
+</head>
+<body>
+<div class="gb-bar" style="background:#0d2c49;color:#fff"><div class="wrap" style="padding:7px 18px;font-size:11.5px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+  <b style="color:#ffd79a">AI GB SECRETARIAT · 秘书处</b>
+  <span style="opacity:.75">所有者核心帮手 · 不监管 GB-Team 与各条线</span>
+  <span id="gbBuildTag" style="margin-left:auto;font-size:10px;opacity:.65">build 20261213c</span>
+</div></div>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <img src="../assets/team-logo.svg?v=1" alt="GUNBASE 秘书处徽章" width="72" height="72">
+      <div>
+        <h1>AI GB-Secretariat（秘书处）</h1>
+        <div class="sub">只对所有者负责 · 记决策 / 下指令 / 盯交付 / 归档，不做业务指挥</div>
+      </div>
+    </div>
+    <div class="hd-pills">
+      <a class="pill back" href="../index.html">← 回总部 AI GB-Team</a>
+      <span class="pill live">常设 · 不占编制</span>
+      <span class="pill">不监管 Sales / Marketing / RD / Fin / AS / PM</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="scope">
+    <b>职权边界（所有者 2026-12-13 定）：</b>秘书处是<b>所有者个人的核心帮手</b>，不是管理层。
+    它替所有者记决策、下指令、盯交付、归档文书；<b>不监管 GB-Team（总部），也不监管 Sales / Marketing / RD / Fin / AS / PM 任何一条线</b>。
+    业务判断权在各线，秘书处只核对「说过的有没有做到」，并把结果如实报给所有者。
+  </div>
+
+  <section id="secretariat">
+    <div class="sh"><span class="bar"></span><h2>秘书处工作台 · 决策 / 指令 / 督办</h2><span class="hint" id="secMeta"></span></div>
+    <div id="secBody"><div class="sec-empty">秘书处数据加载中…</div></div>
+  </section>
+
+  <p class="note" style="margin-top:18px">本页只读；数据源 <code>shared/reports/gb-sec.js</code>，渲染器 <code>shared/gb-sec-view.js</code>。纸质归档在桌面 <code>AI-GB-Team/AI-GB-SEC/</code>。</p>
+</div>
+
+<script src="../shared/reports/gb-sec.js?v=20261213c"></script>
+<script src="../shared/gb-sec-view.js?v=20261213c"></script>
+<script src="../shared/tabbar.js?v=20261213c"></script>
+<script src="../shared/gb-bfcache-heal.js?v=20261213c"></script>
+<script>
+(function(){
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('../sw.js').catch(function(){});
+    });
+  }
+  var m = document.getElementById('secMeta');
+  if (m && window.GB_SEC && window.GB_SEC.meta) m.textContent = '升级自 ' + (window.GB_SEC.meta.upgradedFrom || '') + ' · ' + (window.GB_SEC.meta.upgradedAt || '');
+})();
+</script>
+</body>
+</html>
