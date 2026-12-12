@@ -78,7 +78,7 @@
   } catch (e) { BUILD = ''; }
   function u(p) { return ROOT + p + (BUILD ? '?v=' + BUILD : ''); }
   var TABS = [
-    ['team', '团队中心', u('index.html')],
+    ['team', '秘书处', u('index.html')],
     ['sales', 'AI GB-Sales', u('sales/index.html')],
     ['mkt', 'AI GB-MKT', u('marketing/index.html')],
     ['rd', 'AI GB-RD', u('rd/index.html')],
@@ -87,9 +87,9 @@
     ['fin', 'Fin 🔒', u('fin/index.html')]
   ];
   /* 窄屏短标签：七个全名并排会在 360px 被截成半个字；这里给一套短名，
-     fit() 之前先按可视宽度决定用全名还是短名（团队中心保持全名） */
+     fit() 之前先按可视宽度决定用全名还是短名（秘书处保持全名） */
   var SHORT = {
-    sales: 'Sales', mkt: 'MKT', rd: 'RD', pm: 'PM', as: 'AS', fin: 'Fin🔒', team: '团队中心'
+    sales: 'Sales', mkt: 'MKT', rd: 'RD', pm: 'PM', as: 'AS', fin: 'Fin🔒', team: '秘书处'
   };
 
   function mobile() {

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="gb-build" content="20261128l">
+<meta name="gb-build" content="20261203c">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#5b3d8a">
 <meta name="robots" content="noindex">
@@ -25,7 +25,7 @@
 <div class="gb-bar"><div class="wrap">
   <span class="gb-brand">AI GB TEAM · 同事协作</span>
   <nav aria-label="同事导航">
-    <a href="../index.html">团队中心</a>
+    <a href="../index.html">秘书处</a>
     <a href="../sales/index.html">AI GB-Sales</a>
     <a href="../marketing/index.html">AI GB-MKT</a>
     <a href="../rd/index.html">AI GB-RD</a>
@@ -39,7 +39,7 @@
     <img src="./assets/pm-logo.svg" alt="AI GB-PM 徽章" width="72" height="72">
     <div>
       <h1>AI GB-PM（项目管理部）</h1>
-      <div class="sub" id="pmSub">客制化项目开发管理 · 框架已搭建，数据未接入</div>
+      <div class="sub" id="pmSub">客制化项目开发管理 · 真实数据已接入（RD 台账 + 运行记录）</div>
     </div>
     <div class="hd-pills">
       <span class="pill">汇报对象：总部 AI GB-Team</span>
@@ -96,12 +96,12 @@
 
   <footer>
     <div id="footMeta"></div>
-    <div>本页是组织框架与数据契约；示例项目不是真实客户项目，未接入各业务线实时数据。</div>
+    <div>本页数据每日 20:55 由 publish_pm_data.py 从 RD 十项图纸台账、图纸库产物与运行记录生成；日期未登记即写「未定」。</div>
   </footer>
 </div>
 
 <nav class="gb-tabbar" aria-label="同事切换">
-  <a href="/ai-gb-hub/index.html">团队中心</a>
+  <a href="/ai-gb-hub/index.html">秘书处</a>
   <a href="/ai-gb-hub/sales/index.html">AI GB-Sales</a>
   <a href="/ai-gb-hub/marketing/index.html">AI GB-MKT</a>
   <a href="/ai-gb-hub/rd/index.html">AI GB-RD</a>
@@ -113,7 +113,7 @@
 <script src="../shared/gb-team.js"></script>
 <script src="./data.js"></script>
 <script src="./app.js"></script>
-<script src="../shared/tabbar.js?v=20261128l"></script>
+<script src="../shared/tabbar.js?v=20261213b"></script>
 <script>
 /* 导航自愈：老缓存里的 tabbar.js 只认 5 个标签，会把 PM / AS 删掉。
    检测到底部标签不足 7 个时自动重载一次（每会话只刷一次，不会循环）。 */
@@ -130,6 +130,9 @@
   window.addEventListener('load', function () { setTimeout(fix, 900); });
 })();
 </script>
-<script src="../shared/gb-bfcache-heal.js?v=20261128l"></script>
+<script src="../shared/gb-bfcache-heal.js?v=20261203c"></script>
+<script src="../shared/quick-nav.js?v=20261213b"></script>
+<script src="../shared/agent-chat.js?v=20261203c"></script>
+<script src="../shared/auto-refresh.js?v=20261203c"></script>
 </body>
 </html>

@@ -214,7 +214,7 @@
             + '<div class="i">ID: ' + esc(e.messageId) + '</div>'
             + '</div>';
         }).join('')
-      : '<div class="gblr-empty">本线当日无发信记录。<br>所有发送都记入团队中心的发信台账，可逐封核对。</div>';
+      : '<div class="gblr-empty">本线当日无发信记录。<br>所有发送都记入秘书处的发信台账，可逐封核对。</div>';
 
     var quotaHtml = quota
       ? '<span class="n">全账号已用 ' + esc(quota.quotaUsed) + ' / ' + esc(quota.quotaTotal) + '</span>'
@@ -264,8 +264,8 @@
       +   cfHtml
       + '</div>'
       + '<div class="gblr-ft">'
-      +   '<span>本页只呈现 ' + esc(NAME) + ' 自己的战报。另一条线的日报、两条线对比与全部裁决在团队中心汇总。</span>'
-      +   '<span><a href="../index.html">团队中心汇总 →</a> &nbsp;·&nbsp; <a href="' + PEER_HREF + '">' + esc(PEER) + ' →</a></span>'
+      +   '<span>本页只呈现 ' + esc(NAME) + ' 自己的战报。另一条线的日报、两条线对比与全部裁决在秘书处汇总。</span>'
+      +   '<span><a href="../index.html">秘书处汇总 →</a> &nbsp;·&nbsp; <a href="' + PEER_HREF + '">' + esc(PEER) + ' →</a></span>'
       + '</div>'
       + '</div>';
 

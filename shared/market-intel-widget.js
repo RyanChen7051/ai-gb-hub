@@ -354,7 +354,7 @@
       + '</div>'
       + '<div class="gbi-ft">'
       +   '<span>' + esc(d.dataNote) + '</span>'
-      +   '<span><a href="../index.html">团队中心汇总 →</a></span>'
+      +   '<span><a href="../index.html">秘书处汇总 →</a></span>'
       + '</div>'
       + '</div>';
 

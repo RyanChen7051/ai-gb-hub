@@ -1,7 +1,7 @@
 {
-  "name": "AI GB Team · GunBase 三角色协作中心",
-  "short_name": "AI GB Team",
-  "description": "AI GB-Sales 与 AI GB-Marketing 的统一入口、汇报关系与情报协作契约",
+  "name": "AI GB-Secretariat · GunBase 秘书处",
+  "short_name": "GB-Secretariat",
+  "description": "GUNBASE 各业务线的统一入口：决策台账、指令下达、交付督办、文书归档",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
