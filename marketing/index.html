@@ -41,12 +41,15 @@
   .gb-tabs a:hover{background:rgba(255,255,255,.20)}
   .gb-tabs a.here{background:#fff;border-color:#fff;color:#0f3252;box-shadow:0 1px 4px rgba(0,0,0,.28)}
   .gb-tabs a.here::before{content:"";width:6px;height:6px;border-radius:50%;background:#1f7a4d;margin-right:5px;flex:0 0 auto}
+  /* 2026-12-13 修正：桌面不再把「标签行」和 8 个 pill 挤在同一行。
+     8 格 pill 宽度吃满后，副标题被压到一字宽 → 竖排乱码（所有者截图指出）。
+     改为：标签行独占一行，pill 另起一行，副标题超宽用省略号而不是逐字断行。 */
   @media(min-width:720px){
-    .gb-bar .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
-    .gb-lab-row{margin-bottom:0;flex:1 1 auto}
-    .gb-lab-row .sp{margin-left:0;padding-left:4px}
-    .gb-tabs{display:flex;gap:7px;flex:0 0 auto;flex-wrap:wrap}
-    .gb-tabs a{min-height:32px;padding:0 14px;border-radius:16px;white-space:nowrap}
+    .gb-bar .wrap{display:block;padding-top:10px;padding-bottom:11px}
+    .gb-lab-row{margin-bottom:9px}
+    .gb-lab-row .sp{margin-left:auto;padding-left:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+    .gb-tabs{display:flex;flex-wrap:wrap;gap:7px}
+    .gb-tabs a{min-height:32px;padding:0 14px;border-radius:16px;white-space:nowrap;flex:0 0 auto}
   }
   @media(max-width:430px){
     .gb-tabs a{font-size:10.5px;padding:0 3px;white-space:nowrap;letter-spacing:-.1px}
